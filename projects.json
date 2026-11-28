@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "owner": "rtynbirf",
-  "generated": "2026-11-18",
+  "generated": "2026-11-28",
   "note": "ref = реальный SHA головного коммита на момент замера; SSOT хаба index",
   "projects": [
     {
@@ -169,6 +169,14 @@
       "status": "ARCHIVED",
       "size_kb": 4745,
       "description": "Верифицированный реестр 1071 видеоплатформ (1032 активных) — окт 2026. CSV/JSON/XLSX/PDF + методология + evidence"
+    },
+    {
+      "id": "genesis-v05",
+      "repository": "rtynbirf/genesis-v05",
+      "ref": "69c93dd78621",
+      "status": "ACTIVE",
+      "size_kb": 216,
+      "description": "GENESIS v0.5 — Operator Genesis + неподвижная точка x*=T(x*): метаоператор M (panorama под Budget), Ψ-эмерджентность измеряется исполнением, Reconcile без потери происхождения, свидетель W; 31 тест; CI зелёный https://github.com/rtynbirf/genesis-v05/actions/runs/46178156940"
     },
     {
       "id": "H-PE11-PHOENIX",
