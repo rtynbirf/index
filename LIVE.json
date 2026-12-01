@@ -1,64 +1,18 @@
 {
  "schema": 1,
- "generated": "2026-12-01T20:43:59.426458+03:00",
- "run_id": "46705839495",
+ "generated": "2026-12-01T23:57:03.376663+03:00",
+ "run_id": "46742646521",
  "counts": {
   "repos_total": 90,
   "active": 89,
   "archived": 1,
   "public": 90,
   "private": 0,
-  "issues_open": 37,
-  "issues_closed": 381,
-  "prs_open": 24
+  "issues_open": 26,
+  "issues_closed": 394,
+  "prs_open": 23
  },
  "red": [
-  {
-   "repo": "khozyain",
-   "reds": [
-    {
-     "workflow": ".github/workflows/canon-lint.yml",
-     "conclusion": "failure",
-     "sha": "6ccc3f33",
-     "id": 46703297167,
-     "created": "2026-12-01T17:27:11Z"
-    },
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "6ccc3f33",
-     "id": 46703300766,
-     "created": "2026-12-01T17:27:12Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "H-PE11-PHOENIX",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "ed1e3ad5",
-     "id": 46703306645,
-     "created": "2026-12-01T17:27:14Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "repo-doctrine",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "1eab4bb5",
-     "id": 46693160940,
-     "created": "2026-12-01T16:36:10Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
   {
    "repo": "rtynbirf",
    "reds": [
@@ -73,6 +27,111 @@
    "state": "чужая живая волна — не трогаем"
   },
   {
+   "repo": ".github",
+   "reds": [
+    {
+     "workflow": "CodeQL",
+     "conclusion": "failure",
+     "sha": "d6a67bf5",
+     "id": 46733741402,
+     "created": "2026-12-01T20:05:32Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "karta",
+   "reds": [
+    {
+     "workflow": "CodeQL",
+     "conclusion": "failure",
+     "sha": "09d3a0da",
+     "id": 46674520313,
+     "created": "2026-12-01T15:03:25Z"
+    },
+    {
+     "workflow": "ФЕНС (gitleaks)",
+     "conclusion": "failure",
+     "sha": "09d3a0da",
+     "id": 46674520381,
+     "created": "2026-12-01T15:03:25Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "index",
+   "reds": [
+    {
+     "workflow": "CodeQL",
+     "conclusion": "failure",
+     "sha": "effc585e",
+     "id": 46721764290,
+     "created": "2026-12-01T19:02:39Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "khozyain",
+   "reds": [
+    {
+     "workflow": ".github/workflows/canon-lint.yml",
+     "conclusion": "failure",
+     "sha": "9dd12b30",
+     "id": 46711136837,
+     "created": "2026-12-01T18:07:50Z"
+    },
+    {
+     "workflow": "CodeQL",
+     "conclusion": "failure",
+     "sha": "9dd12b30",
+     "id": 46711139742,
+     "created": "2026-12-01T18:07:51Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "repo-seed",
+   "reds": [
+    {
+     "workflow": ".github/workflows/ci.yml",
+     "conclusion": "failure",
+     "sha": "a3cfedf8",
+     "id": 46706558389,
+     "created": "2026-12-01T17:43:56Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "H-PE11-PHOENIX",
+   "reds": [
+    {
+     "workflow": "CodeQL",
+     "conclusion": "failure",
+     "sha": "ed1e3ad5",
+     "id": 46703306645,
+     "created": "2026-12-01T17:27:14Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "repo-doctrine",
+   "reds": [
+    {
+     "workflow": "CodeQL",
+     "conclusion": "failure",
+     "sha": "1eab4bb5",
+     "id": 46693160940,
+     "created": "2026-12-01T16:36:10Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
    "repo": "ruvson-lyrics",
    "reds": [
     {
@@ -83,7 +142,7 @@
      "created": "2026-12-01T15:33:53Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
    "repo": "neutral-browser",
@@ -151,19 +210,6 @@
    "state": "реран отправлен"
   },
   {
-   "repo": "repo-seed",
-   "reds": [
-    {
-     "workflow": ".github/workflows/ci.yml",
-     "conclusion": "failure",
-     "sha": "a0a30e31",
-     "id": 46680534527,
-     "created": "2026-12-01T15:33:40Z"
-    }
-   ],
-   "state": "долг"
-  },
-  {
    "repo": "meta",
    "reds": [
     {
@@ -219,11 +265,11 @@
    "repo": "polymath-os",
    "reds": [
     {
-     "workflow": "npm_and_yarn in /. for cross-spawn - Update #1744525323",
+     "workflow": "npm_and_yarn in /. for minimatch - Update #1745638976",
      "conclusion": "failure",
-     "sha": "1370334c",
-     "id": 46674824127,
-     "created": "2026-12-01T15:04:58Z"
+     "sha": "76e51034",
+     "id": 46736968558,
+     "created": "2026-12-01T20:22:25Z"
     }
    ],
    "state": "долг"
@@ -333,19 +379,6 @@
    "state": "реран отправлен"
   },
   {
-   "repo": "index",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "e3240db9",
-     "id": 46679594993,
-     "created": "2026-12-01T15:29:01Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
    "repo": "ekspozicii",
    "reds": [
     {
@@ -432,19 +465,6 @@
      "sha": "00850927",
      "id": 46679475241,
      "created": "2026-12-01T15:28:26Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": ".github",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "49d06761",
-     "id": 46679457815,
-     "created": "2026-12-01T15:28:20Z"
     }
    ],
    "state": "реран отправлен"
@@ -552,45 +572,13 @@
     }
    ],
    "state": "реран отправлен"
-  },
-  {
-   "repo": "karta",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "09d3a0da",
-     "id": 46674520313,
-     "created": "2026-12-01T15:03:25Z"
-    },
-    {
-     "workflow": "ФЕНС (gitleaks)",
-     "conclusion": "failure",
-     "sha": "09d3a0da",
-     "id": 46674520381,
-     "created": "2026-12-01T15:03:25Z"
-    }
-   ],
-   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [
   {
-   "repo": "yazyk-skvoz-epohi",
+   "repo": "factum",
    "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "repo-seed",
-   "missing": [
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "relomat",
-   "missing": [
+    "AGENTS.md",
     "SECURITY.md",
     "CODEOWNERS"
    ]
@@ -702,14 +690,6 @@
    ]
   },
   {
-   "repo": "factum",
-   "missing": [
-    "AGENTS.md",
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
    "repo": "domovenok",
    "missing": [
     "SECURITY.md",
@@ -732,5 +712,5 @@
   }
  ],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: khozyain×2 (чужая живая волна — не трогаем); H-PE11-PHOENIX×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); rtynbirf×1 (чужая живая волна — не трогаем); ruvson-lyrics×1 (чужая живая волна — не трогаем); neutral-browser×1 (реран отправлен); runtime-protocol×1 (реран отправлен); ruvson×1 (реран отправлен); uace×1 (реран отправлен); rtynbirf.github.io×1 (реран отправлен); repo-seed×1 (долг); meta×1 (реран отправлен); lean-canon×1 (реран отправлен); release-vault×1 (реран отправлен); kb×1 (реран отправлен); polymath-os×1 (долг); polymat-hive×1 (реран отправлен); singulyar×1 (реран отправлен); polymath-core×1 (реран отправлен); invariant-manifest×1 (реран отправлен); free-man×1 (реран отправлен); lfs-core×1 (реран отправлен); github-doctrine×1 (реран отправлен); domovoy×1 (реран отправлен); index×1 (реран отправлен); ekspozicii×1 (реран отправлен); cell-rs×1 (реран отправлен); hologram×1 (реран отправлен); domovoy-tweaker×1 (реран отправлен); edinyy-svod×1 (реран отправлен); ekonomika×1 (реран отправлен); assembly-protocol×1 (реран отправлен); .github×1 (реран отправлен); code×1 (реран отправлен); cell-swarm×1 (реран отправлен); agryp×1 (реран отправлен); cell65-host×1 (реран отправлен); disciplina-myshleniya×1 (реран отправлен); door-zero×1 (реран отправлен); lex-naturae×1 (реран отправлен); fond-host×1 (реран отправлен); karta×2 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: rtynbirf×1 (чужая живая волна — не трогаем); .github×1 (чужая живая волна — не трогаем); karta×2 (чужая живая волна — не трогаем); index×1 (чужая живая волна — не трогаем); khozyain×2 (долг); repo-seed×1 (долг); H-PE11-PHOENIX×1 (реран отправлен); repo-doctrine×1 (реран отправлен); ruvson-lyrics×1 (реран отправлен); neutral-browser×1 (реран отправлен); runtime-protocol×1 (реран отправлен); ruvson×1 (реран отправлен); uace×1 (реран отправлен); rtynbirf.github.io×1 (реран отправлен); meta×1 (реран отправлен); lean-canon×1 (реран отправлен); release-vault×1 (реран отправлен); kb×1 (реран отправлен); polymath-os×1 (долг); polymat-hive×1 (реран отправлен); singulyar×1 (реран отправлен); polymath-core×1 (реран отправлен); invariant-manifest×1 (реран отправлен); free-man×1 (реран отправлен); lfs-core×1 (реран отправлен); github-doctrine×1 (реран отправлен); domovoy×1 (реран отправлен); ekspozicii×1 (реран отправлен); cell-rs×1 (реран отправлен); hologram×1 (реран отправлен); domovoy-tweaker×1 (реран отправлен); edinyy-svod×1 (реран отправлен); ekonomika×1 (реран отправлен); assembly-protocol×1 (реран отправлен); code×1 (реран отправлен); cell-swarm×1 (реран отправлен); agryp×1 (реран отправлен); cell65-host×1 (реран отправлен); disciplina-myshleniya×1 (реран отправлен); door-zero×1 (реран отправлен); lex-naturae×1 (реран отправлен); fond-host×1 (реран отправлен)"
 }
