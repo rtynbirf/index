@@ -12,7 +12,7 @@ jobs:
   pentad:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: испытание автомата (selftest)
         run: python3 pentad/pentad.py --selftest
       - name: тик автомата (наблюдение -> переход -> состояние)
