@@ -2,7 +2,9 @@
 # Мир: gitleaks в CI (локальные pre-commit хуки у людей врать не обязаны, но и доверять им нельзя).
 # Эмерджентное: кремационный список — сожжённые ключи вселенной вшиты в правила как шрамы:
 # их появление в любом байте истории = провал, а не «найденный секрет».
-# Положить в: karta/.github/workflows/gitleaks-gate.yml (и в repo-seed — врождённый иммунитет новых органов)
+# Шрам 2026-12-02 (М-10, run#93 exit 22): анонимный curl к api.github.com ловил 403 rate-limit —
+# теперь шаг ходит с Bearer GITHUB_TOKEN и имеет fallback на проверенный релиз; checkout запинен
+# по SHA (М-28: пин следит за телом), persist-credentials: false.
 name: ФЕНС (gitleaks)
 
 on:
@@ -19,14 +21,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 — канон дома (М-28)
         with:
           fetch-depth: 0   # вся история: шрамы не имеют права вернуться
+          persist-credentials: false
 
       - name: Достать пин-версию gitleaks из официального релиза
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          FALLBACK_VER: "8.30.1"   # проверенный релиз, замер 2026-12-02
         run: |
-          VER=$(curl -fsSL https://api.github.com/repos/gitleaks/gitleaks/releases/latest \
-            | grep -o '"tag_name": *"[^"]*"' | cut -d'"' -f4 | sed 's/^v//')
+          VER="$(curl -fsSL ${GH_TOKEN:+-H "Authorization: Bearer $GH_TOKEN"} \
+            https://api.github.com/repos/gitleaks/gitleaks/releases/latest \
+            | grep -o '"tag_name": *"[^"]*"' | cut -d'"' -f4 | sed 's/^v//')"
+          [ -z "$VER" ] && { echo "API молчит — беру fallback"; VER="$FALLBACK_VER"; }
           echo "gitleaks v${VER}"
           curl -fsSL -o gitleaks.tgz \
             "https://github.com/gitleaks/gitleaks/releases/download/v${VER}/gitleaks_${VER}_linux_x64.tar.gz"
