@@ -46,7 +46,7 @@ jobs:
     timeout-minutes: 30   # 80 репо × таймаут 15 с — худший случай умещается
     steps:
       # Ступень 1. Код репо index: son/son_perimetra.py + son/fleet.json.
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # был v7 — канон М-28
 
       # Ступень 2. Ночной обход: полный флот из fleet.json, последовательно,
       # таймаут 15 с на репо, без токена. Скрипт сам печатает сводку
@@ -62,7 +62,7 @@ jobs:
       # кто именно молчал. if-no-files-found: error — пустой сон не молчит.
       - name: положить отчёт в артефакт прогона
         if: always()
-        uses: actions/upload-artifact@v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # был v7 — канон М-28
         with:
           name: son-otchet
           path: son-otchet/
