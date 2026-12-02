@@ -1,76 +1,118 @@
 {
  "schema": 1,
- "generated": "2026-12-01T23:57:03.376663+03:00",
- "run_id": "46742646521",
+ "generated": "2026-12-02T19:44:22.557073+03:00",
+ "run_id": "46927779077",
  "counts": {
-  "repos_total": 90,
-  "active": 89,
+  "repos_total": 91,
+  "active": 90,
   "archived": 1,
-  "public": 90,
+  "public": 91,
   "private": 0,
-  "issues_open": 26,
-  "issues_closed": 394,
-  "prs_open": 23
+  "issues_open": 17,
+  "issues_closed": 409,
+  "prs_open": 1
  },
  "red": [
   {
-   "repo": "rtynbirf",
+   "repo": "repo-doctrine",
    "reds": [
     {
-     "workflow": "CodeQL",
+     "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "7c13c96c",
-     "id": 46680547616,
-     "created": "2026-12-01T15:33:44Z"
+     "sha": "1f5c4c29",
+     "id": 46920273091,
+     "created": "2026-12-02T15:54:16Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": ".github",
+   "repo": "singulyar",
    "reds": [
     {
-     "workflow": "CodeQL",
+     "workflow": ".github/workflows/inv-witness.yml",
      "conclusion": "failure",
-     "sha": "d6a67bf5",
-     "id": 46733741402,
-     "created": "2026-12-01T20:05:32Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "karta",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "09d3a0da",
-     "id": 46674520313,
-     "created": "2026-12-01T15:03:25Z"
+     "sha": "9d6ad1f3",
+     "id": 46919471781,
+     "created": "2026-12-02T15:50:21Z"
     },
     {
-     "workflow": "ФЕНС (gitleaks)",
+     "workflow": ".github/workflows/pentad.yml",
      "conclusion": "failure",
-     "sha": "09d3a0da",
-     "id": 46674520381,
-     "created": "2026-12-01T15:03:25Z"
+     "sha": "9d6ad1f3",
+     "id": 46919464643,
+     "created": "2026-12-02T15:50:19Z"
+    },
+    {
+     "workflow": ".github/workflows/self-audit.yml",
+     "conclusion": "failure",
+     "sha": "9d6ad1f3",
+     "id": 46919461367,
+     "created": "2026-12-02T15:50:18Z"
+    },
+    {
+     "workflow": ".github/workflows/дислокация.yml",
+     "conclusion": "failure",
+     "sha": "9d6ad1f3",
+     "id": 46919468930,
+     "created": "2026-12-02T15:50:20Z"
+    },
+    {
+     "workflow": "Оракулы дома зелёные (sovereign check)",
+     "conclusion": "failure",
+     "sha": "9d6ad1f3",
+     "id": 46919475564,
+     "created": "2026-12-02T15:50:22Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "index",
+   "repo": "dogovor",
    "reds": [
     {
-     "workflow": "CodeQL",
+     "workflow": "dogovor-guard",
      "conclusion": "failure",
-     "sha": "effc585e",
-     "id": 46721764290,
-     "created": "2026-12-01T19:02:39Z"
+     "sha": "22bd4a7a",
+     "id": 46893305107,
+     "created": "2026-12-02T13:36:30Z"
+    },
+    {
+     "workflow": "dom-avtomat",
+     "conclusion": "failure",
+     "sha": "22bd4a7a",
+     "id": 46893305073,
+     "created": "2026-12-02T13:36:30Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "polymath-os",
+   "reds": [
+    {
+     "workflow": "npm_and_yarn in /. for cross-spawn - Update #1748569026",
+     "conclusion": "failure",
+     "sha": "a544c2bc",
+     "id": 46867214266,
+     "created": "2026-12-02T11:02:25Z"
+    },
+    {
+     "workflow": "npm_and_yarn in /. for minimatch - Update #1748569017",
+     "conclusion": "failure",
+     "sha": "a544c2bc",
+     "id": 46867214458,
+     "created": "2026-12-02T11:02:25Z"
+    },
+    {
+     "workflow": "npm_and_yarn in /. for ws - Update #1748569019",
+     "conclusion": "failure",
+     "sha": "a544c2bc",
+     "id": 46867214596,
+     "created": "2026-12-02T11:02:25Z"
+    }
+   ],
+   "state": "долг"
   },
   {
    "repo": "khozyain",
@@ -78,16 +120,9 @@
     {
      "workflow": ".github/workflows/canon-lint.yml",
      "conclusion": "failure",
-     "sha": "9dd12b30",
-     "id": 46711136837,
-     "created": "2026-12-01T18:07:50Z"
-    },
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "9dd12b30",
-     "id": 46711139742,
-     "created": "2026-12-01T18:07:51Z"
+     "sha": "5ea8c82a",
+     "id": 46862111988,
+     "created": "2026-12-02T10:31:55Z"
     }
    ],
    "state": "долг"
@@ -98,619 +133,25 @@
     {
      "workflow": ".github/workflows/ci.yml",
      "conclusion": "failure",
-     "sha": "a3cfedf8",
-     "id": 46706558389,
-     "created": "2026-12-01T17:43:56Z"
+     "sha": "03207203",
+     "id": 46864644394,
+     "created": "2026-12-02T10:47:01Z"
     }
    ],
    "state": "долг"
-  },
-  {
-   "repo": "H-PE11-PHOENIX",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "ed1e3ad5",
-     "id": 46703306645,
-     "created": "2026-12-01T17:27:14Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "repo-doctrine",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "1eab4bb5",
-     "id": 46693160940,
-     "created": "2026-12-01T16:36:10Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "ruvson-lyrics",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "c9629633",
-     "id": 46680578997,
-     "created": "2026-12-01T15:33:53Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "neutral-browser",
-   "reds": [
-    {
-     "workflow": "CI",
-     "conclusion": "failure",
-     "sha": "74ecc07e",
-     "id": 46680395775,
-     "created": "2026-12-01T15:32:57Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "runtime-protocol",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "1dd7595d",
-     "id": 46680564828,
-     "created": "2026-12-01T15:33:49Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "ruvson",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "0fb9c3db",
-     "id": 46680571149,
-     "created": "2026-12-01T15:33:51Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "uace",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "83ee2ce3",
-     "id": 46680617142,
-     "created": "2026-12-01T15:34:04Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "rtynbirf.github.io",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "9ded56d4",
-     "id": 46680555589,
-     "created": "2026-12-01T15:33:46Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "meta",
-   "reds": [
-    {
-     "workflow": "meta-drift",
-     "conclusion": "failure",
-     "sha": "00918065",
-     "id": 46680373373,
-     "created": "2026-12-01T15:32:51Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "lean-canon",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "d42ec962",
-     "id": 46679631709,
-     "created": "2026-12-01T15:29:12Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "release-vault",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "3cf5239a",
-     "id": 46680503014,
-     "created": "2026-12-01T15:33:30Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "kb",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "2b3f7c77",
-     "id": 46679614442,
-     "created": "2026-12-01T15:29:08Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "polymath-os",
-   "reds": [
-    {
-     "workflow": "npm_and_yarn in /. for minimatch - Update #1745638976",
-     "conclusion": "failure",
-     "sha": "76e51034",
-     "id": 46736968558,
-     "created": "2026-12-01T20:22:25Z"
-    }
-   ],
-   "state": "долг"
-  },
-  {
-   "repo": "polymat-hive",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "c6c5d281",
-     "id": 46680437408,
-     "created": "2026-12-01T15:33:10Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "singulyar",
-   "reds": [
-    {
-     "workflow": "Оракулы дома зелёные (sovereign check)",
-     "conclusion": "failure",
-     "sha": "d59e6280",
-     "id": 46680595603,
-     "created": "2026-12-01T15:33:58Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "polymath-core",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "14c445a3",
-     "id": 46680456343,
-     "created": "2026-12-01T15:33:16Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "invariant-manifest",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "ac6ee50a",
-     "id": 46679603804,
-     "created": "2026-12-01T15:29:04Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "free-man",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "c5a89189",
-     "id": 46679562538,
-     "created": "2026-12-01T15:28:52Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "lfs-core",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "95d9f747",
-     "id": 46679640213,
-     "created": "2026-12-01T15:29:14Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "github-doctrine",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "bc5fe578",
-     "id": 46679572850,
-     "created": "2026-12-01T15:28:54Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "domovoy",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "181eb82b",
-     "id": 46679529457,
-     "created": "2026-12-01T15:28:42Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "ekspozicii",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "7de29e57",
-     "id": 46679553645,
-     "created": "2026-12-01T15:28:49Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "cell-rs",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "cab8439a",
-     "id": 46679482189,
-     "created": "2026-12-01T15:28:28Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "hologram",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "6c6a94fe",
-     "id": 46679591884,
-     "created": "2026-12-01T15:29:00Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "domovoy-tweaker",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "a04235d0",
-     "id": 46679538104,
-     "created": "2026-12-01T15:28:44Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "edinyy-svod",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "da9914d1",
-     "id": 46679543978,
-     "created": "2026-12-01T15:28:46Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "ekonomika",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "aea7f46f",
-     "id": 46679547111,
-     "created": "2026-12-01T15:28:47Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "assembly-protocol",
-   "reds": [
-    {
-     "workflow": "pasichnik",
-     "conclusion": "failure",
-     "sha": "00850927",
-     "id": 46679475241,
-     "created": "2026-12-01T15:28:26Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "code",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "a4afc397",
-     "id": 46679499973,
-     "created": "2026-12-01T15:28:33Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "cell-swarm",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "3504bbfd",
-     "id": 46679487891,
-     "created": "2026-12-01T15:28:29Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "agryp",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "6acfb2dc",
-     "id": 46679472806,
-     "created": "2026-12-01T15:28:25Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "cell65-host",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "b8e4a54b",
-     "id": 46679495220,
-     "created": "2026-12-01T15:28:32Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "disciplina-myshleniya",
-   "reds": [
-    {
-     "workflow": "дисциплина",
-     "conclusion": "failure",
-     "sha": "87d690c9",
-     "id": 46679511805,
-     "created": "2026-12-01T15:28:37Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "door-zero",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "726609ae",
-     "id": 46676201170,
-     "created": "2026-12-01T15:11:55Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "lex-naturae",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "2755a3c3",
-     "id": 46676134835,
-     "created": "2026-12-01T15:11:35Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "fond-host",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "faacdfc0",
-     "id": 46676162787,
-     "created": "2026-12-01T15:11:43Z"
-    }
-   ],
-   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [
   {
-   "repo": "factum",
+   "repo": "phoenix-engine",
    "missing": [
     "AGENTS.md",
     "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "meta-layer-kit",
-   "missing": [
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "meta",
-   "missing": [
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "nemoy-svidetel",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "svobodny-dom",
-   "missing": [
-    "AGENTS.md",
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "polymath-multiagent",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "noosetka",
-   "missing": [
-    "AGENTS.md",
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "lfs-core",
-   "missing": [
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "mirror-vault",
-   "missing": [
-    "AGENTS.md",
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "inv-automat",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "global-practice-atlas",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "assembly-protocol",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "dogovor",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "linguistic-code",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "domovoy-ritual",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "lex-domus",
-   "missing": [
-    "AGENTS.md",
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "domovenok",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "POLYMATH-ATLAS-GESTALT-CANON",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
-   ]
-  },
-  {
-   "repo": "disciplina-myshleniya",
-   "missing": [
-    "SECURITY.md",
-    "CODEOWNERS"
+    "CODEOWNERS",
+    "LICENSE"
    ]
   }
  ],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: rtynbirf×1 (чужая живая волна — не трогаем); .github×1 (чужая живая волна — не трогаем); karta×2 (чужая живая волна — не трогаем); index×1 (чужая живая волна — не трогаем); khozyain×2 (долг); repo-seed×1 (долг); H-PE11-PHOENIX×1 (реран отправлен); repo-doctrine×1 (реран отправлен); ruvson-lyrics×1 (реран отправлен); neutral-browser×1 (реран отправлен); runtime-protocol×1 (реран отправлен); ruvson×1 (реран отправлен); uace×1 (реран отправлен); rtynbirf.github.io×1 (реран отправлен); meta×1 (реран отправлен); lean-canon×1 (реран отправлен); release-vault×1 (реран отправлен); kb×1 (реран отправлен); polymath-os×1 (долг); polymat-hive×1 (реран отправлен); singulyar×1 (реран отправлен); polymath-core×1 (реран отправлен); invariant-manifest×1 (реран отправлен); free-man×1 (реран отправлен); lfs-core×1 (реран отправлен); github-doctrine×1 (реран отправлен); domovoy×1 (реран отправлен); ekspozicii×1 (реран отправлен); cell-rs×1 (реран отправлен); hologram×1 (реран отправлен); domovoy-tweaker×1 (реран отправлен); edinyy-svod×1 (реран отправлен); ekonomika×1 (реран отправлен); assembly-protocol×1 (реран отправлен); code×1 (реран отправлен); cell-swarm×1 (реран отправлен); agryp×1 (реран отправлен); cell65-host×1 (реран отправлен); disciplina-myshleniya×1 (реран отправлен); door-zero×1 (реран отправлен); lex-naturae×1 (реран отправлен); fond-host×1 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (чужая живая волна — не трогаем); singulyar×5 (чужая живая волна — не трогаем); dogovor×2 (реран отправлен); polymath-os×3 (долг); khozyain×1 (долг); repo-seed×1 (долг)"
 }
