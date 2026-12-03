@@ -1,131 +1,43 @@
 {
  "schema": 1,
- "generated": "2026-12-02T19:44:22.557073+03:00",
- "run_id": "46927779077",
+ "generated": "2026-12-03T21:44:37.988239+03:00",
+ "run_id": "47176702868",
  "counts": {
   "repos_total": 91,
   "active": 90,
   "archived": 1,
   "public": 91,
   "private": 0,
-  "issues_open": 17,
-  "issues_closed": 409,
-  "prs_open": 1
+  "issues_open": 8,
+  "issues_closed": 426,
+  "prs_open": 0
  },
  "red": [
   {
    "repo": "repo-doctrine",
    "reds": [
     {
-     "workflow": "wave6-t17-manifest-freshness",
+     "workflow": "pin-drift-watch",
      "conclusion": "failure",
-     "sha": "1f5c4c29",
-     "id": 46920273091,
-     "created": "2026-12-02T15:54:16Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "singulyar",
-   "reds": [
-    {
-     "workflow": ".github/workflows/inv-witness.yml",
-     "conclusion": "failure",
-     "sha": "9d6ad1f3",
-     "id": 46919471781,
-     "created": "2026-12-02T15:50:21Z"
-    },
-    {
-     "workflow": ".github/workflows/pentad.yml",
-     "conclusion": "failure",
-     "sha": "9d6ad1f3",
-     "id": 46919464643,
-     "created": "2026-12-02T15:50:19Z"
-    },
-    {
-     "workflow": ".github/workflows/self-audit.yml",
-     "conclusion": "failure",
-     "sha": "9d6ad1f3",
-     "id": 46919461367,
-     "created": "2026-12-02T15:50:18Z"
-    },
-    {
-     "workflow": ".github/workflows/дислокация.yml",
-     "conclusion": "failure",
-     "sha": "9d6ad1f3",
-     "id": 46919468930,
-     "created": "2026-12-02T15:50:20Z"
-    },
-    {
-     "workflow": "Оракулы дома зелёные (sovereign check)",
-     "conclusion": "failure",
-     "sha": "9d6ad1f3",
-     "id": 46919475564,
-     "created": "2026-12-02T15:50:22Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "dogovor",
-   "reds": [
-    {
-     "workflow": "dogovor-guard",
-     "conclusion": "failure",
-     "sha": "22bd4a7a",
-     "id": 46893305107,
-     "created": "2026-12-02T13:36:30Z"
-    },
-    {
-     "workflow": "dom-avtomat",
-     "conclusion": "failure",
-     "sha": "22bd4a7a",
-     "id": 46893305073,
-     "created": "2026-12-02T13:36:30Z"
+     "sha": "e909f7ea",
+     "id": 47113838891,
+     "created": "2026-12-03T13:15:39Z"
     }
    ],
    "state": "реран отправлен"
   },
   {
-   "repo": "polymath-os",
-   "reds": [
-    {
-     "workflow": "npm_and_yarn in /. for cross-spawn - Update #1748569026",
-     "conclusion": "failure",
-     "sha": "a544c2bc",
-     "id": 46867214266,
-     "created": "2026-12-02T11:02:25Z"
-    },
-    {
-     "workflow": "npm_and_yarn in /. for minimatch - Update #1748569017",
-     "conclusion": "failure",
-     "sha": "a544c2bc",
-     "id": 46867214458,
-     "created": "2026-12-02T11:02:25Z"
-    },
-    {
-     "workflow": "npm_and_yarn in /. for ws - Update #1748569019",
-     "conclusion": "failure",
-     "sha": "a544c2bc",
-     "id": 46867214596,
-     "created": "2026-12-02T11:02:25Z"
-    }
-   ],
-   "state": "долг"
-  },
-  {
    "repo": "khozyain",
    "reds": [
     {
-     "workflow": ".github/workflows/canon-lint.yml",
+     "workflow": "ХОЗЯИН · ночной обход дома",
      "conclusion": "failure",
-     "sha": "5ea8c82a",
-     "id": 46862111988,
-     "created": "2026-12-02T10:31:55Z"
+     "sha": "cb60f0a4",
+     "id": 47093420418,
+     "created": "2026-12-03T11:11:02Z"
     }
    ],
-   "state": "долг"
+   "state": "реран отправлен"
   },
   {
    "repo": "repo-seed",
@@ -141,17 +53,7 @@
    "state": "долг"
   }
  ],
- "membrane_holes": [
-  {
-   "repo": "phoenix-engine",
-   "missing": [
-    "AGENTS.md",
-    "SECURITY.md",
-    "CODEOWNERS",
-    "LICENSE"
-   ]
-  }
- ],
+ "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (чужая живая волна — не трогаем); singulyar×5 (чужая живая волна — не трогаем); dogovor×2 (реран отправлен); polymath-os×3 (долг); khozyain×1 (долг); repo-seed×1 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (реран отправлен); khozyain×1 (реран отправлен); repo-seed×1 (долг)"
 }
