@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "owner": "rtynbirf",
- "measured": "2026-12-03 00:00 UTC",
+ "measured": "2026-12-03 06:35 UTC",
  "total_repos": 91,
  "live": 90,
  "archived": 1,
- "total_kb": 1740606,
+ "total_kb": 1740720,
  "todo": [
   {
    "kind": "клининг",
@@ -15,7 +15,7 @@
  "repos": [
   {
    "name": "singulyar",
-   "size_kb": 840259,
+   "size_kb": 840305,
    "archived": false,
    "fork": false,
    "description": "СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + 52 двери · PWA (офлайн, без слежки)",
@@ -26,11 +26,11 @@
     "player",
     "ruvson"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "index",
-   "size_kb": 135860,
+   "size_kb": 135888,
    "archived": false,
    "fork": false,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
@@ -41,7 +41,7 @@
     "projects-registry",
     "ssot"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "polimat-hub",
@@ -93,7 +93,7 @@
   },
   {
    "name": "rtynbirf",
-   "size_kb": 29005,
+   "size_kb": 29015,
    "archived": false,
    "fork": false,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета",
@@ -108,7 +108,7 @@
     "profile",
     "swarm"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "ruvson",
@@ -562,7 +562,7 @@
   },
   {
    "name": "nous",
-   "size_kb": 6570,
+   "size_kb": 6567,
    "archived": false,
    "fork": false,
    "description": "НОУС — эмерджентное сингулярное репо: конституция для человека и агентов, ТЗ форжа ISO, дорожная карта, контур исполнения",
@@ -575,11 +575,11 @@
     "python",
     "singularity"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "cell-swarm",
-   "size_kb": 6562,
+   "size_kb": 6564,
    "archived": false,
    "fork": false,
    "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя",
@@ -592,7 +592,7 @@
     "self-healing",
     "swarm"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "rent-mechanism-q43",
@@ -642,7 +642,7 @@
   },
   {
    "name": "repo-doctrine",
-   "size_kb": 6061,
+   "size_kb": 6079,
    "archived": false,
    "fork": false,
    "description": "Доктрина настройки GitHub-репозиториев: человеком для человека. Чек-листы флагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта.",
@@ -655,7 +655,7 @@
     "pid1",
     "python"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "runtime-protocol",
@@ -1087,7 +1087,7 @@
   },
   {
    "name": "polymat-hive",
-   "size_kb": 2837,
+   "size_kb": 2838,
    "archived": false,
    "fork": false,
    "description": "🐝 Живой репозиторий-организм: экипаж автономных AI-агентов в GitHub Actions — Copilot, локальный GGUF-нейромозг или инстинкты. Открой issue — экипаж ответит.",
@@ -1104,7 +1104,7 @@
     "polymat",
     "russian"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "free-man",
@@ -1262,7 +1262,7 @@
   },
   {
    "name": "factum",
-   "size_kb": 2257,
+   "size_kb": 2265,
    "archived": false,
    "fork": false,
    "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",
@@ -1273,7 +1273,7 @@
     "pid1",
     "python"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "inv-automat",
@@ -1361,7 +1361,7 @@
   },
   {
    "name": "meta",
-   "size_kb": 1644,
+   "size_kb": 1648,
    "archived": false,
    "fork": false,
    "description": "МЕТА-КАРТА вселенной из публичного API. Подделка = красный CI.",
@@ -1376,7 +1376,7 @@
     "pid1",
     "snapshot"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "phoenix-engine",
@@ -1389,6 +1389,7 @@
     "github-pages",
     "interactive",
     "knowledge-graph",
+    "pid1",
     "polimat",
     "provenance",
     "vanilla-js"
@@ -1458,6 +1459,7 @@
     "archive",
     "backup",
     "mirror",
+    "pid1",
     "polimat",
     "vault"
    ],
@@ -1474,6 +1476,7 @@
     "browser-extension",
     "chrome",
     "house",
+    "pid1",
     "shield"
    ],
    "pushed_at": "2026-12-02"

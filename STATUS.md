@@ -1,6 +1,6 @@
 # STATUS — живой реестр аккаунта rtynbirf
 
-Пересчитано автоматом: **2026-12-03 00:00 UTC** (cron каждый час). Это не декларация — это замер.
+Пересчитано автоматом: **2026-12-03 06:35 UTC** (cron каждый час). Это не декларация — это замер.
 
 **Репо: 91** (живых 90, архив 1) · **Вес: 1700 МБ**
 
@@ -8,12 +8,12 @@
 
 | Репо | МБ | topics | описание, зн | push |
 |---|---|---|---|---|
-| [singulyar](https://github.com/rtynbirf/singulyar) | 820.6 | 5 | 138 | 2026-12-02 |
-| [index](https://github.com/rtynbirf/index) | 132.7 | 5 | 60 | 2026-12-02 |
+| [singulyar](https://github.com/rtynbirf/singulyar) | 820.6 | 5 | 138 | 2026-12-03 |
+| [index](https://github.com/rtynbirf/index) | 132.7 | 5 | 60 | 2026-12-03 |
 | [polimat-hub](https://github.com/rtynbirf/polimat-hub) | 105.9 | 6 | 109 | 2026-12-02 |
 | [voice-atlas-llm](https://github.com/rtynbirf/voice-atlas-llm) | 69.4 | 8 | 141 | 2026-12-02 |
 | [polymath-core](https://github.com/rtynbirf/polymath-core) | 54.0 | 4 | 18 | 2026-12-02 |
-| [rtynbirf](https://github.com/rtynbirf/rtynbirf) | 28.3 | 9 | 117 | 2026-12-02 |
+| [rtynbirf](https://github.com/rtynbirf/rtynbirf) | 28.3 | 9 | 117 | 2026-12-03 |
 | [ruvson](https://github.com/rtynbirf/ruvson) | 20.8 | 4 | 12 | 2026-12-02 |
 | [domovoy](https://github.com/rtynbirf/domovoy) | 18.9 | 4 | 14 | 2026-12-02 |
 | [H-PE11-PHOENIX](https://github.com/rtynbirf/H-PE11-PHOENIX) | 17.5 | 6 | 134 | 2026-12-02 |
@@ -43,12 +43,12 @@
 | [polymath-atlas-v107](https://github.com/rtynbirf/polymath-atlas-v107) | 6.7 | 4 | 176 | 2026-12-02 |
 | [os-forge](https://github.com/rtynbirf/os-forge) | 6.4 | 6 | 251 | 2026-12-02 |
 | [karaoke-dream](https://github.com/rtynbirf/karaoke-dream) | 6.4 | 6 | 173 | 2026-12-02 |
-| [nous](https://github.com/rtynbirf/nous) | 6.4 | 7 | 121 | 2026-12-02 |
-| [cell-swarm](https://github.com/rtynbirf/cell-swarm) | 6.4 | 7 | 96 | 2026-12-02 |
+| [nous](https://github.com/rtynbirf/nous) | 6.4 | 7 | 121 | 2026-12-03 |
+| [cell-swarm](https://github.com/rtynbirf/cell-swarm) | 6.4 | 7 | 96 | 2026-12-03 |
 | [rent-mechanism-q43](https://github.com/rtynbirf/rent-mechanism-q43) | 6.3 | 6 | 124 | 2026-12-02 |
 | [web-evolution-1991-2026](https://github.com/rtynbirf/web-evolution-1991-2026) | 6.2 | 6 | 122 | 2026-12-02 |
 | [.github](https://github.com/rtynbirf/.github) | 6.2 | 4 | 59 | 2026-12-02 |
-| [repo-doctrine](https://github.com/rtynbirf/repo-doctrine) | 5.9 | 7 | 159 | 2026-12-02 |
+| [repo-doctrine](https://github.com/rtynbirf/repo-doctrine) | 5.9 | 7 | 159 | 2026-12-03 |
 | [runtime-protocol](https://github.com/rtynbirf/runtime-protocol) | 5.9 | 6 | 135 | 2026-12-02 |
 | [cell-rs](https://github.com/rtynbirf/cell-rs) | 5.6 | 6 | 117 | 2026-12-02 |
 | [task-graph-propagator](https://github.com/rtynbirf/task-graph-propagator) | 5.4 | 5 | 129 | 2026-12-02 |
@@ -75,7 +75,7 @@
 | [door-zero](https://github.com/rtynbirf/door-zero) | 2.8 | 9 | 101 | 2026-12-02 |
 | [kb](https://github.com/rtynbirf/kb) | 2.8 | 5 | 60 | 2026-12-02 |
 | [combain-v2](https://github.com/rtynbirf/combain-v2) | 2.8 | 4 | 34 | 2026-12-02 |
-| [polymat-hive](https://github.com/rtynbirf/polymat-hive) | 2.8 | 11 | 157 | 2026-12-02 |
+| [polymat-hive](https://github.com/rtynbirf/polymat-hive) | 2.8 | 11 | 157 | 2026-12-03 |
 | [free-man](https://github.com/rtynbirf/free-man) | 2.7 | 11 | 139 | 2026-12-02 |
 | [yazyk-skvoz-epohi](https://github.com/rtynbirf/yazyk-skvoz-epohi) | 2.7 | 7 | 205 | 2026-12-02 |
 | [domovoy-ritual](https://github.com/rtynbirf/domovoy-ritual) | 2.6 | 6 | 141 | 2026-12-02 |
@@ -85,19 +85,19 @@
 | [singulyar-a0-audit](https://github.com/rtynbirf/singulyar-a0-audit) | 2.4 | 13 | 84 | 2026-12-02 |
 | [noosetka](https://github.com/rtynbirf/noosetka) | 2.3 | 6 | 141 | 2026-12-02 |
 | [relomat](https://github.com/rtynbirf/relomat) | 2.3 | 5 | 202 | 2026-12-02 |
-| [factum](https://github.com/rtynbirf/factum) | 2.2 | 5 | 131 | 2026-12-02 |
+| [factum](https://github.com/rtynbirf/factum) | 2.2 | 5 | 131 | 2026-12-03 |
 | [inv-automat](https://github.com/rtynbirf/inv-automat) | 2.2 | 5 | 141 | 2026-12-02 |
 | [repo-seed](https://github.com/rtynbirf/repo-seed) | 2.1 | 5 | 124 | 2026-12-02 |
 | [code](https://github.com/rtynbirf/code) | 1.9 | 5 | 48 | 2026-12-02 |
 | [nemoy-svidetel](https://github.com/rtynbirf/nemoy-svidetel) | 1.7 | 8 | 150 | 2026-12-02 |
 | [meta-layer-kit](https://github.com/rtynbirf/meta-layer-kit) | 1.6 | 11 | 49 | 2026-12-02 |
-| [meta](https://github.com/rtynbirf/meta) | 1.6 | 9 | 62 | 2026-12-02 |
-| [phoenix-engine](https://github.com/rtynbirf/phoenix-engine) | 1.6 | 7 | 174 | 2026-12-02 |
+| [meta](https://github.com/rtynbirf/meta) | 1.6 | 9 | 62 | 2026-12-03 |
+| [phoenix-engine](https://github.com/rtynbirf/phoenix-engine) | 1.6 | 8 | 174 | 2026-12-02 |
 | [disciplina-myshleniya](https://github.com/rtynbirf/disciplina-myshleniya) | 1.2 | 6 | 243 | 2026-12-02 |
 | [genesis-v05](https://github.com/rtynbirf/genesis-v05) | 1.1 | 11 | 143 | 2026-12-02 |
 | [lex-domus](https://github.com/rtynbirf/lex-domus) | 1.0 | 6 | 99 | 2026-12-02 |
-| [mirror-vault](https://github.com/rtynbirf/mirror-vault) | 0.4 | 5 | 167 | 2026-12-02 |
-| [svobodny-dom](https://github.com/rtynbirf/svobodny-dom) | 0.4 | 5 | 224 | 2026-12-02 |
+| [mirror-vault](https://github.com/rtynbirf/mirror-vault) | 0.4 | 6 | 167 | 2026-12-02 |
+| [svobodny-dom](https://github.com/rtynbirf/svobodny-dom) | 0.4 | 6 | 224 | 2026-12-02 |
 
 ## Недоделки (авто-контроль)
 
