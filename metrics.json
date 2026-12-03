@@ -1,15 +1,15 @@
 {
  "schema": 1,
  "owner": "rtynbirf",
- "measured": "2026-12-03 06:49 UTC",
+ "measured": "2026-12-03 08:31 UTC",
  "total_repos": 91,
  "live": 90,
  "archived": 1,
- "total_kb": 1740720,
+ "total_kb": 1740680,
  "todo": [
   {
    "kind": "клининг",
-   "what": "FAT>1МБ: singulyar 821МБ, index 133МБ, polimat-hub 106МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 28МБ, ruvson 21МБ, domovoy 19МБ, H-PE11-PHOENIX 18МБ, ekspozicii 16МБ, polymath-gen 15МБ, red-thread-debt-audit 14МБ, ekonomika 13МБ, revo 12МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 12МБ, polimat-task174 11МБ, uace-pml 10МБ, polymath-atlas 9МБ, polymath-os 9МБ, neutral-browser 8МБ, uace 8МБ, polymath-tools-atlas 8МБ, language-through-the-ages 8МБ, ruvson-rse2 7МБ, ruvson-lyrics 7МБ, commons 7МБ, release-vault 7МБ, domovoy-tweaker 7МБ, global-video-platforms-registry 7МБ, cell65-host 7МБ, polymath-atlas-v107 7МБ, os-forge 6МБ, karaoke-dream 6МБ, nous 6МБ, cell-swarm 6МБ, rent-mechanism-q43 6МБ, web-evolution-1991-2026 6МБ, .github 6МБ, repo-doctrine 6МБ, runtime-protocol 6МБ, cell-rs 6МБ, task-graph-propagator 5МБ, github-doctrine 5МБ, windows-chronicle 5МБ, github-runbook 5МБ, singulyar-llm 5МБ, agryp 4МБ, domovenok 4МБ, invariant-manifest 4МБ, polymath-multiagent 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, karta 4МБ, hologram 3МБ, edinyy-svod 3МБ, khozyain 3МБ, global-practice-atlas 3МБ, polymath-stckg-core 3МБ, lfs-core 3МБ, uace-polymat 3МБ, rumu 3МБ, assembly-protocol 3МБ, lex-naturae 3МБ, door-zero 3МБ, kb 3МБ, combain-v2 3МБ, polymat-hive 3МБ, free-man 3МБ, yazyk-skvoz-epohi 3МБ, domovoy-ritual 3МБ, fond-host 3МБ, dogovor 2МБ, linguistic-code 2МБ, singulyar-a0-audit 2МБ, noosetka 2МБ, relomat 2МБ, factum 2МБ, inv-automat 2МБ, repo-seed 2МБ, code 2МБ, nemoy-svidetel 2МБ, meta-layer-kit 2МБ, meta 2МБ, phoenix-engine 2МБ, disciplina-myshleniya 1МБ, genesis-v05 1МБ, lex-domus 1МБ"
+   "what": "FAT>1МБ: singulyar 821МБ, index 133МБ, polimat-hub 106МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 28МБ, ruvson 21МБ, domovoy 19МБ, H-PE11-PHOENIX 18МБ, ekspozicii 16МБ, polymath-gen 15МБ, red-thread-debt-audit 14МБ, ekonomika 13МБ, revo 12МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 12МБ, polimat-task174 11МБ, uace-pml 10МБ, polymath-atlas 9МБ, polymath-os 9МБ, neutral-browser 8МБ, uace 8МБ, polymath-tools-atlas 8МБ, language-through-the-ages 8МБ, ruvson-rse2 7МБ, ruvson-lyrics 7МБ, commons 7МБ, release-vault 7МБ, domovoy-tweaker 7МБ, global-video-platforms-registry 7МБ, cell65-host 7МБ, polymath-atlas-v107 7МБ, os-forge 6МБ, karaoke-dream 6МБ, nous 6МБ, cell-swarm 6МБ, rent-mechanism-q43 6МБ, web-evolution-1991-2026 6МБ, .github 6МБ, repo-doctrine 6МБ, runtime-protocol 6МБ, cell-rs 6МБ, task-graph-propagator 5МБ, github-doctrine 5МБ, windows-chronicle 5МБ, github-runbook 5МБ, singulyar-llm 5МБ, agryp 4МБ, domovenok 4МБ, invariant-manifest 4МБ, polymath-multiagent 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, karta 4МБ, hologram 3МБ, edinyy-svod 3МБ, khozyain 3МБ, global-practice-atlas 3МБ, polymath-stckg-core 3МБ, lfs-core 3МБ, uace-polymat 3МБ, rumu 3МБ, assembly-protocol 3МБ, lex-naturae 3МБ, door-zero 3МБ, kb 3МБ, combain-v2 3МБ, polymat-hive 3МБ, free-man 3МБ, yazyk-skvoz-epohi 3МБ, domovoy-ritual 3МБ, fond-host 3МБ, dogovor 2МБ, linguistic-code 2МБ, singulyar-a0-audit 2МБ, noosetka 2МБ, relomat 2МБ, inv-automat 2МБ, repo-seed 2МБ, factum 2МБ, code 2МБ, nemoy-svidetel 2МБ, meta 2МБ, meta-layer-kit 2МБ, phoenix-engine 2МБ, disciplina-myshleniya 1МБ, genesis-v05 1МБ, lex-domus 1МБ"
   }
  ],
  "repos": [
@@ -30,7 +30,7 @@
   },
   {
    "name": "index",
-   "size_kb": 135888,
+   "size_kb": 135943,
    "archived": false,
    "fork": false,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
@@ -93,7 +93,7 @@
   },
   {
    "name": "rtynbirf",
-   "size_kb": 29015,
+   "size_kb": 29046,
    "archived": false,
    "fork": false,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета",
@@ -341,7 +341,7 @@
     "python",
     "sovereignty"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "neutral-browser",
@@ -1243,7 +1243,7 @@
     "polytopy",
     "worlds"
    ],
-   "pushed_at": "2026-12-02"
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "relomat",
@@ -1259,21 +1259,6 @@
     "typed-relations"
    ],
    "pushed_at": "2026-12-02"
-  },
-  {
-   "name": "factum",
-   "size_kb": 2265,
-   "archived": false,
-   "fork": false,
-   "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",
-   "topics": [
-    "alife",
-    "emergence",
-    "fsm",
-    "pid1",
-    "python"
-   ],
-   "pushed_at": "2026-12-03"
   },
   {
    "name": "inv-automat",
@@ -1304,6 +1289,21 @@
     "template"
    ],
    "pushed_at": "2026-12-02"
+  },
+  {
+   "name": "factum",
+   "size_kb": 2115,
+   "archived": false,
+   "fork": false,
+   "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",
+   "topics": [
+    "alife",
+    "emergence",
+    "fsm",
+    "pid1",
+    "python"
+   ],
+   "pushed_at": "2026-12-03"
   },
   {
    "name": "code",
@@ -1339,6 +1339,25 @@
    "pushed_at": "2026-12-02"
   },
   {
+   "name": "meta",
+   "size_kb": 1672,
+   "archived": false,
+   "fork": false,
+   "description": "МЕТА-КАРТА вселенной из публичного API. Подделка = красный CI.",
+   "topics": [
+    "automation",
+    "ci-cd",
+    "drift-detection",
+    "github-actions",
+    "gitops",
+    "governance",
+    "meta-map",
+    "pid1",
+    "snapshot"
+   ],
+   "pushed_at": "2026-12-03"
+  },
+  {
    "name": "meta-layer-kit",
    "size_kb": 1662,
    "archived": false,
@@ -1358,25 +1377,6 @@
     "snapshot"
    ],
    "pushed_at": "2026-12-02"
-  },
-  {
-   "name": "meta",
-   "size_kb": 1648,
-   "archived": false,
-   "fork": false,
-   "description": "МЕТА-КАРТА вселенной из публичного API. Подделка = красный CI.",
-   "topics": [
-    "automation",
-    "ci-cd",
-    "drift-detection",
-    "github-actions",
-    "gitops",
-    "governance",
-    "meta-map",
-    "pid1",
-    "snapshot"
-   ],
-   "pushed_at": "2026-12-03"
   },
   {
    "name": "phoenix-engine",
