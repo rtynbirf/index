@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "owner": "rtynbirf",
- "measured": "2026-12-02 19:16 UTC",
+ "measured": "2026-12-03 00:00 UTC",
  "total_repos": 91,
  "live": 90,
  "archived": 1,
- "total_kb": 1740615,
+ "total_kb": 1740606,
  "todo": [
   {
    "kind": "клининг",
-   "what": "FAT>1МБ: singulyar 821МБ, index 133МБ, polimat-hub 106МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 28МБ, ruvson 21МБ, domovoy 19МБ, H-PE11-PHOENIX 18МБ, ekspozicii 16МБ, polymath-gen 15МБ, red-thread-debt-audit 14МБ, ekonomika 13МБ, revo 12МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 12МБ, polimat-task174 11МБ, uace-pml 10МБ, polymath-atlas 9МБ, polymath-os 9МБ, neutral-browser 8МБ, uace 8МБ, polymath-tools-atlas 8МБ, language-through-the-ages 8МБ, ruvson-rse2 7МБ, ruvson-lyrics 7МБ, commons 7МБ, release-vault 7МБ, domovoy-tweaker 7МБ, global-video-platforms-registry 7МБ, cell65-host 7МБ, polymath-atlas-v107 7МБ, os-forge 6МБ, karaoke-dream 6МБ, nous 6МБ, cell-swarm 6МБ, rent-mechanism-q43 6МБ, web-evolution-1991-2026 6МБ, .github 6МБ, repo-doctrine 6МБ, runtime-protocol 6МБ, cell-rs 6МБ, task-graph-propagator 5МБ, github-doctrine 5МБ, windows-chronicle 5МБ, github-runbook 5МБ, singulyar-llm 5МБ, agryp 4МБ, domovenok 4МБ, invariant-manifest 4МБ, polymath-multiagent 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, karta 4МБ, hologram 3МБ, edinyy-svod 3МБ, khozyain 3МБ, global-practice-atlas 3МБ, polymath-stckg-core 3МБ, lfs-core 3МБ, uace-polymat 3МБ, rumu 3МБ, assembly-protocol 3МБ, lex-naturae 3МБ, door-zero 3МБ, kb 3МБ, combain-v2 3МБ, polymat-hive 3МБ, free-man 3МБ, yazyk-skvoz-epohi 3МБ, domovoy-ritual 3МБ, fond-host 3МБ, dogovor 2МБ, linguistic-code 2МБ, singulyar-a0-audit 2МБ, noosetka 2МБ, relomat 2МБ, inv-automat 2МБ, factum 2МБ, repo-seed 2МБ, code 2МБ, nemoy-svidetel 2МБ, meta-layer-kit 2МБ, meta 2МБ, phoenix-engine 2МБ, disciplina-myshleniya 1МБ, genesis-v05 1МБ, lex-domus 1МБ"
+   "what": "FAT>1МБ: singulyar 821МБ, index 133МБ, polimat-hub 106МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 28МБ, ruvson 21МБ, domovoy 19МБ, H-PE11-PHOENIX 18МБ, ekspozicii 16МБ, polymath-gen 15МБ, red-thread-debt-audit 14МБ, ekonomika 13МБ, revo 12МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 12МБ, polimat-task174 11МБ, uace-pml 10МБ, polymath-atlas 9МБ, polymath-os 9МБ, neutral-browser 8МБ, uace 8МБ, polymath-tools-atlas 8МБ, language-through-the-ages 8МБ, ruvson-rse2 7МБ, ruvson-lyrics 7МБ, commons 7МБ, release-vault 7МБ, domovoy-tweaker 7МБ, global-video-platforms-registry 7МБ, cell65-host 7МБ, polymath-atlas-v107 7МБ, os-forge 6МБ, karaoke-dream 6МБ, nous 6МБ, cell-swarm 6МБ, rent-mechanism-q43 6МБ, web-evolution-1991-2026 6МБ, .github 6МБ, repo-doctrine 6МБ, runtime-protocol 6МБ, cell-rs 6МБ, task-graph-propagator 5МБ, github-doctrine 5МБ, windows-chronicle 5МБ, github-runbook 5МБ, singulyar-llm 5МБ, agryp 4МБ, domovenok 4МБ, invariant-manifest 4МБ, polymath-multiagent 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, karta 4МБ, hologram 3МБ, edinyy-svod 3МБ, khozyain 3МБ, global-practice-atlas 3МБ, polymath-stckg-core 3МБ, lfs-core 3МБ, uace-polymat 3МБ, rumu 3МБ, assembly-protocol 3МБ, lex-naturae 3МБ, door-zero 3МБ, kb 3МБ, combain-v2 3МБ, polymat-hive 3МБ, free-man 3МБ, yazyk-skvoz-epohi 3МБ, domovoy-ritual 3МБ, fond-host 3МБ, dogovor 2МБ, linguistic-code 2МБ, singulyar-a0-audit 2МБ, noosetka 2МБ, relomat 2МБ, factum 2МБ, inv-automat 2МБ, repo-seed 2МБ, code 2МБ, nemoy-svidetel 2МБ, meta-layer-kit 2МБ, meta 2МБ, phoenix-engine 2МБ, disciplina-myshleniya 1МБ, genesis-v05 1МБ, lex-domus 1МБ"
   }
  ],
  "repos": [
   {
    "name": "singulyar",
-   "size_kb": 840269,
+   "size_kb": 840259,
    "archived": false,
    "fork": false,
    "description": "СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + 52 двери · PWA (офлайн, без слежки)",
@@ -30,7 +30,7 @@
   },
   {
    "name": "index",
-   "size_kb": 135831,
+   "size_kb": 135860,
    "archived": false,
    "fork": false,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
@@ -93,7 +93,7 @@
   },
   {
    "name": "rtynbirf",
-   "size_kb": 28980,
+   "size_kb": 29005,
    "archived": false,
    "fork": false,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета",
@@ -140,7 +140,7 @@
   },
   {
    "name": "H-PE11-PHOENIX",
-   "size_kb": 17944,
+   "size_kb": 17961,
    "archived": false,
    "fork": false,
    "description": "PHOENIX-11: ворклог операций TH-* (журнал неповторимых результатов), сборки WinPE, сессии. Правила ведения — в rtynbirf/repo-doctrine.",
@@ -216,7 +216,7 @@
   },
   {
    "name": "revo",
-   "size_kb": 12685,
+   "size_kb": 12703,
    "archived": false,
    "fork": false,
    "description": "REVO — автономный прототип метода Reve: layout → render",
@@ -327,7 +327,7 @@
   },
   {
    "name": "polymath-os",
-   "size_kb": 9086,
+   "size_kb": 9109,
    "archived": false,
    "fork": false,
    "description": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. 290 tests green.",
@@ -403,7 +403,7 @@
   },
   {
    "name": "ruvson-rse2",
-   "size_kb": 7401,
+   "size_kb": 7405,
    "archived": false,
    "fork": false,
    "description": "RUVSON SINGULARITY ENGINE v2 (RSE-2): станок одной песни Шаг 0-6 на мировых трендах 2023-2026 (Mel-Band RoFormer, Seed-VC, OpenVoice+петля, kNN-VC, CREPE-судья). Голос RUVSON.",
@@ -419,7 +419,7 @@
   },
   {
    "name": "ruvson-lyrics",
-   "size_kb": 7204,
+   "size_kb": 7212,
    "archived": false,
    "fork": false,
    "description": "RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP",
@@ -546,7 +546,7 @@
   },
   {
    "name": "karaoke-dream",
-   "size_kb": 6586,
+   "size_kb": 6589,
    "archived": false,
    "fork": false,
    "description": "Браузерное караоке мечты: неон, гид-вокал, оценка голоса в реальном времени и Зелёный коридор — тональность подстраивается под певца. Vanilla JS + WebAudio, zero-dependency.",
@@ -562,7 +562,7 @@
   },
   {
    "name": "nous",
-   "size_kb": 6568,
+   "size_kb": 6570,
    "archived": false,
    "fork": false,
    "description": "НОУС — эмерджентное сингулярное репо: конституция для человека и агентов, ТЗ форжа ISO, дорожная карта, контур исполнения",
@@ -579,7 +579,7 @@
   },
   {
    "name": "cell-swarm",
-   "size_kb": 6550,
+   "size_kb": 6562,
    "archived": false,
    "fork": false,
    "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя",
@@ -628,7 +628,7 @@
   },
   {
    "name": ".github",
-   "size_kb": 6291,
+   "size_kb": 6308,
    "archived": false,
    "fork": false,
    "description": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды",
@@ -642,7 +642,7 @@
   },
   {
    "name": "repo-doctrine",
-   "size_kb": 6245,
+   "size_kb": 6061,
    "archived": false,
    "fork": false,
    "description": "Доктрина настройки GitHub-репозиториев: человеком для человека. Чек-листы флагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта.",
@@ -721,7 +721,7 @@
   },
   {
    "name": "windows-chronicle",
-   "size_kb": 5340,
+   "size_kb": 5344,
    "archived": false,
    "fork": false,
    "description": "Полная хроника Microsoft Windows 1985-2026: все версии, боли пользователей, продвижение, рейтинг двух полюсов",
@@ -1178,7 +1178,7 @@
   },
   {
    "name": "dogovor",
-   "size_kb": 2440,
+   "size_kb": 2452,
    "archived": false,
    "fork": false,
    "description": "Договор агента: правила, которыми роя связывает себя сам. Правило = карточка 6 строк + автомат. Страж на каждый пуш.",
@@ -1261,6 +1261,21 @@
    "pushed_at": "2026-12-02"
   },
   {
+   "name": "factum",
+   "size_kb": 2257,
+   "archived": false,
+   "fork": false,
+   "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",
+   "topics": [
+    "alife",
+    "emergence",
+    "fsm",
+    "pid1",
+    "python"
+   ],
+   "pushed_at": "2026-12-02"
+  },
+  {
    "name": "inv-automat",
    "size_kb": 2250,
    "archived": false,
@@ -1272,21 +1287,6 @@
     "pid1",
     "polimat",
     "state-machine"
-   ],
-   "pushed_at": "2026-12-02"
-  },
-  {
-   "name": "factum",
-   "size_kb": 2248,
-   "archived": false,
-   "fork": false,
-   "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",
-   "topics": [
-    "alife",
-    "emergence",
-    "fsm",
-    "pid1",
-    "python"
    ],
    "pushed_at": "2026-12-02"
   },
@@ -1380,7 +1380,7 @@
   },
   {
    "name": "phoenix-engine",
-   "size_kb": 1642,
+   "size_kb": 1644,
    "archived": false,
    "fork": false,
    "description": "PHOENIX ENGINE · живой атлас Полимат-Универсума: обнаружение, связи, время, свидетельства. GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО",
