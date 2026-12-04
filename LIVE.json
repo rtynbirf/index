@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated": "2026-12-03T21:44:37.988239+03:00",
- "run_id": "47176702868",
+ "generated": "2026-12-04T12:56:55.244485+03:00",
+ "run_id": "47310782126",
  "counts": {
   "repos_total": 91,
   "active": 90,
   "archived": 1,
   "public": 91,
   "private": 0,
-  "issues_open": 8,
+  "issues_open": 11,
   "issues_closed": 426,
   "prs_open": 0
  },
@@ -17,11 +17,50 @@
    "repo": "repo-doctrine",
    "reds": [
     {
-     "workflow": "pin-drift-watch",
+     "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "e909f7ea",
-     "id": 47113838891,
-     "created": "2026-12-03T13:15:39Z"
+     "sha": "af4ae97e",
+     "id": 47284364666,
+     "created": "2026-12-04T06:49:44Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "meta",
+   "reds": [
+    {
+     "workflow": "meta-drift",
+     "conclusion": "failure",
+     "sha": "c5acf91f",
+     "id": 47284276942,
+     "created": "2026-12-04T06:49:04Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "nous",
+   "reds": [
+    {
+     "workflow": "ci",
+     "conclusion": "failure",
+     "sha": "5775ee0b",
+     "id": 47284294710,
+     "created": "2026-12-04T06:49:12Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "hologram",
+   "reds": [
+    {
+     "workflow": "ГОЛОГРАММА · целое из репо",
+     "conclusion": "failure",
+     "sha": "ac44abc8",
+     "id": 47283595251,
+     "created": "2026-12-04T06:43:52Z"
     }
    ],
    "state": "реран отправлен"
@@ -32,28 +71,61 @@
     {
      "workflow": "ХОЗЯИН · ночной обход дома",
      "conclusion": "failure",
-     "sha": "cb60f0a4",
-     "id": 47093420418,
-     "created": "2026-12-03T11:11:02Z"
+     "sha": "ce7080cc",
+     "id": 47283709799,
+     "created": "2026-12-04T06:44:44Z"
     }
    ],
    "state": "реран отправлен"
   },
   {
-   "repo": "repo-seed",
+   "repo": "dogovor",
    "reds": [
     {
-     "workflow": ".github/workflows/ci.yml",
+     "workflow": "dogovor-guard",
      "conclusion": "failure",
-     "sha": "03207203",
-     "id": 46864644394,
-     "created": "2026-12-02T10:47:01Z"
+     "sha": "428ee9fb",
+     "id": 47283544247,
+     "created": "2026-12-04T06:43:28Z"
+    },
+    {
+     "workflow": "dom-avtomat",
+     "conclusion": "failure",
+     "sha": "428ee9fb",
+     "id": 47283544250,
+     "created": "2026-12-04T06:43:28Z"
     }
    ],
-   "state": "долг"
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "disciplina-myshleniya",
+   "reds": [
+    {
+     "workflow": "дисциплина",
+     "conclusion": "failure",
+     "sha": "9abaf3c0",
+     "id": 47283542419,
+     "created": "2026-12-04T06:43:27Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "karta",
+   "reds": [
+    {
+     "workflow": "СТОРОЖ (взаимный пульс)",
+     "conclusion": "failure",
+     "sha": "bfddecc3",
+     "id": 47311215416,
+     "created": "2026-12-04T09:56:31Z"
+    }
+   ],
+   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (реран отправлен); khozyain×1 (реран отправлен); repo-seed×1 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (реран отправлен); meta×1 (реран отправлен); nous×1 (реран отправлен); hologram×1 (реран отправлен); khozyain×1 (реран отправлен); dogovor×2 (реран отправлен); disciplina-myshleniya×1 (реран отправлен); karta×1 (реран отправлен)"
 }
