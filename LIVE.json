@@ -1,115 +1,43 @@
 {
  "schema": 1,
- "generated": "2026-12-04T12:56:55.244485+03:00",
- "run_id": "47310782126",
+ "generated": "2026-12-04T21:55:33.993315+03:00",
+ "run_id": "47402429149",
  "counts": {
   "repos_total": 91,
   "active": 90,
   "archived": 1,
   "public": 91,
   "private": 0,
-  "issues_open": 11,
-  "issues_closed": 426,
-  "prs_open": 0
+  "issues_open": 14,
+  "issues_closed": 432,
+  "prs_open": 2
  },
  "red": [
+  {
+   "repo": "singulyar",
+   "reds": [
+    {
+     "workflow": "Оракулы дома зелёные (sovereign check)",
+     "conclusion": "failure",
+     "sha": "cc760a6c",
+     "id": 47400980626,
+     "created": "2026-12-04T18:44:50Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
   {
    "repo": "repo-doctrine",
    "reds": [
     {
      "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "af4ae97e",
-     "id": 47284364666,
-     "created": "2026-12-04T06:49:44Z"
+     "sha": "8ab58e79",
+     "id": 47398164391,
+     "created": "2026-12-04T18:28:54Z"
     }
    ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "meta",
-   "reds": [
-    {
-     "workflow": "meta-drift",
-     "conclusion": "failure",
-     "sha": "c5acf91f",
-     "id": 47284276942,
-     "created": "2026-12-04T06:49:04Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "nous",
-   "reds": [
-    {
-     "workflow": "ci",
-     "conclusion": "failure",
-     "sha": "5775ee0b",
-     "id": 47284294710,
-     "created": "2026-12-04T06:49:12Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "hologram",
-   "reds": [
-    {
-     "workflow": "ГОЛОГРАММА · целое из репо",
-     "conclusion": "failure",
-     "sha": "ac44abc8",
-     "id": 47283595251,
-     "created": "2026-12-04T06:43:52Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "khozyain",
-   "reds": [
-    {
-     "workflow": "ХОЗЯИН · ночной обход дома",
-     "conclusion": "failure",
-     "sha": "ce7080cc",
-     "id": 47283709799,
-     "created": "2026-12-04T06:44:44Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "dogovor",
-   "reds": [
-    {
-     "workflow": "dogovor-guard",
-     "conclusion": "failure",
-     "sha": "428ee9fb",
-     "id": 47283544247,
-     "created": "2026-12-04T06:43:28Z"
-    },
-    {
-     "workflow": "dom-avtomat",
-     "conclusion": "failure",
-     "sha": "428ee9fb",
-     "id": 47283544250,
-     "created": "2026-12-04T06:43:28Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "disciplina-myshleniya",
-   "reds": [
-    {
-     "workflow": "дисциплина",
-     "conclusion": "failure",
-     "sha": "9abaf3c0",
-     "id": 47283542419,
-     "created": "2026-12-04T06:43:27Z"
-    }
-   ],
-   "state": "реран отправлен"
+   "state": "чужая живая волна — не трогаем"
   },
   {
    "repo": "karta",
@@ -122,10 +50,207 @@
      "created": "2026-12-04T09:56:31Z"
     }
    ],
-   "state": "реран отправлен"
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "hologram",
+   "reds": [
+    {
+     "workflow": "ГОЛОГРАММА · целое из репо",
+     "conclusion": "failure",
+     "sha": "88df5c0a",
+     "id": 47398134697,
+     "created": "2026-12-04T18:28:44Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "khozyain",
+   "reds": [
+    {
+     "workflow": "ХОЗЯИН · ночной обход дома",
+     "conclusion": "failure",
+     "sha": "1607af91",
+     "id": 47364651767,
+     "created": "2026-12-04T15:25:24Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "dogovor",
+   "reds": [
+    {
+     "workflow": "dogovor-guard",
+     "conclusion": "failure",
+     "sha": "5aa72fdd",
+     "id": 47398122498,
+     "created": "2026-12-04T18:28:40Z"
+    },
+    {
+     "workflow": "dom-avtomat",
+     "conclusion": "failure",
+     "sha": "5aa72fdd",
+     "id": 47398122569,
+     "created": "2026-12-04T18:28:40Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "polymat-hive",
+   "reds": [
+    {
+     "workflow": "🧠 Триаж-агент",
+     "conclusion": "failure",
+     "sha": "7a1d313c",
+     "id": 47393571881,
+     "created": "2026-12-04T18:03:11Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "meta",
+   "reds": [
+    {
+     "workflow": "meta-drift",
+     "conclusion": "failure",
+     "sha": "e52f4ece",
+     "id": 47398145142,
+     "created": "2026-12-04T18:28:48Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "H-PE11-PHOENIX",
+   "reds": [
+    {
+     "workflow": ".github/workflows/cra-sla.yml",
+     "conclusion": "failure",
+     "sha": "1910b7d7",
+     "id": 47402637896,
+     "created": "2026-12-04T18:54:13Z"
+    },
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "1910b7d7",
+     "id": 47402639786,
+     "created": "2026-12-04T18:54:14Z"
+    },
+    {
+     "workflow": ".github/workflows/self-audit.yml",
+     "conclusion": "failure",
+     "sha": "1910b7d7",
+     "id": 47402641676,
+     "created": "2026-12-04T18:54:15Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "agryp",
+   "reds": [
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "c9048933",
+     "id": 47402675876,
+     "created": "2026-12-04T18:54:26Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "domovoy-ritual",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "963750fd",
+     "id": 47402736462,
+     "created": "2026-12-04T18:54:48Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "code",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "7d6d2731",
+     "id": 47402706369,
+     "created": "2026-12-04T18:54:37Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "assembly-protocol",
+   "reds": [
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "4303e961",
+     "id": 47402680595,
+     "created": "2026-12-04T18:54:28Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "POLYMATH-ATLAS-GESTALT-CANON",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "554bb331",
+     "id": 47402665628,
+     "created": "2026-12-04T18:54:23Z"
+    },
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "554bb331",
+     "id": 47402668025,
+     "created": "2026-12-04T18:54:23Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "nous",
+   "reds": [
+    {
+     "workflow": "ci",
+     "conclusion": "failure",
+     "sha": "1c527612",
+     "id": 47398151143,
+     "created": "2026-12-04T18:28:50Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "disciplina-myshleniya",
+   "reds": [
+    {
+     "workflow": "дисциплина",
+     "conclusion": "failure",
+     "sha": "a31de590",
+     "id": 47398122777,
+     "created": "2026-12-04T18:28:40Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (реран отправлен); meta×1 (реран отправлен); nous×1 (реран отправлен); hologram×1 (реран отправлен); khozyain×1 (реран отправлен); dogovor×2 (реран отправлен); disciplina-myshleniya×1 (реран отправлен); karta×1 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); karta×1 (чужая живая волна — не трогаем); hologram×1 (чужая живая волна — не трогаем); khozyain×1 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем); polymat-hive×1 (чужая живая волна — не трогаем); meta×1 (чужая живая волна — не трогаем); H-PE11-PHOENIX×3 (чужая живая волна — не трогаем); agryp×1 (чужая живая волна — не трогаем); domovoy-ritual×1 (чужая живая волна — не трогаем); code×1 (чужая живая волна — не трогаем); assembly-protocol×1 (чужая живая волна — не трогаем); POLYMATH-ATLAS-GESTALT-CANON×2 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); disciplina-myshleniya×1 (чужая живая волна — не трогаем)"
 }
