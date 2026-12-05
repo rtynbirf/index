@@ -7,9 +7,9 @@
   {
    "id": ".github",
    "repository": "rtynbirf/.github",
-   "ref": "2a3ac05fc645",
+   "ref": "17178cb8b1cd",
    "status": "ACTIVE",
-   "size_kb": 6278,
+   "size_kb": 6309,
    "description": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды"
   },
   {
@@ -159,9 +159,9 @@
   {
    "id": "factum",
    "repository": "rtynbirf/factum",
-   "ref": "412790a80033",
+   "ref": "b19981fe40fe",
    "status": "ACTIVE",
-   "size_kb": 2185,
+   "size_kb": 2189,
    "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч."
   },
   {
@@ -239,9 +239,9 @@
   {
    "id": "index",
    "repository": "rtynbirf/index",
-   "ref": "3ede6273e314",
+   "ref": "062563b9d9ab",
    "status": "ACTIVE",
-   "size_kb": 135882,
+   "size_kb": 135944,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса"
   },
   {
@@ -271,9 +271,9 @@
   {
    "id": "karta",
    "repository": "rtynbirf/karta",
-   "ref": "a67d9a3d2f72",
+   "ref": "8abf9590135a",
    "status": "ACTIVE",
-   "size_kb": 3340,
+   "size_kb": 3360,
    "description": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ."
   },
   {
@@ -391,9 +391,9 @@
   {
    "id": "noosetka",
    "repository": "rtynbirf/noosetka",
-   "ref": "1111bb427faf",
+   "ref": "6b9e2afad580",
    "status": "ACTIVE",
-   "size_kb": 2215,
+   "size_kb": 2217,
    "description": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render"
   },
   {
@@ -567,9 +567,9 @@
   {
    "id": "rtynbirf",
    "repository": "rtynbirf/rtynbirf",
-   "ref": "e298a35b677d",
+   "ref": "6669badc8c66",
    "status": "ACTIVE",
-   "size_kb": 33844,
+   "size_kb": 33847,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета"
   },
   {
