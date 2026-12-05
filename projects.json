@@ -2,7 +2,7 @@
  "schema": 2,
  "owner": "rtynbirf",
  "generated": "2026-12-05",
- "note": "ref = реальный SHA головного коммита на момент замера; SSOT хаба index · регенерация 89/89 живых тел, drift-ref 0, М-18 исполнение 2026-12-02 (запись в этой строке = факт регенерации)",
+ "note": "ref = фактический SHA головного коммита на момент сверки; актуальность записей проверяется account-organism audit. Активные репозитории аккаунта сверяются с GitHub API; архивные учитываются отдельно.",
  "projects": [
   {
    "id": ".github",
@@ -411,6 +411,14 @@
    "status": "ACTIVE",
    "size_kb": 6613,
    "description": "OS-FORGE v0.1.1 — самодостаточный автономный батник: карта среды (железо+ОС по фактам) → решение → сеть (репозиторий пунктов) → сборка актуальной ОС → готовый ISO с манифестом. Windows (cmd+PowerShell) и Linux (bash+xorriso). Ноль прав администратора."
+  },
+  {
+   "id": "phoenix-engine",
+   "repository": "rtynbirf/phoenix-engine",
+   "ref": "00e0d3088849",
+   "status": "ACTIVE",
+   "size_kb": 1661,
+   "description": "PHOENIX ENGINE · живой атлас Полимат-Универсума: обнаружение, связи, время, свидетельства. GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО"
   },
   {
    "id": "polimat-hub",
