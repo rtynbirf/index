@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-04T21:55:33.993315+03:00",
- "run_id": "47402429149",
+ "generated": "2026-12-05T04:49:35.059959+03:00",
+ "run_id": "47462748902",
  "counts": {
   "repos_total": 91,
   "active": 90,
@@ -9,8 +9,8 @@
   "public": 91,
   "private": 0,
   "issues_open": 14,
-  "issues_closed": 432,
-  "prs_open": 2
+  "issues_closed": 433,
+  "prs_open": 127
  },
  "red": [
   {
@@ -20,24 +20,24 @@
      "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
      "sha": "cc760a6c",
-     "id": 47400980626,
-     "created": "2026-12-04T18:44:50Z"
+     "id": 47447425185,
+     "created": "2026-12-04T23:31:30Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
-   "repo": "repo-doctrine",
+   "repo": "rtynbirf",
    "reds": [
     {
-     "workflow": "wave6-t17-manifest-freshness",
+     "workflow": "github_actions in /. - Update #1757006492",
      "conclusion": "failure",
-     "sha": "8ab58e79",
-     "id": 47398164391,
-     "created": "2026-12-04T18:28:54Z"
+     "sha": "e3a62fcd",
+     "id": 47404799123,
+     "created": "2026-12-04T19:06:28Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "karta",
@@ -45,150 +45,193 @@
     {
      "workflow": "СТОРОЖ (взаимный пульс)",
      "conclusion": "failure",
-     "sha": "bfddecc3",
-     "id": 47311215416,
-     "created": "2026-12-04T09:56:31Z"
+     "sha": "4d43b9fe",
+     "id": 47405365853,
+     "created": "2026-12-04T19:09:43Z"
+    },
+    {
+     "workflow": "ФЕНС (gitleaks)",
+     "conclusion": "failure",
+     "sha": "4d43b9fe",
+     "id": 47404734705,
+     "created": "2026-12-04T19:06:07Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
-   "repo": "hologram",
+   "repo": "domovenok",
    "reds": [
     {
-     "workflow": "ГОЛОГРАММА · целое из репо",
+     "workflow": "npm_and_yarn in /. - Update #1757005707",
      "conclusion": "failure",
-     "sha": "88df5c0a",
-     "id": 47398134697,
-     "created": "2026-12-04T18:28:44Z"
+     "sha": "c283c9ac",
+     "id": 47404719599,
+     "created": "2026-12-04T19:06:02Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
+  },
+  {
+   "repo": "rtynbirf.github.io",
+   "reds": [
+    {
+     "workflow": ".github/workflows/agent-readiness.yml",
+     "conclusion": "failure",
+     "sha": "cf18f922",
+     "id": 47404786476,
+     "created": "2026-12-04T19:06:24Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006503",
+     "conclusion": "failure",
+     "sha": "cf18f922",
+     "id": 47404802447,
+     "created": "2026-12-04T19:06:30Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": ".github",
+   "reds": [
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "976772b9",
+     "id": 47405137942,
+     "created": "2026-12-04T19:08:24Z"
+    },
+    {
+     "workflow": ".github/workflows/revo-account.yml",
+     "conclusion": "failure",
+     "sha": "976772b9",
+     "id": 47405139835,
+     "created": "2026-12-04T19:08:25Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005542",
+     "conclusion": "failure",
+     "sha": "01bb2487",
+     "id": 47404695467,
+     "created": "2026-12-04T19:05:54Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "polymath-os",
+   "reds": [
+    {
+     "workflow": "github_actions in /. - Update #1757006323",
+     "conclusion": "failure",
+     "sha": "674c5baa",
+     "id": 47404779251,
+     "created": "2026-12-04T19:06:22Z"
+    }
+   ],
+   "state": "долг"
   },
   {
    "repo": "khozyain",
    "reds": [
     {
-     "workflow": "ХОЗЯИН · ночной обход дома",
+     "workflow": ".github/workflows/house-pulse.yml",
      "conclusion": "failure",
-     "sha": "1607af91",
-     "id": 47364651767,
-     "created": "2026-12-04T15:25:24Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "dogovor",
-   "reds": [
-    {
-     "workflow": "dogovor-guard",
-     "conclusion": "failure",
-     "sha": "5aa72fdd",
-     "id": 47398122498,
-     "created": "2026-12-04T18:28:40Z"
+     "sha": "5a630d00",
+     "id": 47404735544,
+     "created": "2026-12-04T19:06:07Z"
     },
     {
-     "workflow": "dom-avtomat",
+     "workflow": "github_actions in /. - Update #1757005992",
      "conclusion": "failure",
-     "sha": "5aa72fdd",
-     "id": 47398122569,
-     "created": "2026-12-04T18:28:40Z"
+     "sha": "5a630d00",
+     "id": 47404744942,
+     "created": "2026-12-04T19:06:10Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
-   "repo": "polymat-hive",
+   "repo": "release-vault",
    "reds": [
     {
-     "workflow": "🧠 Триаж-агент",
+     "workflow": ".github/workflows/codeql.yml",
      "conclusion": "failure",
-     "sha": "7a1d313c",
-     "id": 47393571881,
-     "created": "2026-12-04T18:03:11Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "meta",
-   "reds": [
-    {
-     "workflow": "meta-drift",
-     "conclusion": "failure",
-     "sha": "e52f4ece",
-     "id": 47398145142,
-     "created": "2026-12-04T18:28:48Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "H-PE11-PHOENIX",
-   "reds": [
-    {
-     "workflow": ".github/workflows/cra-sla.yml",
-     "conclusion": "failure",
-     "sha": "1910b7d7",
-     "id": 47402637896,
-     "created": "2026-12-04T18:54:13Z"
+     "sha": "601a93f5",
+     "id": 47404777046,
+     "created": "2026-12-04T19:06:21Z"
     },
     {
      "workflow": ".github/workflows/pentad.yml",
      "conclusion": "failure",
-     "sha": "1910b7d7",
-     "id": 47402639786,
-     "created": "2026-12-04T18:54:14Z"
+     "sha": "601a93f5",
+     "id": 47404779579,
+     "created": "2026-12-04T19:06:22Z"
     },
     {
-     "workflow": ".github/workflows/self-audit.yml",
+     "workflow": "github_actions in /. - Update #1757006407",
      "conclusion": "failure",
-     "sha": "1910b7d7",
-     "id": 47402641676,
-     "created": "2026-12-04T18:54:15Z"
+     "sha": "601a93f5",
+     "id": 47404789774,
+     "created": "2026-12-04T19:06:25Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
-   "repo": "agryp",
+   "repo": "global-practice-atlas",
    "reds": [
     {
-     "workflow": ".github/workflows/pentad.yml",
+     "workflow": ".github/workflows/trend-sweep.yml",
      "conclusion": "failure",
-     "sha": "c9048933",
-     "id": 47402675876,
-     "created": "2026-12-04T18:54:26Z"
+     "sha": "ded2fea1",
+     "id": 47404723116,
+     "created": "2026-12-04T19:06:03Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005859",
+     "conclusion": "failure",
+     "sha": "ded2fea1",
+     "id": 47404732895,
+     "created": "2026-12-04T19:06:06Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005903",
+     "conclusion": "failure",
+     "sha": "ded2fea1",
+     "id": 47404734772,
+     "created": "2026-12-04T19:06:07Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
-   "repo": "domovoy-ritual",
+   "repo": "cell-swarm",
    "reds": [
     {
-     "workflow": ".github/workflows/dom-avtomat.yml",
+     "workflow": ".github/workflows/cards-seals.yml",
      "conclusion": "failure",
-     "sha": "963750fd",
-     "id": 47402736462,
-     "created": "2026-12-04T18:54:48Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "code",
-   "reds": [
+     "sha": "70a01847",
+     "id": 47404696563,
+     "created": "2026-12-04T19:05:54Z"
+    },
     {
-     "workflow": ".github/workflows/dom-avtomat.yml",
+     "workflow": "github_actions in /. - Update #1757005625",
      "conclusion": "failure",
-     "sha": "7d6d2731",
-     "id": 47402706369,
-     "created": "2026-12-04T18:54:37Z"
+     "sha": "70a01847",
+     "id": 47404708536,
+     "created": "2026-12-04T19:05:59Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757486483",
+     "conclusion": "failure",
+     "sha": "cb2d0e9c",
+     "id": 47443604136,
+     "created": "2026-12-04T23:03:55Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "assembly-protocol",
@@ -196,45 +239,207 @@
     {
      "workflow": ".github/workflows/pentad.yml",
      "conclusion": "failure",
-     "sha": "4303e961",
-     "id": 47402680595,
-     "created": "2026-12-04T18:54:28Z"
+     "sha": "20d37b33",
+     "id": 47404689932,
+     "created": "2026-12-04T19:05:52Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005553",
+     "conclusion": "failure",
+     "sha": "20d37b33",
+     "id": 47404699112,
+     "created": "2026-12-04T19:05:56Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
-   "repo": "POLYMATH-ATLAS-GESTALT-CANON",
+   "repo": "dogovor",
    "reds": [
     {
      "workflow": ".github/workflows/dom-avtomat.yml",
      "conclusion": "failure",
-     "sha": "554bb331",
-     "id": 47402665628,
-     "created": "2026-12-04T18:54:23Z"
+     "sha": "e11b06bb",
+     "id": 47404699552,
+     "created": "2026-12-04T19:05:56Z"
     },
+    {
+     "workflow": "dogovor-guard",
+     "conclusion": "failure",
+     "sha": "e11b06bb",
+     "id": 47404701360,
+     "created": "2026-12-04T19:05:57Z"
+    },
+    {
+     "workflow": "dom-avtomat",
+     "conclusion": "failure",
+     "sha": "5aa72fdd",
+     "id": 47398122569,
+     "created": "2026-12-04T18:28:40Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005661",
+     "conclusion": "failure",
+     "sha": "e11b06bb",
+     "id": 47404717003,
+     "created": "2026-12-04T19:06:01Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005686",
+     "conclusion": "failure",
+     "sha": "e11b06bb",
+     "id": 47404716925,
+     "created": "2026-12-04T19:06:01Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "code",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "887a5cc2",
+     "id": 47404695866,
+     "created": "2026-12-04T19:05:54Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005622",
+     "conclusion": "failure",
+     "sha": "887a5cc2",
+     "id": 47404704919,
+     "created": "2026-12-04T19:05:58Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "combain-v2",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "c2a00559",
+     "id": 47404697406,
+     "created": "2026-12-04T19:05:55Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005628",
+     "conclusion": "failure",
+     "sha": "c2a00559",
+     "id": 47404706750,
+     "created": "2026-12-04T19:05:59Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "relomat",
+   "reds": [
     {
      "workflow": ".github/workflows/pentad.yml",
      "conclusion": "failure",
-     "sha": "554bb331",
-     "id": 47402668025,
-     "created": "2026-12-04T18:54:23Z"
+     "sha": "fabb618a",
+     "id": 47404776303,
+     "created": "2026-12-04T19:06:21Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006416",
+     "conclusion": "failure",
+     "sha": "fabb618a",
+     "id": 47404791984,
+     "created": "2026-12-04T19:06:26Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006440",
+     "conclusion": "failure",
+     "sha": "fabb618a",
+     "id": 47404793298,
+     "created": "2026-12-04T19:06:26Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
-   "repo": "nous",
+   "repo": "cell-rs",
    "reds": [
     {
-     "workflow": "ci",
+     "workflow": ".github/workflows/pentad.yml",
      "conclusion": "failure",
-     "sha": "1c527612",
-     "id": 47398151143,
-     "created": "2026-12-04T18:28:50Z"
+     "sha": "8fc08e09",
+     "id": 47404692264,
+     "created": "2026-12-04T19:05:53Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005602",
+     "conclusion": "failure",
+     "sha": "8fc08e09",
+     "id": 47404702858,
+     "created": "2026-12-04T19:05:57Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
+  },
+  {
+   "repo": "github-runbook",
+   "reds": [
+    {
+     "workflow": "github_actions in /. - Update #1757005844",
+     "conclusion": "failure",
+     "sha": "a09296c7",
+     "id": 47404733927,
+     "created": "2026-12-04T19:06:06Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "inv-automat",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "76b8d752",
+     "id": 47404727516,
+     "created": "2026-12-04T19:06:04Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005938",
+     "conclusion": "failure",
+     "sha": "76b8d752",
+     "id": 47404741501,
+     "created": "2026-12-04T19:06:09Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006002",
+     "conclusion": "failure",
+     "sha": "76b8d752",
+     "id": 47404741655,
+     "created": "2026-12-04T19:06:09Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "invariant-manifest",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "7c310414",
+     "id": 47404731253,
+     "created": "2026-12-04T19:06:05Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005972",
+     "conclusion": "failure",
+     "sha": "7c310414",
+     "id": 47404743420,
+     "created": "2026-12-04T19:06:10Z"
+    }
+   ],
+   "state": "долг"
   },
   {
    "repo": "disciplina-myshleniya",
@@ -242,15 +447,443 @@
     {
      "workflow": "дисциплина",
      "conclusion": "failure",
-     "sha": "a31de590",
-     "id": 47398122777,
-     "created": "2026-12-04T18:28:40Z"
+     "sha": "2eb2a7a1",
+     "id": 47404699318,
+     "created": "2026-12-04T19:05:56Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "H-PE11-PHOENIX",
+   "reds": [
+    {
+     "workflow": ".github/workflows/cra-sla.yml",
+     "conclusion": "failure",
+     "sha": "ca815516",
+     "id": 47404682167,
+     "created": "2026-12-04T19:05:49Z"
+    },
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "ca815516",
+     "id": 47404684241,
+     "created": "2026-12-04T19:05:50Z"
+    },
+    {
+     "workflow": ".github/workflows/self-audit.yml",
+     "conclusion": "failure",
+     "sha": "ca815516",
+     "id": 47404686396,
+     "created": "2026-12-04T19:05:51Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005541",
+     "conclusion": "failure",
+     "sha": "ca815516",
+     "id": 47404694756,
+     "created": "2026-12-04T19:05:54Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "ekspozicii",
+   "reds": [
+    {
+     "workflow": ".github/workflows/codeql.yml",
+     "conclusion": "failure",
+     "sha": "e3092748",
+     "id": 47404713485,
+     "created": "2026-12-04T19:06:00Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005739",
+     "conclusion": "failure",
+     "sha": "e3092748",
+     "id": 47404722465,
+     "created": "2026-12-04T19:06:02Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "os-forge",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "7bf89dcd",
+     "id": 47404755169,
+     "created": "2026-12-04T19:06:14Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006224",
+     "conclusion": "failure",
+     "sha": "7bf89dcd",
+     "id": 47404764296,
+     "created": "2026-12-04T19:06:18Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "polymat-hive",
+   "reds": [
+    {
+     "workflow": ".github/workflows/doctor-agent.yml",
+     "conclusion": "failure",
+     "sha": "f5802b12",
+     "id": 47404759262,
+     "created": "2026-12-04T19:06:16Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006261",
+     "conclusion": "failure",
+     "sha": "f5802b12",
+     "id": 47404770269,
+     "created": "2026-12-04T19:06:19Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "polymath-tools-atlas",
+   "reds": [
+    {
+     "workflow": "github_actions in /. - Update #1757006319",
+     "conclusion": "failure",
+     "sha": "42567951",
+     "id": 47404781054,
+     "created": "2026-12-04T19:06:22Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "commons",
+   "reds": [
+    {
+     "workflow": "github_actions in /. - Update #1757005638",
+     "conclusion": "failure",
+     "sha": "9e9bb284",
+     "id": 47404707076,
+     "created": "2026-12-04T19:05:59Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "polymath-atlas-v107",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "ef7e6db6",
+     "id": 47404761317,
+     "created": "2026-12-04T19:06:16Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006274",
+     "conclusion": "failure",
+     "sha": "ef7e6db6",
+     "id": 47404773265,
+     "created": "2026-12-04T19:06:20Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "uace-pml",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "68442184",
+     "id": 47404801359,
+     "created": "2026-12-04T19:06:29Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006625",
+     "conclusion": "failure",
+     "sha": "68442184",
+     "id": 47404811222,
+     "created": "2026-12-04T19:06:33Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757190663",
+     "conclusion": "failure",
+     "sha": "11a8fc8a",
+     "id": 47419796223,
+     "created": "2026-12-04T20:33:31Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "polimat-task174",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "0ca040b3",
+     "id": 47404760037,
+     "created": "2026-12-04T19:06:16Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006292",
+     "conclusion": "failure",
+     "sha": "0ca040b3",
+     "id": 47404776564,
+     "created": "2026-12-04T19:06:21Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "polimat-hub",
+   "reds": [
+    {
+     "workflow": "github_actions in /. - Update #1757006239",
+     "conclusion": "failure",
+     "sha": "88eeff79",
+     "id": 47404767137,
+     "created": "2026-12-04T19:06:19Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "agryp",
+   "reds": [
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "efd0c830",
+     "id": 47404690223,
+     "created": "2026-12-04T19:05:52Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005588",
+     "conclusion": "failure",
+     "sha": "efd0c830",
+     "id": 47404700063,
+     "created": "2026-12-04T19:05:56Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "polymath-gen",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "91764edc",
+     "id": 47404765226,
+     "created": "2026-12-04T19:06:18Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006302",
+     "conclusion": "failure",
+     "sha": "91764edc",
+     "id": 47404780102,
+     "created": "2026-12-04T19:06:22Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "repo-doctrine",
+   "reds": [
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "6a9bb4f7",
+     "id": 47404779116,
+     "created": "2026-12-04T19:06:22Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006417",
+     "conclusion": "failure",
+     "sha": "6a9bb4f7",
+     "id": 47404792509,
+     "created": "2026-12-04T19:06:26Z"
+    },
+    {
+     "workflow": "wave6-t17-manifest-freshness",
+     "conclusion": "failure",
+     "sha": "6a9bb4f7",
+     "id": 47404782196,
+     "created": "2026-12-04T19:06:23Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "phoenix-engine",
+   "reds": [
+    {
+     "workflow": ".github/workflows/atlas.yml",
+     "conclusion": "failure",
+     "sha": "00e0d308",
+     "id": 47404808716,
+     "created": "2026-12-04T19:06:32Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006192",
+     "conclusion": "failure",
+     "sha": "f2a334cb",
+     "id": 47404764023,
+     "created": "2026-12-04T19:06:18Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006251",
+     "conclusion": "failure",
+     "sha": "f2a334cb",
+     "id": 47404765523,
+     "created": "2026-12-04T19:06:18Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "domovoy-ritual",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "82ad8e4e",
+     "id": 47404702280,
+     "created": "2026-12-04T19:05:57Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005713",
+     "conclusion": "failure",
+     "sha": "82ad8e4e",
+     "id": 47404720553,
+     "created": "2026-12-04T19:06:02Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005839",
+     "conclusion": "failure",
+     "sha": "82ad8e4e",
+     "id": 47404728280,
+     "created": "2026-12-04T19:06:05Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "repo-seed",
+   "reds": [
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "94a588e0",
+     "id": 47404783510,
+     "created": "2026-12-04T19:06:23Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006472",
+     "conclusion": "failure",
+     "sha": "94a588e0",
+     "id": 47404796479,
+     "created": "2026-12-04T19:06:28Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "red-thread-debt-audit",
+   "reds": [
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "80325fb7",
+     "id": 47404775206,
+     "created": "2026-12-04T19:06:21Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006383",
+     "conclusion": "failure",
+     "sha": "80325fb7",
+     "id": 47404788193,
+     "created": "2026-12-04T19:06:25Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757562221",
+     "conclusion": "failure",
+     "sha": "80325fb7",
+     "id": 47448974858,
+     "created": "2026-12-04T23:43:17Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "rent-mechanism-q43",
+   "reds": [
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "165c16a0",
+     "id": 47404778517,
+     "created": "2026-12-04T19:06:21Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757006419",
+     "conclusion": "failure",
+     "sha": "165c16a0",
+     "id": 47404791799,
+     "created": "2026-12-04T19:06:26Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "POLYMATH-ATLAS-GESTALT-CANON",
+   "reds": [
+    {
+     "workflow": ".github/workflows/dom-avtomat.yml",
+     "conclusion": "failure",
+     "sha": "eb33f388",
+     "id": 47404691041,
+     "created": "2026-12-04T19:05:53Z"
+    },
+    {
+     "workflow": ".github/workflows/pentad.yml",
+     "conclusion": "failure",
+     "sha": "eb33f388",
+     "id": 47404694101,
+     "created": "2026-12-04T19:05:53Z"
+    },
+    {
+     "workflow": "github_actions in /. - Update #1757005580",
+     "conclusion": "failure",
+     "sha": "eb33f388",
+     "id": 47404700595,
+     "created": "2026-12-04T19:05:56Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "nous",
+   "reds": [
+    {
+     "workflow": "ci",
+     "conclusion": "failure",
+     "sha": "a2bc9f76",
+     "id": 47404203779,
+     "created": "2026-12-04T19:03:11Z"
+    }
+   ],
+   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); karta×1 (чужая живая волна — не трогаем); hologram×1 (чужая живая волна — не трогаем); khozyain×1 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем); polymat-hive×1 (чужая живая волна — не трогаем); meta×1 (чужая живая волна — не трогаем); H-PE11-PHOENIX×3 (чужая живая волна — не трогаем); agryp×1 (чужая живая волна — не трогаем); domovoy-ritual×1 (чужая живая волна — не трогаем); code×1 (чужая живая волна — не трогаем); assembly-protocol×1 (чужая живая волна — не трогаем); POLYMATH-ATLAS-GESTALT-CANON×2 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); disciplina-myshleniya×1 (чужая живая волна — не трогаем)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (реран отправлен); rtynbirf×1 (долг); karta×2 (реран отправлен); domovenok×1 (долг); rtynbirf.github.io×2 (долг); .github×3 (долг); polymath-os×1 (долг); khozyain×2 (долг); release-vault×3 (долг); global-practice-atlas×3 (долг); cell-swarm×3 (долг); assembly-protocol×2 (долг); dogovor×5 (долг); code×2 (долг); combain-v2×2 (долг); relomat×3 (долг); cell-rs×2 (долг); github-runbook×1 (долг); inv-automat×3 (долг); invariant-manifest×2 (долг); disciplina-myshleniya×1 (реран отправлен); H-PE11-PHOENIX×4 (долг); ekspozicii×2 (долг); os-forge×2 (долг); polymat-hive×2 (долг); polymath-tools-atlas×1 (долг); commons×1 (долг); polymath-atlas-v107×2 (долг); uace-pml×3 (долг); polimat-task174×2 (долг); polimat-hub×1 (долг); agryp×2 (долг); polymath-gen×2 (долг); repo-doctrine×3 (долг); phoenix-engine×3 (долг); domovoy-ritual×3 (долг); repo-seed×2 (долг); red-thread-debt-audit×3 (долг); rent-mechanism-q43×2 (долг); POLYMATH-ATLAS-GESTALT-CANON×3 (долг); nous×1 (реран отправлен)"
 }
