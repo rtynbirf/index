@@ -1,6 +1,6 @@
 # STATUS — живой реестр аккаунта rtynbirf
 
-Пересчитано автоматом: **2026-12-06 03:01 UTC** (cron каждый час). Это не декларация — это замер.
+Пересчитано автоматом: **2026-12-06 12:58 UTC** (cron каждый час). Это не декларация — это замер.
 
 **Репо: 91** (живых 90, архив 1) · **Вес: 1699 МБ**
 
@@ -13,7 +13,7 @@
 | [polimat-hub](https://github.com/rtynbirf/polimat-hub) | 106.1 | 6 | 109 | 2026-12-05 |
 | [voice-atlas-llm](https://github.com/rtynbirf/voice-atlas-llm) | 69.2 | 8 | 141 | 2026-12-05 |
 | [polymath-core](https://github.com/rtynbirf/polymath-core) | 54.1 | 4 | 18 | 2026-12-05 |
-| [rtynbirf](https://github.com/rtynbirf/rtynbirf) | 30.9 | 9 | 117 | 2026-12-05 |
+| [rtynbirf](https://github.com/rtynbirf/rtynbirf) | 30.9 | 9 | 117 | 2026-12-06 |
 | [ruvson](https://github.com/rtynbirf/ruvson) | 20.4 | 4 | 12 | 2026-12-05 |
 | [domovoy](https://github.com/rtynbirf/domovoy) | 19.0 | 4 | 14 | 2026-12-05 |
 | [H-PE11-PHOENIX](https://github.com/rtynbirf/H-PE11-PHOENIX) | 17.6 | 6 | 134 | 2026-12-05 |
@@ -57,9 +57,9 @@
 | [singulyar-llm](https://github.com/rtynbirf/singulyar-llm) | 4.8 | 7 | 146 | 2026-12-04 |
 | [domovenok](https://github.com/rtynbirf/domovenok) | 4.4 | 6 | 121 | 2026-12-04 |
 | [invariant-manifest](https://github.com/rtynbirf/invariant-manifest) | 4.4 | 11 | 126 | 2026-12-05 |
-| [polymath-multiagent](https://github.com/rtynbirf/polymath-multiagent) | 4.3 | 4 | 162 | 2026-12-05 |
 | [agryp](https://github.com/rtynbirf/agryp) | 4.2 | 4 | 48 | 2026-12-05 |
 | [windows-chronicle](https://github.com/rtynbirf/windows-chronicle) | 4.2 | 6 | 109 | 2026-12-04 |
+| [polymath-multiagent](https://github.com/rtynbirf/polymath-multiagent) | 4.2 | 4 | 162 | 2026-12-06 |
 | [POLYMATH-ATLAS-GESTALT-CANON](https://github.com/rtynbirf/POLYMATH-ATLAS-GESTALT-CANON) | 3.7 | 4 | 210 | 2026-12-04 |
 | [hologram](https://github.com/rtynbirf/hologram) | 3.4 | 7 | 174 | 2026-12-05 |
 | [khozyain](https://github.com/rtynbirf/khozyain) | 3.3 | 6 | 174 | 2026-12-05 |
@@ -84,13 +84,13 @@
 | [polymat-hive](https://github.com/rtynbirf/polymat-hive) | 2.4 | 11 | 157 | 2026-12-05 |
 | [fond-host](https://github.com/rtynbirf/fond-host) | 2.4 | 6 | 95 | 2026-12-05 |
 | [factum](https://github.com/rtynbirf/factum) | 2.2 | 5 | 131 | 2026-12-06 |
-| [noosetka](https://github.com/rtynbirf/noosetka) | 2.2 | 6 | 141 | 2026-12-05 |
+| [noosetka](https://github.com/rtynbirf/noosetka) | 2.2 | 6 | 141 | 2026-12-06 |
 | [repo-seed](https://github.com/rtynbirf/repo-seed) | 2.2 | 5 | 124 | 2026-12-05 |
 | [inv-automat](https://github.com/rtynbirf/inv-automat) | 2.0 | 5 | 141 | 2026-12-05 |
 | [code](https://github.com/rtynbirf/code) | 2.0 | 5 | 48 | 2026-12-05 |
 | [relomat](https://github.com/rtynbirf/relomat) | 2.0 | 5 | 202 | 2026-12-05 |
 | [meta-layer-kit](https://github.com/rtynbirf/meta-layer-kit) | 1.7 | 11 | 49 | 2026-12-05 |
-| [nemoy-svidetel](https://github.com/rtynbirf/nemoy-svidetel) | 1.6 | 8 | 150 | 2026-12-05 |
+| [nemoy-svidetel](https://github.com/rtynbirf/nemoy-svidetel) | 1.6 | 8 | 150 | 2026-12-06 |
 | [phoenix-engine](https://github.com/rtynbirf/phoenix-engine) | 1.6 | 8 | 174 | 2026-12-04 |
 | [meta](https://github.com/rtynbirf/meta) | 1.6 | 9 | 62 | 2026-12-05 |
 | [disciplina-myshleniya](https://github.com/rtynbirf/disciplina-myshleniya) | 1.2 | 6 | 243 | 2026-12-04 |
@@ -101,7 +101,7 @@
 
 ## Недоделки (авто-контроль)
 
-- **клининг:** FAT>1МБ: singulyar 821МБ, index 133МБ, polimat-hub 106МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 31МБ, ruvson 20МБ, domovoy 19МБ, H-PE11-PHOENIX 18МБ, ekspozicii 16МБ, polymath-gen 15МБ, red-thread-debt-audit 14МБ, ekonomika 13МБ, revo 12МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 11МБ, polimat-task174 11МБ, uace-pml 10МБ, polymath-os 9МБ, polymath-atlas 9МБ, polymath-tools-atlas 8МБ, uace 8МБ, language-through-the-ages 8МБ, ruvson-rse2 7МБ, neutral-browser 7МБ, ruvson-lyrics 7МБ, release-vault 7МБ, commons 7МБ, cell65-host 7МБ, domovoy-tweaker 7МБ, polymath-atlas-v107 7МБ, cell-swarm 7МБ, os-forge 6МБ, karaoke-dream 6МБ, .github 6МБ, rent-mechanism-q43 6МБ, web-evolution-1991-2026 6МБ, runtime-protocol 6МБ, repo-doctrine 6МБ, global-video-platforms-registry 6МБ, task-graph-propagator 5МБ, cell-rs 5МБ, github-doctrine 5МБ, nous 5МБ, github-runbook 5МБ, singulyar-llm 5МБ, domovenok 4МБ, invariant-manifest 4МБ, polymath-multiagent 4МБ, agryp 4МБ, windows-chronicle 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, hologram 3МБ, khozyain 3МБ, edinyy-svod 3МБ, karta 3МБ, global-practice-atlas 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, uace-polymat 3МБ, rumu 3МБ, combain-v2 3МБ, free-man 3МБ, assembly-protocol 3МБ, yazyk-skvoz-epohi 3МБ, lex-naturae 3МБ, door-zero 3МБ, kb 3МБ, domovoy-ritual 3МБ, dogovor 2МБ, singulyar-a0-audit 2МБ, linguistic-code 2МБ, polymat-hive 2МБ, fond-host 2МБ, factum 2МБ, noosetka 2МБ, repo-seed 2МБ, inv-automat 2МБ, code 2МБ, relomat 2МБ, meta-layer-kit 2МБ, nemoy-svidetel 2МБ, phoenix-engine 2МБ, meta 2МБ, disciplina-myshleniya 1МБ, lex-domus 1МБ, genesis-v05 1МБ
+- **клининг:** FAT>1МБ: singulyar 821МБ, index 133МБ, polimat-hub 106МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 31МБ, ruvson 20МБ, domovoy 19МБ, H-PE11-PHOENIX 18МБ, ekspozicii 16МБ, polymath-gen 15МБ, red-thread-debt-audit 14МБ, ekonomika 13МБ, revo 12МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 11МБ, polimat-task174 11МБ, uace-pml 10МБ, polymath-os 9МБ, polymath-atlas 9МБ, polymath-tools-atlas 8МБ, uace 8МБ, language-through-the-ages 8МБ, ruvson-rse2 7МБ, neutral-browser 7МБ, ruvson-lyrics 7МБ, release-vault 7МБ, commons 7МБ, cell65-host 7МБ, domovoy-tweaker 7МБ, polymath-atlas-v107 7МБ, cell-swarm 7МБ, os-forge 6МБ, karaoke-dream 6МБ, .github 6МБ, rent-mechanism-q43 6МБ, web-evolution-1991-2026 6МБ, runtime-protocol 6МБ, repo-doctrine 6МБ, global-video-platforms-registry 6МБ, task-graph-propagator 5МБ, cell-rs 5МБ, github-doctrine 5МБ, nous 5МБ, github-runbook 5МБ, singulyar-llm 5МБ, domovenok 4МБ, invariant-manifest 4МБ, agryp 4МБ, windows-chronicle 4МБ, polymath-multiagent 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, hologram 3МБ, khozyain 3МБ, edinyy-svod 3МБ, karta 3МБ, global-practice-atlas 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, uace-polymat 3МБ, rumu 3МБ, combain-v2 3МБ, free-man 3МБ, assembly-protocol 3МБ, yazyk-skvoz-epohi 3МБ, lex-naturae 3МБ, door-zero 3МБ, kb 3МБ, domovoy-ritual 3МБ, dogovor 2МБ, singulyar-a0-audit 2МБ, linguistic-code 2МБ, polymat-hive 2МБ, fond-host 2МБ, factum 2МБ, noosetka 2МБ, repo-seed 2МБ, inv-automat 2МБ, code 2МБ, relomat 2МБ, meta-layer-kit 2МБ, nemoy-svidetel 2МБ, phoenix-engine 2МБ, meta 2МБ, disciplina-myshleniya 1МБ, lex-domus 1МБ, genesis-v05 1МБ
 
 ## Архив (1)
 
