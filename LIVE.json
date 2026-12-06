@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-05T22:02:16.808858+03:00",
- "run_id": "47556438904",
+ "generated": "2026-12-06T03:53:49.672790+03:00",
+ "run_id": "47589978389",
  "counts": {
   "repos_total": 91,
   "active": 90,
@@ -10,28 +10,47 @@
   "private": 0,
   "issues_open": 22,
   "issues_closed": 433,
-  "prs_open": 129
+  "prs_open": 137
  },
  "red": [
   {
-   "repo": ".github",
+   "repo": "polimat-hub",
    "reds": [
     {
-     "workflow": ".github/workflows/pentad.yml",
+     "workflow": "github_actions in /. - Update #1759393568",
      "conclusion": "failure",
-     "sha": "4255512d",
-     "id": 47510238715,
-     "created": "2026-12-05T10:36:23Z"
-    },
-    {
-     "workflow": ".github/workflows/revo-account.yml",
-     "conclusion": "failure",
-     "sha": "4255512d",
-     "id": 47510239548,
-     "created": "2026-12-05T10:36:24Z"
+     "sha": "212d60af",
+     "id": 47575461936,
+     "created": "2026-12-05T22:11:32Z"
     }
    ],
    "state": "долг"
+  },
+  {
+   "repo": "singulyar",
+   "reds": [
+    {
+     "workflow": "Оракулы дома зелёные (sovereign check)",
+     "conclusion": "failure",
+     "sha": "53024d7b",
+     "id": 47573669212,
+     "created": "2026-12-05T21:52:52Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "karta",
+   "reds": [
+    {
+     "workflow": "СТОРОЖ (взаимный пульс)",
+     "conclusion": "failure",
+     "sha": "c8f2b532",
+     "id": 47558878094,
+     "created": "2026-12-05T19:19:02Z"
+    }
+   ],
+   "state": "реран отправлен"
   },
   {
    "repo": "dogovor",
@@ -100,46 +119,6 @@
     }
    ],
    "state": "долг"
-  },
-  {
-   "repo": "singulyar",
-   "reds": [
-    {
-     "workflow": "Оракулы дома зелёные (sovereign check)",
-     "conclusion": "failure",
-     "sha": "53024d7b",
-     "id": 47532763050,
-     "created": "2026-12-05T14:50:20Z"
-    },
-    {
-     "workflow": "ПАЛАТА-ПРОВЕРОК-0.1",
-     "conclusion": "failure",
-     "sha": "53024d7b",
-     "id": 47532663923,
-     "created": "2026-12-05T14:49:15Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "karta",
-   "reds": [
-    {
-     "workflow": "СТОРОЖ (взаимный пульс)",
-     "conclusion": "failure",
-     "sha": "8abf9590",
-     "id": 47511224739,
-     "created": "2026-12-05T10:48:15Z"
-    },
-    {
-     "workflow": "ФЕНС (gitleaks)",
-     "conclusion": "failure",
-     "sha": "4d43b9fe",
-     "id": 47404734705,
-     "created": "2026-12-04T19:06:07Z"
-    }
-   ],
-   "state": "реран отправлен"
   },
   {
    "repo": "cell-swarm",
@@ -642,7 +621,7 @@
      "created": "2026-12-04T19:05:56Z"
     }
    ],
-   "state": "реран отправлен"
+   "state": "долг"
   },
   {
    "repo": "os-forge",
@@ -753,19 +732,6 @@
      "sha": "0ca040b3",
      "id": 47404776564,
      "created": "2026-12-04T19:06:21Z"
-    }
-   ],
-   "state": "долг"
-  },
-  {
-   "repo": "polimat-hub",
-   "reds": [
-    {
-     "workflow": "github_actions in /. - Update #1757006239",
-     "conclusion": "failure",
-     "sha": "88eeff79",
-     "id": 47404767137,
-     "created": "2026-12-04T19:06:19Z"
     }
    ],
    "state": "долг"
@@ -929,10 +895,10 @@
      "created": "2026-12-04T19:03:11Z"
     }
    ],
-   "state": "реран отправлен"
+   "state": "долг"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: .github×2 (долг); dogovor×5 (долг); global-practice-atlas×3 (долг); singulyar×2 (реран отправлен); karta×2 (реран отправлен); cell-swarm×3 (долг); inv-automat×3 (долг); relomat×3 (долг); code×2 (долг); polymat-hive×2 (долг); repo-doctrine×4 (долг); repo-seed×2 (долг); ekspozicii×2 (долг); invariant-manifest×2 (долг); cell-rs×3 (долг); combain-v2×2 (долг); hologram×1 (реран отправлен); agryp×2 (долг); H-PE11-PHOENIX×4 (долг); polymath-os×2 (долг); release-vault×4 (долг); rtynbirf.github.io×2 (долг); assembly-protocol×3 (долг); khozyain×3 (долг); domovenok×1 (долг); github-runbook×2 (долг); disciplina-myshleniya×1 (реран отправлен); os-forge×2 (долг); polymath-tools-atlas×1 (долг); commons×1 (долг); polymath-atlas-v107×2 (долг); uace-pml×3 (долг); polimat-task174×2 (долг); polimat-hub×1 (долг); polymath-gen×2 (долг); phoenix-engine×3 (долг); domovoy-ritual×3 (долг); red-thread-debt-audit×3 (долг); rent-mechanism-q43×2 (долг); POLYMATH-ATLAS-GESTALT-CANON×3 (долг); nous×1 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: polimat-hub×1 (долг); singulyar×1 (реран отправлен); karta×1 (реран отправлен); dogovor×5 (долг); global-practice-atlas×3 (долг); cell-swarm×3 (долг); inv-automat×3 (долг); relomat×3 (долг); code×2 (долг); polymat-hive×2 (долг); repo-doctrine×4 (долг); repo-seed×2 (долг); ekspozicii×2 (долг); invariant-manifest×2 (долг); cell-rs×3 (долг); combain-v2×2 (долг); hologram×1 (реран отправлен); agryp×2 (долг); H-PE11-PHOENIX×4 (долг); polymath-os×2 (долг); release-vault×4 (долг); rtynbirf.github.io×2 (долг); assembly-protocol×3 (долг); khozyain×3 (долг); domovenok×1 (долг); github-runbook×2 (долг); disciplina-myshleniya×1 (долг); os-forge×2 (долг); polymath-tools-atlas×1 (долг); commons×1 (долг); polymath-atlas-v107×2 (долг); uace-pml×3 (долг); polimat-task174×2 (долг); polymath-gen×2 (долг); phoenix-engine×3 (долг); domovoy-ritual×3 (долг); red-thread-debt-audit×3 (долг); rent-mechanism-q43×2 (долг); POLYMATH-ATLAS-GESTALT-CANON×3 (долг); nous×1 (долг)"
 }
