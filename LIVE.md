@@ -1,4 +1,4 @@
-# ⚡ LIVE · цифры = территории · пересчёт 05.12.2026 22:02 МСК · run 47556438904
+# ⚡ LIVE · цифры = территории · пересчёт 06.12.2026 03:53 МСК · run 47589978389
 
 | Метрика | Значение |
 |---|---|
@@ -6,15 +6,16 @@
 | Активных / архивных | **90 / 1** |
 | Публичных / приватных | **91 / 0** |
 | Открытых issues / закрыто за историю | **22 / 433** |
-| Открытых PR | **129** |
-| Красные последние прогоны (default-ветки активных) | **96** |
+| Открытых PR | **137** |
+| Красные последние прогоны (default-ветки активных) | **92** |
 | Мембрана активных (непустые деревья) | **90/90** |
 
-**Вердикт:** ДОМ ЖИВ, ДОЛГИ: .github×2 (долг); dogovor×5 (долг); global-practice-atlas×3 (долг); singulyar×2 (реран отправлен); karta×2 (реран отправлен); cell-swarm×3 (долг); inv-automat×3 (долг); relomat×3 (долг); code×2 (долг); polymat-hive×2 (долг); repo-doctrine×4 (долг); repo-seed×2 (долг); ekspozicii×2 (долг); invariant-manifest×2 (долг); cell-rs×3 (долг); combain-v2×2 (долг); hologram×1 (реран отправлен); agryp×2 (долг); H-PE11-PHOENIX×4 (долг); polymath-os×2 (долг); release-vault×4 (долг); rtynbirf.github.io×2 (долг); assembly-protocol×3 (долг); khozyain×3 (долг); domovenok×1 (долг); github-runbook×2 (долг); disciplina-myshleniya×1 (реран отправлен); os-forge×2 (долг); polymath-tools-atlas×1 (долг); commons×1 (долг); polymath-atlas-v107×2 (долг); uace-pml×3 (долг); polimat-task174×2 (долг); polimat-hub×1 (долг); polymath-gen×2 (долг); phoenix-engine×3 (долг); domovoy-ritual×3 (долг); red-thread-debt-audit×3 (долг); rent-mechanism-q43×2 (долг); POLYMATH-ATLAS-GESTALT-CANON×3 (долг); nous×1 (реран отправлен)
+**Вердикт:** ДОМ ЖИВ, ДОЛГИ: polimat-hub×1 (долг); singulyar×1 (реран отправлен); karta×1 (реран отправлен); dogovor×5 (долг); global-practice-atlas×3 (долг); cell-swarm×3 (долг); inv-automat×3 (долг); relomat×3 (долг); code×2 (долг); polymat-hive×2 (долг); repo-doctrine×4 (долг); repo-seed×2 (долг); ekspozicii×2 (долг); invariant-manifest×2 (долг); cell-rs×3 (долг); combain-v2×2 (долг); hologram×1 (реран отправлен); agryp×2 (долг); H-PE11-PHOENIX×4 (долг); polymath-os×2 (долг); release-vault×4 (долг); rtynbirf.github.io×2 (долг); assembly-protocol×3 (долг); khozyain×3 (долг); domovenok×1 (долг); github-runbook×2 (долг); disciplina-myshleniya×1 (долг); os-forge×2 (долг); polymath-tools-atlas×1 (долг); commons×1 (долг); polymath-atlas-v107×2 (долг); uace-pml×3 (долг); polimat-task174×2 (долг); polymath-gen×2 (долг); phoenix-engine×3 (долг); domovoy-ritual×3 (долг); red-thread-debt-audit×3 (долг); rent-mechanism-q43×2 (долг); POLYMATH-ATLAS-GESTALT-CANON×3 (долг); nous×1 (долг)
 
 ## Красные (честные долги)
-- `.github` · .github/workflows/pentad.yml = failure (4255512d) — долг
-- `.github` · .github/workflows/revo-account.yml = failure (4255512d) — долг
+- `polimat-hub` · github_actions in /. - Update #1759393568 = failure (212d60af) — долг
+- `singulyar` · Оракулы дома зелёные (sovereign check) = failure (53024d7b) — реран отправлен
+- `karta` · СТОРОЖ (взаимный пульс) = failure (c8f2b532) — реран отправлен
 - `dogovor` · .github/workflows/dom-avtomat.yml = failure (e11b06bb) — долг
 - `dogovor` · dogovor-guard = failure (e11b06bb) — долг
 - `dogovor` · dom-avtomat = failure (5aa72fdd) — долг
@@ -23,10 +24,6 @@
 - `global-practice-atlas` · .github/workflows/trend-sweep.yml = failure (ded2fea1) — долг
 - `global-practice-atlas` · github_actions in /. - Update #1757005859 = failure (ded2fea1) — долг
 - `global-practice-atlas` · github_actions in /. - Update #1757005903 = failure (ded2fea1) — долг
-- `singulyar` · Оракулы дома зелёные (sovereign check) = failure (53024d7b) — реран отправлен
-- `singulyar` · ПАЛАТА-ПРОВЕРОК-0.1 = failure (53024d7b) — реран отправлен
-- `karta` · СТОРОЖ (взаимный пульс) = failure (8abf9590) — реран отправлен
-- `karta` · ФЕНС (gitleaks) = failure (4d43b9fe) — реран отправлен
 - `cell-swarm` · .github/workflows/cards-seals.yml = failure (70a01847) — долг
 - `cell-swarm` · github_actions in /. - Update #1757005625 = failure (70a01847) — долг
 - `cell-swarm` · github_actions in /. - Update #1757486483 = failure (cb2d0e9c) — долг
@@ -79,7 +76,7 @@
 - `domovenok` · npm_and_yarn in /. - Update #1757005707 = failure (c283c9ac) — долг
 - `github-runbook` · github_actions in /. - Update #1757005844 = failure (a09296c7) — долг
 - `github-runbook` · github_actions in /. - Update #1758283448 = failure (29d4b7e8) — долг
-- `disciplina-myshleniya` · дисциплина = failure (2eb2a7a1) — реран отправлен
+- `disciplina-myshleniya` · дисциплина = failure (2eb2a7a1) — долг
 - `os-forge` · .github/workflows/dom-avtomat.yml = failure (7bf89dcd) — долг
 - `os-forge` · github_actions in /. - Update #1757006224 = failure (7bf89dcd) — долг
 - `polymath-tools-atlas` · github_actions in /. - Update #1757006319 = failure (42567951) — долг
@@ -91,7 +88,6 @@
 - `uace-pml` · github_actions in /. - Update #1757190663 = failure (11a8fc8a) — долг
 - `polimat-task174` · .github/workflows/dom-avtomat.yml = failure (0ca040b3) — долг
 - `polimat-task174` · github_actions in /. - Update #1757006292 = failure (0ca040b3) — долг
-- `polimat-hub` · github_actions in /. - Update #1757006239 = failure (88eeff79) — долг
 - `polymath-gen` · .github/workflows/dom-avtomat.yml = failure (91764edc) — долг
 - `polymath-gen` · github_actions in /. - Update #1757006302 = failure (91764edc) — долг
 - `phoenix-engine` · .github/workflows/atlas.yml = failure (00e0d308) — долг
@@ -108,6 +104,6 @@
 - `POLYMATH-ATLAS-GESTALT-CANON` · .github/workflows/dom-avtomat.yml = failure (eb33f388) — долг
 - `POLYMATH-ATLAS-GESTALT-CANON` · .github/workflows/pentad.yml = failure (eb33f388) — долг
 - `POLYMATH-ATLAS-GESTALT-CANON` · github_actions in /. - Update #1757005580 = failure (eb33f388) — долг
-- `nous` · ci = failure (a2bc9f76) — реран отправлен
+- `nous` · ci = failure (a2bc9f76) — долг
 
 _Генерация: `house-live` (крон 30 мин, stdlib). Файл переписывается целиком — история в `dosezor/live-ledger.jsonl` (.github)._
