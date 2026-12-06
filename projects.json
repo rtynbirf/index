@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "owner": "rtynbirf",
- "generated": "2026-12-05",
+ "generated": "2026-12-06",
  "note": "ref = фактический SHA головного коммита на момент сверки; актуальность записей проверяется account-organism audit. Активные репозитории аккаунта сверяются с GitHub API; архивные учитываются отдельно.",
  "projects": [
   {
    "id": ".github",
    "repository": "rtynbirf/.github",
-   "ref": "b075ddf31145",
+   "ref": "69dd5e18152d",
    "status": "ACTIVE",
-   "size_kb": 6350,
+   "size_kb": 6424,
    "description": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды"
   },
   {
@@ -159,9 +159,9 @@
   {
    "id": "factum",
    "repository": "rtynbirf/factum",
-   "ref": "bc9a3651e1b7",
+   "ref": "f912df393e8b",
    "status": "ACTIVE",
-   "size_kb": 2226,
+   "size_kb": 2234,
    "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч."
   },
   {
@@ -239,9 +239,9 @@
   {
    "id": "index",
    "repository": "rtynbirf/index",
-   "ref": "69e08a79fc2b",
+   "ref": "178d6d8b5e85",
    "status": "ACTIVE",
-   "size_kb": 136022,
+   "size_kb": 136110,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса"
   },
   {
@@ -271,9 +271,9 @@
   {
    "id": "karta",
    "repository": "rtynbirf/karta",
-   "ref": "c8f2b53244f8",
+   "ref": "6225f4a770a9",
    "status": "ACTIVE",
-   "size_kb": 3370,
+   "size_kb": 3371,
    "description": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ."
   },
   {
@@ -391,9 +391,9 @@
   {
    "id": "noosetka",
    "repository": "rtynbirf/noosetka",
-   "ref": "6b9e2afad580",
+   "ref": "1f6e80d545ba",
    "status": "ACTIVE",
-   "size_kb": 2217,
+   "size_kb": 2220,
    "description": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render"
   },
   {
@@ -423,9 +423,9 @@
   {
    "id": "polimat-hub",
    "repository": "rtynbirf/polimat-hub",
-   "ref": "ff4700a3424d",
+   "ref": "212d60afc494",
    "status": "ACTIVE",
-   "size_kb": 108480,
+   "size_kb": 108603,
    "description": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты."
   },
   {
@@ -487,9 +487,9 @@
   {
    "id": "polymath-multiagent",
    "repository": "rtynbirf/polymath-multiagent",
-   "ref": "119f872a7db6",
+   "ref": "cbcb917add48",
    "status": "ACTIVE",
-   "size_kb": 4074,
+   "size_kb": 4376,
    "description": "🧠 Полимат = Мультиагент — параллельная оркестрация ИИ-агентов, где одно другое не исключает | Parallel multi-agent orchestration: skills complement, never exclude"
   },
   {
@@ -575,9 +575,9 @@
   {
    "id": "rtynbirf",
    "repository": "rtynbirf/rtynbirf",
-   "ref": "a2e90a90e1a3",
+   "ref": "54670464af21",
    "status": "ACTIVE",
-   "size_kb": 33870,
+   "size_kb": 31641,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета"
   },
   {
@@ -633,7 +633,7 @@
    "repository": "rtynbirf/singulyar",
    "ref": "53024d7bb1c2",
    "status": "ACTIVE",
-   "size_kb": 840626,
+   "size_kb": 840786,
    "description": "СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + 52 двери · PWA (офлайн, без слежки)"
   },
   {
