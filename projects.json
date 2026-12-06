@@ -7,9 +7,9 @@
   {
    "id": ".github",
    "repository": "rtynbirf/.github",
-   "ref": "69dd5e18152d",
+   "ref": "371f1fbc721b",
    "status": "ACTIVE",
-   "size_kb": 6424,
+   "size_kb": 6451,
    "description": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды"
   },
   {
@@ -159,9 +159,9 @@
   {
    "id": "factum",
    "repository": "rtynbirf/factum",
-   "ref": "f912df393e8b",
+   "ref": "e29c7882e553",
    "status": "ACTIVE",
-   "size_kb": 2234,
+   "size_kb": 2238,
    "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч."
   },
   {
@@ -239,9 +239,9 @@
   {
    "id": "index",
    "repository": "rtynbirf/index",
-   "ref": "178d6d8b5e85",
+   "ref": "5ed70930225d",
    "status": "ACTIVE",
-   "size_kb": 136110,
+   "size_kb": 136172,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса"
   },
   {
@@ -271,9 +271,9 @@
   {
    "id": "karta",
    "repository": "rtynbirf/karta",
-   "ref": "6225f4a770a9",
+   "ref": "38d252fda6de",
    "status": "ACTIVE",
-   "size_kb": 3371,
+   "size_kb": 3373,
    "description": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ."
   },
   {
@@ -391,7 +391,7 @@
   {
    "id": "noosetka",
    "repository": "rtynbirf/noosetka",
-   "ref": "1f6e80d545ba",
+   "ref": "bc98684315c6",
    "status": "ACTIVE",
    "size_kb": 2220,
    "description": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render"
@@ -489,7 +489,7 @@
    "repository": "rtynbirf/polymath-multiagent",
    "ref": "cbcb917add48",
    "status": "ACTIVE",
-   "size_kb": 4376,
+   "size_kb": 4254,
    "description": "🧠 Полимат = Мультиагент — параллельная оркестрация ИИ-агентов, где одно другое не исключает | Parallel multi-agent orchestration: skills complement, never exclude"
   },
   {
@@ -575,9 +575,9 @@
   {
    "id": "rtynbirf",
    "repository": "rtynbirf/rtynbirf",
-   "ref": "54670464af21",
+   "ref": "728a493fbad5",
    "status": "ACTIVE",
-   "size_kb": 31641,
+   "size_kb": 31651,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета"
   },
   {
