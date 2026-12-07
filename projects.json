@@ -1,15 +1,15 @@
 {
  "schema": 2,
  "owner": "rtynbirf",
- "generated": "2026-12-06",
+ "generated": "2026-12-07",
  "note": "ref = фактический SHA головного коммита на момент сверки; актуальность записей проверяется account-organism audit. Активные репозитории аккаунта сверяются с GitHub API; архивные учитываются отдельно.",
  "projects": [
   {
    "id": ".github",
    "repository": "rtynbirf/.github",
-   "ref": "8270b1f88b01",
+   "ref": "3cda32e7ea94",
    "status": "ACTIVE",
-   "size_kb": 6262,
+   "size_kb": 6343,
    "description": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды"
   },
   {
@@ -39,9 +39,9 @@
   {
    "id": "cell-swarm",
    "repository": "rtynbirf/cell-swarm",
-   "ref": "e68fd8d31183",
+   "ref": "259865edf29c",
    "status": "ACTIVE",
-   "size_kb": 6690,
+   "size_kb": 6510,
    "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя"
   },
   {
@@ -159,9 +159,9 @@
   {
    "id": "factum",
    "repository": "rtynbirf/factum",
-   "ref": "f16a856da9c9",
+   "ref": "1fbfed9631b9",
    "status": "ACTIVE",
-   "size_kb": 2276,
+   "size_kb": 2256,
    "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч."
   },
   {
@@ -223,9 +223,9 @@
   {
    "id": "H-PE11-PHOENIX",
    "repository": "rtynbirf/H-PE11-PHOENIX",
-   "ref": "e2a39b64dfc2",
+   "ref": "9488c8c0da5a",
    "status": "ACTIVE",
-   "size_kb": 18066,
+   "size_kb": 18903,
    "description": "PHOENIX-11: ворклог операций TH-* (журнал неповторимых результатов), сборки WinPE, сессии. Правила ведения — в rtynbirf/repo-doctrine."
   },
   {
@@ -239,9 +239,9 @@
   {
    "id": "index",
    "repository": "rtynbirf/index",
-   "ref": "d6e2c2029a20",
+   "ref": "aa6e24787a2c",
    "status": "ACTIVE",
-   "size_kb": 136245,
+   "size_kb": 135912,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса"
   },
   {
@@ -271,17 +271,17 @@
   {
    "id": "karta",
    "repository": "rtynbirf/karta",
-   "ref": "b09a0984b43b",
+   "ref": "5862e43f763e",
    "status": "ACTIVE",
-   "size_kb": 3415,
+   "size_kb": 3424,
    "description": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ."
   },
   {
    "id": "kb",
    "repository": "rtynbirf/kb",
-   "ref": "cd6405d26978",
+   "ref": "02ef2ae1cf6f",
    "status": "ACTIVE",
-   "size_kb": 2747,
+   "size_kb": 2773,
    "description": "Знания дома: канон-тексты, гайды, досье — место по канону §4"
   },
   {
@@ -391,9 +391,9 @@
   {
    "id": "noosetka",
    "repository": "rtynbirf/noosetka",
-   "ref": "bc98684315c6",
+   "ref": "1700d6c917da",
    "status": "ACTIVE",
-   "size_kb": 2223,
+   "size_kb": 2226,
    "description": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render"
   },
   {
@@ -423,9 +423,9 @@
   {
    "id": "polimat-hub",
    "repository": "rtynbirf/polimat-hub",
-   "ref": "212d60afc494",
+   "ref": "f33af4551a3c",
    "status": "ACTIVE",
-   "size_kb": 108603,
+   "size_kb": 108590,
    "description": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты."
   },
   {
@@ -455,9 +455,9 @@
   {
    "id": "POLYMATH-ATLAS-GESTALT-CANON",
    "repository": "rtynbirf/POLYMATH-ATLAS-GESTALT-CANON",
-   "ref": "eb33f3880371",
+   "ref": "bb85fc2f6910",
    "status": "ACTIVE",
-   "size_kb": 3819,
+   "size_kb": 3822,
    "description": "Полимат-Атлас-Гештальт-Канон: Lean 4 формальный канон (301 модуль, 55388 строк, 2916 теорем). Дом=автомат: CI исполняет Устав — сборка, аксиомный свип ⊆ {propext, choice, Quot.sound}, отчёт, вычислимое зеркало."
   },
   {
@@ -487,9 +487,9 @@
   {
    "id": "polymath-multiagent",
    "repository": "rtynbirf/polymath-multiagent",
-   "ref": "99f574066e3f",
+   "ref": "1e3d9607788c",
    "status": "ACTIVE",
-   "size_kb": 4649,
+   "size_kb": 4738,
    "description": "🧠 Полимат = Мультиагент — параллельная оркестрация ИИ-агентов, где одно другое не исключает | Parallel multi-agent orchestration: skills complement, never exclude"
   },
   {
@@ -551,9 +551,9 @@
   {
    "id": "repo-doctrine",
    "repository": "rtynbirf/repo-doctrine",
-   "ref": "dbfccda932cb",
+   "ref": "ad85b82e94a0",
    "status": "ACTIVE",
-   "size_kb": 6033,
+   "size_kb": 6105,
    "description": "Доктрина настройки GitHub-репозиториев: человеком для человека. Чек-листы флагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта."
   },
   {
@@ -575,17 +575,17 @@
   {
    "id": "rtynbirf",
    "repository": "rtynbirf/rtynbirf",
-   "ref": "c93b4e50c483",
+   "ref": "e3036b3bc872",
    "status": "ACTIVE",
-   "size_kb": 31703,
+   "size_kb": 31936,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета"
   },
   {
    "id": "rtynbirf.github.io",
    "repository": "rtynbirf/rtynbirf.github.io",
-   "ref": "92854731227a",
+   "ref": "f03507698c6d",
    "status": "ACTIVE",
-   "size_kb": 11663,
+   "size_kb": 11688,
    "description": "ЛАКОРНИЯ · MEGA-PLAYER SINGULYAR"
   },
   {
@@ -631,9 +631,9 @@
   {
    "id": "singulyar",
    "repository": "rtynbirf/singulyar",
-   "ref": "53024d7bb1c2",
+   "ref": "98126a3c165c",
    "status": "ACTIVE",
-   "size_kb": 840787,
+   "size_kb": 840807,
    "description": "СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + 52 двери · PWA (офлайн, без слежки)"
   },
   {
