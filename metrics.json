@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "owner": "rtynbirf",
- "measured": "2026-12-06 21:12 UTC",
+ "measured": "2026-12-07 03:04 UTC",
  "total_repos": 91,
  "live": 90,
  "archived": 1,
- "total_kb": 1740249,
+ "total_kb": 1741477,
  "todo": [
   {
    "kind": "клининг",
-   "what": "FAT>1МБ: singulyar 821МБ, index 133МБ, polimat-hub 106МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 31МБ, ruvson 20МБ, domovoy 19МБ, H-PE11-PHOENIX 18МБ, ekspozicii 15МБ, polymath-gen 15МБ, red-thread-debt-audit 14МБ, ekonomika 13МБ, revo 12МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 11МБ, polimat-task174 11МБ, uace-pml 10МБ, polymath-os 9МБ, polymath-atlas 9МБ, polymath-tools-atlas 8МБ, uace 8МБ, language-through-the-ages 8МБ, neutral-browser 7МБ, ruvson-rse2 7МБ, ruvson-lyrics 7МБ, release-vault 7МБ, commons 7МБ, cell65-host 7МБ, domovoy-tweaker 7МБ, polymath-atlas-v107 7МБ, cell-swarm 7МБ, os-forge 6МБ, karaoke-dream 6МБ, rent-mechanism-q43 6МБ, web-evolution-1991-2026 6МБ, .github 6МБ, runtime-protocol 6МБ, repo-doctrine 6МБ, global-video-platforms-registry 6МБ, task-graph-propagator 5МБ, cell-rs 5МБ, github-doctrine 5МБ, nous 5МБ, github-runbook 5МБ, singulyar-llm 5МБ, polymath-multiagent 5МБ, domovenok 4МБ, invariant-manifest 4МБ, agryp 4МБ, windows-chronicle 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, hologram 3МБ, khozyain 3МБ, karta 3МБ, edinyy-svod 3МБ, global-practice-atlas 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, uace-polymat 3МБ, rumu 3МБ, combain-v2 3МБ, assembly-protocol 3МБ, kb 3МБ, yazyk-skvoz-epohi 3МБ, lex-naturae 3МБ, door-zero 3МБ, domovoy-ritual 3МБ, free-man 2МБ, dogovor 2МБ, singulyar-a0-audit 2МБ, linguistic-code 2МБ, polymat-hive 2МБ, fond-host 2МБ, factum 2МБ, repo-seed 2МБ, noosetka 2МБ, inv-automat 2МБ, code 2МБ, relomat 2МБ, nemoy-svidetel 2МБ, meta-layer-kit 2МБ, phoenix-engine 2МБ, meta 2МБ, disciplina-myshleniya 1МБ, lex-domus 1МБ, genesis-v05 1МБ"
+   "what": "FAT>1МБ: singulyar 822МБ, index 133МБ, polimat-hub 106МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 31МБ, ruvson 20МБ, domovoy 19МБ, H-PE11-PHOENIX 18МБ, ekspozicii 15МБ, polymath-gen 15МБ, red-thread-debt-audit 14МБ, ekonomika 13МБ, revo 12МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 11МБ, polimat-task174 11МБ, uace-pml 10МБ, polymath-os 9МБ, polymath-atlas 9МБ, polymath-tools-atlas 8МБ, uace 8МБ, language-through-the-ages 8МБ, neutral-browser 7МБ, ruvson-rse2 7МБ, ruvson-lyrics 7МБ, release-vault 7МБ, commons 7МБ, cell65-host 7МБ, domovoy-tweaker 7МБ, polymath-atlas-v107 7МБ, os-forge 6МБ, karaoke-dream 6МБ, cell-swarm 6МБ, rent-mechanism-q43 6МБ, web-evolution-1991-2026 6МБ, .github 6МБ, repo-doctrine 6МБ, runtime-protocol 6МБ, global-video-platforms-registry 6МБ, task-graph-propagator 5МБ, cell-rs 5МБ, github-doctrine 5МБ, nous 5МБ, github-runbook 5МБ, singulyar-llm 5МБ, polymath-multiagent 5МБ, domovenok 4МБ, invariant-manifest 4МБ, agryp 4МБ, windows-chronicle 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, hologram 3МБ, khozyain 3МБ, karta 3МБ, edinyy-svod 3МБ, global-practice-atlas 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, uace-polymat 3МБ, rumu 3МБ, combain-v2 3МБ, assembly-protocol 3МБ, kb 3МБ, yazyk-skvoz-epohi 3МБ, lex-naturae 3МБ, door-zero 3МБ, domovoy-ritual 3МБ, free-man 2МБ, dogovor 2МБ, singulyar-a0-audit 2МБ, linguistic-code 2МБ, polymat-hive 2МБ, fond-host 2МБ, factum 2МБ, repo-seed 2МБ, noosetka 2МБ, inv-automat 2МБ, code 2МБ, relomat 2МБ, nemoy-svidetel 2МБ, meta-layer-kit 2МБ, phoenix-engine 2МБ, meta 2МБ, disciplina-myshleniya 1МБ, lex-domus 1МБ, genesis-v05 1МБ"
   }
  ],
  "repos": [
   {
    "name": "singulyar",
-   "size_kb": 841111,
+   "size_kb": 841240,
    "archived": false,
    "fork": false,
    "description": "СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + 52 двери · PWA (офлайн, без слежки)",
@@ -26,11 +26,11 @@
     "player",
     "ruvson"
    ],
-   "pushed_at": "2026-12-06"
+   "pushed_at": "2026-12-07"
   },
   {
    "name": "index",
-   "size_kb": 135891,
+   "size_kb": 135946,
    "archived": false,
    "fork": false,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
@@ -41,11 +41,11 @@
     "projects-registry",
     "ssot"
    ],
-   "pushed_at": "2026-12-06"
+   "pushed_at": "2026-12-07"
   },
   {
    "name": "polimat-hub",
-   "size_kb": 108610,
+   "size_kb": 108590,
    "archived": false,
    "fork": false,
    "description": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты.",
@@ -93,7 +93,7 @@
   },
   {
    "name": "rtynbirf",
-   "size_kb": 31703,
+   "size_kb": 31936,
    "archived": false,
    "fork": false,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета",
@@ -140,7 +140,7 @@
   },
   {
    "name": "H-PE11-PHOENIX",
-   "size_kb": 18066,
+   "size_kb": 18903,
    "archived": false,
    "fork": false,
    "description": "PHOENIX-11: ворклог операций TH-* (журнал неповторимых результатов), сборки WinPE, сессии. Правила ведения — в rtynbirf/repo-doctrine.",
@@ -512,23 +512,6 @@
    "pushed_at": "2026-12-04"
   },
   {
-   "name": "cell-swarm",
-   "size_kb": 6690,
-   "archived": false,
-   "fork": false,
-   "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя",
-   "topics": [
-    "emergent-architecture",
-    "fault-tolerance",
-    "multi-agent-systems",
-    "pid1",
-    "python",
-    "self-healing",
-    "swarm"
-   ],
-   "pushed_at": "2026-12-06"
-  },
-  {
    "name": "os-forge",
    "size_kb": 6613,
    "archived": false,
@@ -557,6 +540,23 @@
     "pid1",
     "real-time",
     "webaudio"
+   ],
+   "pushed_at": "2026-12-06"
+  },
+  {
+   "name": "cell-swarm",
+   "size_kb": 6510,
+   "archived": false,
+   "fork": false,
+   "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя",
+   "topics": [
+    "emergent-architecture",
+    "fault-tolerance",
+    "multi-agent-systems",
+    "pid1",
+    "python",
+    "self-healing",
+    "swarm"
    ],
    "pushed_at": "2026-12-06"
   },
@@ -594,7 +594,7 @@
   },
   {
    "name": ".github",
-   "size_kb": 6288,
+   "size_kb": 6379,
    "archived": false,
    "fork": false,
    "description": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды",
@@ -603,6 +603,23 @@
     "github-meta",
     "org-profile",
     "pid1"
+   ],
+   "pushed_at": "2026-12-07"
+  },
+  {
+   "name": "repo-doctrine",
+   "size_kb": 6105,
+   "archived": false,
+   "fork": false,
+   "description": "Доктрина настройки GitHub-репозиториев: человеком для человека. Чек-листы флагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта.",
+   "topics": [
+    "best-practices",
+    "devops",
+    "doctrine",
+    "documentation",
+    "github",
+    "pid1",
+    "python"
    ],
    "pushed_at": "2026-12-06"
   },
@@ -619,23 +636,6 @@
     "python",
     "simulation",
     "swarm"
-   ],
-   "pushed_at": "2026-12-06"
-  },
-  {
-   "name": "repo-doctrine",
-   "size_kb": 6033,
-   "archived": false,
-   "fork": false,
-   "description": "Доктрина настройки GitHub-репозиториев: человеком для человека. Чек-листы флагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта.",
-   "topics": [
-    "best-practices",
-    "devops",
-    "doctrine",
-    "documentation",
-    "github",
-    "pid1",
-    "python"
    ],
    "pushed_at": "2026-12-06"
   },
@@ -883,7 +883,7 @@
   },
   {
    "name": "karta",
-   "size_kb": 3424,
+   "size_kb": 3426,
    "archived": false,
    "fork": false,
    "description": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ.",
@@ -895,7 +895,7 @@
     "registry",
     "ssot"
    ],
-   "pushed_at": "2026-12-06"
+   "pushed_at": "2026-12-07"
   },
   {
    "name": "edinyy-svod",
@@ -1231,7 +1231,7 @@
   },
   {
    "name": "factum",
-   "size_kb": 2253,
+   "size_kb": 2259,
    "archived": false,
    "fork": false,
    "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",
@@ -1242,7 +1242,7 @@
     "pid1",
     "python"
    ],
-   "pushed_at": "2026-12-06"
+   "pushed_at": "2026-12-07"
   },
   {
    "name": "repo-seed",
@@ -1261,7 +1261,7 @@
   },
   {
    "name": "noosetka",
-   "size_kb": 2223,
+   "size_kb": 2226,
    "archived": false,
    "fork": false,
    "description": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render",
