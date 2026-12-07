@@ -1,6 +1,15 @@
 name: metrics — живой реестр аккаунта
 
+concurrency:
+  group: index-metrics
+  cancel-in-progress: false
+
 on:
+  push:
+    branches: [main]
+    paths:
+      - "metrics.py"
+      - ".github/workflows/metrics.yml"
   schedule:
     - cron: '0 * * * *'   # каждый час: цифры всегда = реальности
   workflow_dispatch: {}    # ручной пуск: Actions -> metrics -> Run workflow
