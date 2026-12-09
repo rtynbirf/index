@@ -1,30 +1,56 @@
 {
  "schema": 1,
- "generated": "2026-12-08T23:49:04.037274+03:00",
- "run_id": "48157594683",
+ "generated": "2026-12-09T08:30:55.406445+03:00",
+ "run_id": "48236052350",
  "counts": {
   "repos_total": 91,
   "active": 90,
   "archived": 1,
   "public": 91,
   "private": 0,
-  "issues_open": 116,
-  "issues_closed": 448,
-  "prs_open": 211
+  "issues_open": 115,
+  "issues_closed": 452,
+  "prs_open": 216
  },
  "red": [
+  {
+   "repo": "repo-doctrine",
+   "reds": [
+    {
+     "workflow": "wave6-t17-manifest-freshness",
+     "conclusion": "failure",
+     "sha": "cce7ce0c",
+     "id": 48199875722,
+     "created": "2026-12-09T00:52:22Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "nous",
+   "reds": [
+    {
+     "workflow": "INV-WITNESS — свидетель инвентаризации",
+     "conclusion": "failure",
+     "sha": "a2bc9f76",
+     "id": 47888992289,
+     "created": "2026-12-07T18:18:05Z"
+    }
+   ],
+   "state": "долг"
+  },
   {
    "repo": "singulyar",
    "reds": [
     {
-     "workflow": "ПАЛАТА-ПРОВЕРОК-0.1",
+     "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
-     "sha": "3a74e704",
-     "id": 48072868432,
-     "created": "2026-12-08T13:41:19Z"
+     "sha": "e9703354",
+     "id": 48175465058,
+     "created": "2026-12-08T22:21:24Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
    "repo": "release-vault",
@@ -37,7 +63,7 @@
      "created": "2026-12-08T20:29:52Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "H-PE11-PHOENIX",
@@ -64,7 +90,7 @@
      "created": "2026-12-08T18:07:49Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "rent-mechanism-q43",
@@ -84,7 +110,7 @@
      "created": "2026-12-04T19:06:26Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "os-forge",
@@ -97,7 +123,7 @@
      "created": "2026-12-07T23:57:23Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "ekspozicii",
@@ -110,7 +136,7 @@
      "created": "2026-12-07T23:56:28Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "POLYMATH-ATLAS-GESTALT-CANON",
@@ -137,7 +163,7 @@
      "created": "2026-12-08T11:13:24Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "khozyain",
@@ -164,7 +190,7 @@
      "created": "2026-12-08T19:08:23Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "polimat-task174",
@@ -184,7 +210,7 @@
      "created": "2026-12-04T19:06:21Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "uace-pml",
@@ -211,20 +237,7 @@
      "created": "2026-12-04T20:33:31Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "rtynbirf.github.io",
-   "reds": [
-    {
-     "workflow": ".github/workflows/agent-readiness.yml",
-     "conclusion": "failure",
-     "sha": "7aafa262",
-     "id": 47949145081,
-     "created": "2026-12-07T23:56:34Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "commons",
@@ -244,7 +257,7 @@
      "created": "2026-12-06T13:21:33Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "polymath-os",
@@ -271,7 +284,7 @@
      "created": "2026-12-08T17:00:01Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "combain-v2",
@@ -284,40 +297,7 @@
      "created": "2026-12-08T10:06:03Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "repo-seed",
-   "reds": [
-    {
-     "workflow": ".github/workflows/pentad.yml",
-     "conclusion": "failure",
-     "sha": "58b1b3cb",
-     "id": 47949202722,
-     "created": "2026-12-07T23:56:57Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "nous",
-   "reds": [
-    {
-     "workflow": "INV-WITNESS — свидетель инвентаризации",
-     "conclusion": "failure",
-     "sha": "a2bc9f76",
-     "id": 47888992289,
-     "created": "2026-12-07T18:18:05Z"
-    },
-    {
-     "workflow": "ci",
-     "conclusion": "failure",
-     "sha": "5bb28fa1",
-     "id": 48154687103,
-     "created": "2026-12-08T20:31:12Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "invariant-manifest",
@@ -330,7 +310,7 @@
      "created": "2026-12-07T23:57:15Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "red-thread-debt-audit",
@@ -350,7 +330,7 @@
      "created": "2026-12-04T23:43:17Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "domovoy-ritual",
@@ -377,7 +357,7 @@
      "created": "2026-12-04T19:06:05Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "polymath-gen",
@@ -404,7 +384,7 @@
      "created": "2026-12-06T11:51:37Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "phoenix-engine",
@@ -431,7 +411,7 @@
      "created": "2026-12-04T19:06:18Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "polymat-hive",
@@ -451,7 +431,7 @@
      "created": "2026-12-08T02:53:44Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "polymath-atlas-v107",
@@ -464,7 +444,7 @@
      "created": "2026-12-07T23:57:46Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "code",
@@ -477,27 +457,7 @@
      "created": "2026-12-07T23:56:45Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "cell-swarm",
-   "reds": [
-    {
-     "workflow": "genome-drift — сверка пинов с живыми HEAD",
-     "conclusion": "failure",
-     "sha": "af019fda",
-     "id": 48129918440,
-     "created": "2026-12-08T18:25:01Z"
-    },
-    {
-     "workflow": "metabolism",
-     "conclusion": "failure",
-     "sha": "6753e4e9",
-     "id": 48154297831,
-     "created": "2026-12-08T20:29:12Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "cell-rs",
@@ -510,7 +470,7 @@
      "created": "2026-12-07T23:57:15Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "relomat",
@@ -544,7 +504,7 @@
      "created": "2026-12-04T19:06:26Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "dogovor",
@@ -578,7 +538,7 @@
      "created": "2026-12-04T19:06:01Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "assembly-protocol",
@@ -591,7 +551,7 @@
      "created": "2026-12-07T23:57:49Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
    "repo": "global-practice-atlas",
@@ -604,20 +564,7 @@
      "created": "2026-12-07T23:55:59Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "neutral-browser",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "31681af4",
-     "id": 47949000756,
-     "created": "2026-12-07T23:55:37Z"
-    }
-   ],
-   "state": "реран отправлен"
+   "state": "долг"
   },
   {
    "repo": "domovenok",
@@ -642,5 +589,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); release-vault×1 (чужая живая волна — не трогаем); H-PE11-PHOENIX×3 (чужая живая волна — не трогаем); rent-mechanism-q43×2 (чужая живая волна — не трогаем); os-forge×1 (чужая живая волна — не трогаем); ekspozicii×1 (чужая живая волна — не трогаем); POLYMATH-ATLAS-GESTALT-CANON×3 (чужая живая волна — не трогаем); khozyain×3 (чужая живая волна — не трогаем); polimat-task174×2 (чужая живая волна — не трогаем); uace-pml×3 (чужая живая волна — не трогаем); rtynbirf.github.io×1 (чужая живая волна — не трогаем); commons×2 (чужая живая волна — не трогаем); polymath-os×3 (чужая живая волна — не трогаем); combain-v2×1 (чужая живая волна — не трогаем); repo-seed×1 (чужая живая волна — не трогаем); nous×2 (чужая живая волна — не трогаем); invariant-manifest×1 (чужая живая волна — не трогаем); red-thread-debt-audit×2 (чужая живая волна — не трогаем); domovoy-ritual×3 (чужая живая волна — не трогаем); polymath-gen×3 (чужая живая волна — не трогаем); phoenix-engine×3 (чужая живая волна — не трогаем); polymat-hive×2 (чужая живая волна — не трогаем); polymath-atlas-v107×1 (чужая живая волна — не трогаем); code×1 (чужая живая волна — не трогаем); cell-swarm×2 (чужая живая волна — не трогаем); cell-rs×1 (чужая живая волна — не трогаем); relomat×4 (чужая живая волна — не трогаем); dogovor×4 (чужая живая волна — не трогаем); assembly-protocol×1 (чужая живая волна — не трогаем); global-practice-atlas×1 (чужая живая волна — не трогаем); neutral-browser×1 (реран отправлен); domovenok×2 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (реран отправлен); nous×1 (долг); singulyar×1 (реран отправлен); release-vault×1 (долг); H-PE11-PHOENIX×3 (долг); rent-mechanism-q43×2 (долг); os-forge×1 (долг); ekspozicii×1 (долг); POLYMATH-ATLAS-GESTALT-CANON×3 (долг); khozyain×3 (долг); polimat-task174×2 (долг); uace-pml×3 (долг); commons×2 (долг); polymath-os×3 (долг); combain-v2×1 (долг); invariant-manifest×1 (долг); red-thread-debt-audit×2 (долг); domovoy-ritual×3 (долг); polymath-gen×3 (долг); phoenix-engine×3 (долг); polymat-hive×2 (долг); polymath-atlas-v107×1 (долг); code×1 (долг); cell-rs×1 (долг); relomat×4 (долг); dogovor×4 (долг); assembly-protocol×1 (долг); global-practice-atlas×1 (долг); domovenok×2 (долг)"
 }
