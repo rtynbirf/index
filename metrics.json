@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "owner": "rtynbirf",
- "measured": "2026-12-09 00:28 UTC",
+ "measured": "2026-12-09 02:19 UTC",
  "total_repos": 91,
  "live": 90,
  "archived": 1,
- "total_kb": 1729571,
+ "total_kb": 1729660,
  "todo": [
   {
    "kind": "клининг",
@@ -30,7 +30,7 @@
   },
   {
    "name": "index",
-   "size_kb": 135978,
+   "size_kb": 136007,
    "archived": false,
    "fork": false,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
@@ -41,7 +41,7 @@
     "projects-registry",
     "ssot"
    ],
-   "pushed_at": "2026-12-08"
+   "pushed_at": "2026-12-09"
   },
   {
    "name": "polimat-hub",
@@ -375,7 +375,7 @@
   },
   {
    "name": "neutral-browser",
-   "size_kb": 7557,
+   "size_kb": 7565,
    "archived": false,
    "fork": false,
    "description": "Neutral Browser — НЕЙТРАЛЬНЫЙ БРАУЗЕР ПОЛЬЗОВАТЕЛЯ",
@@ -385,7 +385,7 @@
     "pid1",
     "privacy"
    ],
-   "pushed_at": "2026-12-08"
+   "pushed_at": "2026-12-09"
   },
   {
    "name": "ruvson-rse2",
@@ -499,7 +499,7 @@
   },
   {
    "name": "cell-swarm",
-   "size_kb": 6668,
+   "size_kb": 6680,
    "archived": false,
    "fork": false,
    "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя",
@@ -512,7 +512,7 @@
     "self-healing",
     "swarm"
    ],
-   "pushed_at": "2026-12-08"
+   "pushed_at": "2026-12-09"
   },
   {
    "name": "os-forge",
@@ -578,7 +578,7 @@
   },
   {
    "name": "repo-doctrine",
-   "size_kb": 6210,
+   "size_kb": 6242,
    "archived": false,
    "fork": false,
    "description": "Доктрина настройки GitHub-репозиториев: человеком для человека. Чек-листы флагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта.",
@@ -591,7 +591,7 @@
     "pid1",
     "python"
    ],
-   "pushed_at": "2026-12-08"
+   "pushed_at": "2026-12-09"
   },
   {
    "name": "runtime-protocol",
@@ -688,7 +688,7 @@
   },
   {
    "name": "nous",
-   "size_kb": 5524,
+   "size_kb": 5531,
    "archived": false,
    "fork": false,
    "description": "НОУС — эмерджентное сингулярное репо: конституция для человека и агентов, ТЗ форжа ISO, дорожная карта, контур исполнения",
@@ -701,7 +701,7 @@
     "python",
     "singularity"
    ],
-   "pushed_at": "2026-12-08"
+   "pushed_at": "2026-12-09"
   },
   {
    "name": "rent-mechanism-q43",
@@ -1277,7 +1277,7 @@
   },
   {
    "name": "factum",
-   "size_kb": 2192,
+   "size_kb": 2193,
    "archived": false,
    "fork": false,
    "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",

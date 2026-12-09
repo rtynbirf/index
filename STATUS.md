@@ -1,6 +1,6 @@
 # STATUS — живой реестр аккаунта rtynbirf
 
-Пересчитано автоматом: **2026-12-09 00:28 UTC** (cron каждый час). Это не декларация — это замер.
+Пересчитано автоматом: **2026-12-09 02:19 UTC** (cron каждый час). Это не декларация — это замер.
 
 **Репо: 91** (живых 90, архив 1) · **Вес: 1689 МБ**
 
@@ -9,7 +9,7 @@
 | Репо | МБ | topics | описание, зн | push |
 |---|---|---|---|---|
 | [singulyar](https://github.com/rtynbirf/singulyar) | 803.9 | 5 | 241 | 2026-12-08 |
-| [index](https://github.com/rtynbirf/index) | 132.8 | 5 | 60 | 2026-12-08 |
+| [index](https://github.com/rtynbirf/index) | 132.8 | 5 | 60 | 2026-12-09 |
 | [polimat-hub](https://github.com/rtynbirf/polimat-hub) | 106.3 | 6 | 109 | 2026-12-08 |
 | [voice-atlas-llm](https://github.com/rtynbirf/voice-atlas-llm) | 69.3 | 8 | 141 | 2026-12-08 |
 | [polymath-core](https://github.com/rtynbirf/polymath-core) | 54.1 | 4 | 18 | 2026-12-08 |
@@ -31,7 +31,7 @@
 | [uace-pml](https://github.com/rtynbirf/uace-pml) | 8.7 | 8 | 115 | 2026-12-08 |
 | [uace](https://github.com/rtynbirf/uace) | 7.8 | 4 | 10 | 2026-12-08 |
 | [language-through-the-ages](https://github.com/rtynbirf/language-through-the-ages) | 7.7 | 6 | 124 | 2026-12-08 |
-| [neutral-browser](https://github.com/rtynbirf/neutral-browser) | 7.4 | 4 | 50 | 2026-12-08 |
+| [neutral-browser](https://github.com/rtynbirf/neutral-browser) | 7.4 | 4 | 50 | 2026-12-09 |
 | [ruvson-rse2](https://github.com/rtynbirf/ruvson-rse2) | 7.3 | 6 | 175 | 2026-12-07 |
 | [ruvson-lyrics](https://github.com/rtynbirf/ruvson-lyrics) | 7.2 | 6 | 61 | 2026-12-08 |
 | [commons](https://github.com/rtynbirf/commons) | 7.1 | 6 | 250 | 2026-12-08 |
@@ -39,19 +39,19 @@
 | [cell65-host](https://github.com/rtynbirf/cell65-host) | 6.8 | 6 | 96 | 2026-12-08 |
 | [domovoy-tweaker](https://github.com/rtynbirf/domovoy-tweaker) | 6.8 | 7 | 158 | 2026-12-08 |
 | [release-vault](https://github.com/rtynbirf/release-vault) | 6.8 | 5 | 54 | 2026-12-08 |
-| [cell-swarm](https://github.com/rtynbirf/cell-swarm) | 6.5 | 7 | 96 | 2026-12-08 |
+| [cell-swarm](https://github.com/rtynbirf/cell-swarm) | 6.5 | 7 | 96 | 2026-12-09 |
 | [os-forge](https://github.com/rtynbirf/os-forge) | 6.5 | 6 | 251 | 2026-12-08 |
 | [karaoke-dream](https://github.com/rtynbirf/karaoke-dream) | 6.4 | 6 | 173 | 2026-12-08 |
 | [web-evolution-1991-2026](https://github.com/rtynbirf/web-evolution-1991-2026) | 6.3 | 6 | 122 | 2026-12-07 |
 | [.github](https://github.com/rtynbirf/.github) | 6.2 | 4 | 59 | 2026-12-08 |
-| [repo-doctrine](https://github.com/rtynbirf/repo-doctrine) | 6.1 | 7 | 159 | 2026-12-08 |
+| [repo-doctrine](https://github.com/rtynbirf/repo-doctrine) | 6.1 | 7 | 159 | 2026-12-09 |
 | [runtime-protocol](https://github.com/rtynbirf/runtime-protocol) | 6.0 | 6 | 135 | 2026-12-08 |
 | [global-video-platforms-registry](https://github.com/rtynbirf/global-video-platforms-registry) | 5.8 | 7 | 113 | 2026-12-08 |
 | [polymath-atlas-v107](https://github.com/rtynbirf/polymath-atlas-v107) | 5.7 | 4 | 176 | 2026-12-08 |
 | [inv-automat](https://github.com/rtynbirf/inv-automat) | 5.5 | 5 | 141 | 2026-12-08 |
 | [cell-rs](https://github.com/rtynbirf/cell-rs) | 5.5 | 6 | 117 | 2026-12-08 |
 | [task-graph-propagator](https://github.com/rtynbirf/task-graph-propagator) | 5.5 | 5 | 129 | 2026-12-08 |
-| [nous](https://github.com/rtynbirf/nous) | 5.4 | 7 | 121 | 2026-12-08 |
+| [nous](https://github.com/rtynbirf/nous) | 5.4 | 7 | 121 | 2026-12-09 |
 | [rent-mechanism-q43](https://github.com/rtynbirf/rent-mechanism-q43) | 5.3 | 6 | 124 | 2026-12-08 |
 | [github-doctrine](https://github.com/rtynbirf/github-doctrine) | 5.2 | 5 | 14 | 2026-12-08 |
 | [github-runbook](https://github.com/rtynbirf/github-runbook) | 5.2 | 7 | 171 | 2026-12-08 |
