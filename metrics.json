@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "owner": "rtynbirf",
- "measured": "2026-12-09 16:04 UTC",
+ "measured": "2026-12-09 18:28 UTC",
  "total_repos": 91,
  "live": 90,
  "archived": 1,
- "total_kb": 1730456,
+ "total_kb": 1736092,
  "todo": [
   {
    "kind": "клининг",
-   "what": "FAT>1МБ: singulyar 805МБ, index 133МБ, polimat-hub 106МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 38МБ, ruvson 21МБ, domovoy 19МБ, H-PE11-PHOENIX 19МБ, ekspozicii 15МБ, polymath-gen 14МБ, red-thread-debt-audit 13МБ, ekonomika 13МБ, revo 13МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 11МБ, polimat-task174 11МБ, polymath-os 9МБ, polymath-atlas 9МБ, uace-pml 9МБ, uace 8МБ, language-through-the-ages 8МБ, neutral-browser 7МБ, ruvson-rse2 7МБ, commons 7МБ, polymath-tools-atlas 7МБ, ruvson-lyrics 7МБ, cell65-host 7МБ, domovoy-tweaker 7МБ, release-vault 7МБ, cell-swarm 7МБ, os-forge 6МБ, karaoke-dream 6МБ, web-evolution-1991-2026 6МБ, .github 6МБ, repo-doctrine 6МБ, runtime-protocol 6МБ, global-video-platforms-registry 6МБ, polymath-atlas-v107 6МБ, cell-rs 5МБ, task-graph-propagator 5МБ, nous 5МБ, rent-mechanism-q43 5МБ, github-doctrine 5МБ, github-runbook 5МБ, polymath-multiagent 5МБ, inv-automat 5МБ, singulyar-llm 5МБ, domovenok 4МБ, invariant-manifest 4МБ, agryp 4МБ, windows-chronicle 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, karta 3МБ, hologram 3МБ, edinyy-svod 3МБ, global-practice-atlas 3МБ, khozyain 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, rumu 3МБ, combain-v2 3МБ, assembly-protocol 3МБ, door-zero 3МБ, kb 3МБ, lex-naturae 3МБ, yazyk-skvoz-epohi 3МБ, domovoy-ritual 3МБ, polymat-hive 3МБ, free-man 3МБ, dogovor 3МБ, singulyar-a0-audit 2МБ, linguistic-code 2МБ, fond-host 2МБ, noosetka 2МБ, repo-seed 2МБ, uace-polymat 2МБ, factum 2МБ, code 2МБ, relomat 2МБ, meta-layer-kit 2МБ, nemoy-svidetel 2МБ, meta 2МБ, phoenix-engine 2МБ, lex-domus 1МБ, disciplina-myshleniya 1МБ, genesis-v05 1МБ"
+   "what": "FAT>1МБ: singulyar 810МБ, index 133МБ, polimat-hub 106МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 38МБ, ruvson 21МБ, domovoy 19МБ, H-PE11-PHOENIX 19МБ, ekspozicii 15МБ, polymath-gen 14МБ, red-thread-debt-audit 13МБ, ekonomika 13МБ, revo 13МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 12МБ, polimat-task174 11МБ, polymath-os 9МБ, polymath-atlas 9МБ, uace-pml 9МБ, uace 8МБ, language-through-the-ages 8МБ, neutral-browser 7МБ, ruvson-rse2 7МБ, commons 7МБ, polymath-tools-atlas 7МБ, ruvson-lyrics 7МБ, cell65-host 7МБ, domovoy-tweaker 7МБ, release-vault 7МБ, cell-swarm 7МБ, os-forge 6МБ, karaoke-dream 6МБ, web-evolution-1991-2026 6МБ, .github 6МБ, repo-doctrine 6МБ, runtime-protocol 6МБ, global-video-platforms-registry 6МБ, polymath-atlas-v107 6МБ, cell-rs 5МБ, task-graph-propagator 5МБ, nous 5МБ, rent-mechanism-q43 5МБ, github-doctrine 5МБ, github-runbook 5МБ, polymath-multiagent 5МБ, inv-automat 5МБ, singulyar-llm 5МБ, domovenok 4МБ, invariant-manifest 4МБ, agryp 4МБ, windows-chronicle 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, karta 3МБ, hologram 3МБ, edinyy-svod 3МБ, global-practice-atlas 3МБ, khozyain 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, rumu 3МБ, combain-v2 3МБ, assembly-protocol 3МБ, door-zero 3МБ, kb 3МБ, lex-naturae 3МБ, yazyk-skvoz-epohi 3МБ, domovoy-ritual 3МБ, polymat-hive 3МБ, free-man 3МБ, dogovor 3МБ, singulyar-a0-audit 2МБ, linguistic-code 2МБ, fond-host 2МБ, noosetka 2МБ, repo-seed 2МБ, uace-polymat 2МБ, factum 2МБ, code 2МБ, relomat 2МБ, meta-layer-kit 2МБ, nemoy-svidetel 2МБ, meta 2МБ, phoenix-engine 2МБ, lex-domus 1МБ, disciplina-myshleniya 1МБ, genesis-v05 1МБ"
   }
  ],
  "repos": [
   {
    "name": "singulyar",
-   "size_kb": 824232,
+   "size_kb": 829681,
    "archived": false,
    "fork": false,
    "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
@@ -30,7 +30,7 @@
   },
   {
    "name": "index",
-   "size_kb": 136090,
+   "size_kb": 136119,
    "archived": false,
    "fork": false,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
@@ -45,7 +45,7 @@
   },
   {
    "name": "polimat-hub",
-   "size_kb": 108863,
+   "size_kb": 108848,
    "archived": false,
    "fork": false,
    "description": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты.",
@@ -93,7 +93,7 @@
   },
   {
    "name": "rtynbirf",
-   "size_kb": 38760,
+   "size_kb": 38774,
    "archived": false,
    "fork": false,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета",
@@ -263,7 +263,7 @@
   },
   {
    "name": "rtynbirf.github.io",
-   "size_kb": 11752,
+   "size_kb": 11828,
    "archived": false,
    "fork": false,
    "description": "ЛАКОРНИЯ · MEGA-PLAYER SINGULYAR",
@@ -375,7 +375,7 @@
   },
   {
    "name": "neutral-browser",
-   "size_kb": 7565,
+   "size_kb": 7599,
    "archived": false,
    "fork": false,
    "description": "Neutral Browser — НЕЙТРАЛЬНЫЙ БРАУЗЕР ПОЛЬЗОВАТЕЛЯ",
@@ -499,7 +499,7 @@
   },
   {
    "name": "cell-swarm",
-   "size_kb": 6680,
+   "size_kb": 6725,
    "archived": false,
    "fork": false,
    "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя",
@@ -817,7 +817,7 @@
     "semantic-judge",
     "stdlib-only"
    ],
-   "pushed_at": "2026-12-08"
+   "pushed_at": "2026-12-09"
   },
   {
    "name": "agryp",
@@ -949,7 +949,7 @@
   },
   {
    "name": "lfs-core",
-   "size_kb": 3271,
+   "size_kb": 3275,
    "archived": false,
    "fork": false,
    "description": "Испытательный стенд автономного агента: цель/обязательство/пересмотр измеряются, а не декларируются. Канон v0.7 (main) + летопись v0.3→v0.7 (теги).",
