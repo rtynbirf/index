@@ -1,6 +1,6 @@
 # STATUS — живой реестр аккаунта rtynbirf
 
-Пересчитано автоматом: **2026-12-15 16:28 UTC** (cron каждый час). Это не декларация — это замер.
+Пересчитано автоматом: **2026-12-15 17:58 UTC** (cron каждый час). Это не декларация — это замер.
 
 **Репо: 91** (живых 91, архив 0) · **Вес: 1714 МБ**
 
@@ -8,7 +8,7 @@
 
 | Репо | МБ | topics | описание, зн | push |
 |---|---|---|---|---|
-| [singulyar](https://github.com/rtynbirf/singulyar) | 820.1 | 5 | 241 | 2026-12-15 |
+| [singulyar](https://github.com/rtynbirf/singulyar) | 820.5 | 5 | 241 | 2026-12-15 |
 | [index](https://github.com/rtynbirf/index) | 133.2 | 5 | 60 | 2026-12-15 |
 | [polimat-hub](https://github.com/rtynbirf/polimat-hub) | 106.6 | 6 | 109 | 2026-12-15 |
 | [voice-atlas-llm](https://github.com/rtynbirf/voice-atlas-llm) | 69.4 | 8 | 141 | 2026-12-15 |
@@ -24,7 +24,7 @@
 | [ekonomika](https://github.com/rtynbirf/ekonomika) | 13.4 | 4 | 15 | 2026-12-15 |
 | [revo](https://github.com/rtynbirf/revo) | 12.6 | 5 | 55 | 2026-12-15 |
 | [lean-canon](https://github.com/rtynbirf/lean-canon) | 11.9 | 5 | 17 | 2026-12-15 |
-| [markitdown](https://github.com/rtynbirf/markitdown) | 11.7 | 7 | 10 | 2026-12-15 |
+| [markitdown](https://github.com/rtynbirf/markitdown) | 11.7 | 7 | 116 | 2026-12-15 |
 | [rtynbirf.github.io](https://github.com/rtynbirf/rtynbirf.github.io) | 11.5 | 4 | 125 | 2026-12-15 |
 | [polymath-os](https://github.com/rtynbirf/polymath-os) | 9.1 | 8 | 156 | 2026-12-15 |
 | [polymath-atlas](https://github.com/rtynbirf/polymath-atlas) | 9.0 | 6 | 105 | 2026-12-15 |

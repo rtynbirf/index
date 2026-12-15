@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "owner": "rtynbirf",
- "measured": "2026-12-15 16:28 UTC",
+ "measured": "2026-12-15 17:58 UTC",
  "total_repos": 91,
  "live": 91,
  "archived": 0,
- "total_kb": 1754677,
+ "total_kb": 1755144,
  "todo": [
   {
    "kind": "клининг",
@@ -15,7 +15,7 @@
  "repos": [
   {
    "name": "singulyar",
-   "size_kb": 839735,
+   "size_kb": 840145,
    "archived": false,
    "fork": false,
    "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
@@ -30,7 +30,7 @@
   },
   {
    "name": "index",
-   "size_kb": 136350,
+   "size_kb": 136377,
    "archived": false,
    "fork": false,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
@@ -45,7 +45,7 @@
   },
   {
    "name": "polimat-hub",
-   "size_kb": 109108,
+   "size_kb": 109134,
    "archived": false,
    "fork": false,
    "description": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты.",
@@ -265,7 +265,7 @@
    "size_kb": 12003,
    "archived": false,
    "fork": true,
-   "description": "MarkItDown",
+   "description": "MarkItDown · форк microsoft/markitdown в составе флота: витрина upstream-интеграции; Actions включены (allowed: all)",
    "topics": [
     "document-conversion",
     "docx",
@@ -311,7 +311,7 @@
   },
   {
    "name": "polymath-atlas",
-   "size_kb": 9230,
+   "size_kb": 9234,
    "archived": false,
    "fork": false,
    "description": "Operational System Atlas - Lean 4 Gestalt audit: 7 modules, zero sorry, verbatim imperial session archive",
