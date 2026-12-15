@@ -1,279 +1,18 @@
 {
  "schema": 1,
- "generated": "2026-12-15T23:25:26.101749+03:00",
- "run_id": "49635611025",
+ "generated": "2026-12-16T02:48:27.577174+03:00",
+ "run_id": "49676822059",
  "counts": {
   "repos_total": 91,
   "active": 91,
   "archived": 0,
   "public": 91,
   "private": 0,
-  "issues_open": 140,
-  "issues_closed": 464,
-  "prs_open": 370
+  "issues_open": 139,
+  "issues_closed": 465,
+  "prs_open": 372
  },
  "red": [
-  {
-   "repo": "hologram",
-   "reds": [
-    {
-     "workflow": "ГОЛОГРАММА · целое из репо",
-     "conclusion": "cancelled",
-     "sha": "4a360a0f",
-     "id": 49635282452,
-     "created": "2026-12-15T20:06:00Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": ".github",
-   "reds": [
-    {
-     "workflow": "Доктор полотен — гейт личности полотна (T26)",
-     "conclusion": "cancelled",
-     "sha": "65280d1b",
-     "id": 49635614028,
-     "created": "2026-12-15T20:07:35Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "combain-v2",
-   "reds": [
-    {
-     "workflow": "CI",
-     "conclusion": "cancelled",
-     "sha": "c975aaad",
-     "id": 49635282386,
-     "created": "2026-12-15T20:06:00Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "karaoke-dream",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "320bcbf8",
-     "id": 49637667964,
-     "created": "2026-12-15T20:17:37Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "ekspozicii",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "a421a940",
-     "id": 49637609959,
-     "created": "2026-12-15T20:17:20Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "POLYMATH-ATLAS-GESTALT-CANON",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "f2a99136",
-     "id": 49637525009,
-     "created": "2026-12-15T20:16:55Z"
-    },
-    {
-     "workflow": "ДОКУМЕНТАЦИЯ",
-     "conclusion": "cancelled",
-     "sha": "85ace209",
-     "id": 49635266466,
-     "created": "2026-12-15T20:05:55Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "lean-canon",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "7ba357cc",
-     "id": 49637782738,
-     "created": "2026-12-15T20:18:11Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "ekonomika",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "8b798b66",
-     "id": 49637605513,
-     "created": "2026-12-15T20:17:19Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "github-doctrine",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "147828b3",
-     "id": 49637633141,
-     "created": "2026-12-15T20:17:26Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "inv-automat",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "f2e85fec",
-     "id": 49637659271,
-     "created": "2026-12-15T20:17:34Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "domovoy",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "2ac52cfd",
-     "id": 49637594572,
-     "created": "2026-12-15T20:17:16Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "rtynbirf.github.io",
-   "reds": [
-    {
-     "workflow": "Deploy корневого сайта",
-     "conclusion": "failure",
-     "sha": "fd42c454",
-     "id": 49626062761,
-     "created": "2026-12-15T19:20:52Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "repo-doctrine",
-   "reds": [
-    {
-     "workflow": "wave6-t17-manifest-freshness",
-     "conclusion": "failure",
-     "sha": "13cb87a5",
-     "id": 49626056465,
-     "created": "2026-12-15T19:20:49Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "rumu",
-   "reds": [
-    {
-     "workflow": "INV-WITNESS — свидетель инвентаризации",
-     "conclusion": "cancelled",
-     "sha": "737ea13f",
-     "id": 49419680843,
-     "created": "2026-12-14T23:28:31Z"
-    },
-    {
-     "workflow": "ПУЛЬС v2 — еженедельный самоаудит",
-     "conclusion": "cancelled",
-     "sha": "737ea13f",
-     "id": 49438143876,
-     "created": "2026-12-15T01:25:46Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "meta-layer-kit",
-   "reds": [
-    {
-     "workflow": "РЕВО-АВТОМАТ КАНОНА",
-     "conclusion": "cancelled",
-     "sha": "0d6f9a19",
-     "id": 49418336285,
-     "created": "2026-12-14T23:20:37Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "web-evolution-1991-2026",
-   "reds": [
-    {
-     "workflow": "INV-WITNESS — свидетель инвентаризации",
-     "conclusion": "cancelled",
-     "sha": "a7a49b21",
-     "id": 49421072820,
-     "created": "2026-12-14T23:36:48Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "universal-agent",
-   "reds": [
-    {
-     "workflow": "ci",
-     "conclusion": "failure",
-     "sha": "f6b8166d",
-     "id": 49626049369,
-     "created": "2026-12-15T19:20:47Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "uace-pml",
-   "reds": [
-    {
-     "workflow": "Scheduled",
-     "conclusion": "cancelled",
-     "sha": "047b8a27",
-     "id": 49475674921,
-     "created": "2026-12-15T06:00:59Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "phoenix-engine",
-   "reds": [
-    {
-     "workflow": "ATLAS · живой индекс",
-     "conclusion": "cancelled",
-     "sha": "de0cb8d2",
-     "id": 49420005775,
-     "created": "2026-12-14T23:30:27Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
   {
    "repo": "mirror-vault",
    "reds": [
@@ -316,11 +55,89 @@
    "state": "чужая живая волна — не трогаем"
   },
   {
+   "repo": "universal-agent",
+   "reds": [
+    {
+     "workflow": "ci",
+     "conclusion": "failure",
+     "sha": "cfd26bb5",
+     "id": 49651464101,
+     "created": "2026-12-15T21:26:41Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "repo-doctrine",
+   "reds": [
+    {
+     "workflow": "wave6-t17-manifest-freshness",
+     "conclusion": "failure",
+     "sha": "c378af2a",
+     "id": 49651388188,
+     "created": "2026-12-15T21:26:18Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "meta-layer-kit",
+   "reds": [
+    {
+     "workflow": "РЕВО-АВТОМАТ КАНОНА",
+     "conclusion": "cancelled",
+     "sha": "0d6f9a19",
+     "id": 49418336285,
+     "created": "2026-12-14T23:20:37Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "phoenix-engine",
+   "reds": [
+    {
+     "workflow": "ATLAS · живой индекс",
+     "conclusion": "cancelled",
+     "sha": "de0cb8d2",
+     "id": 49420005775,
+     "created": "2026-12-14T23:30:27Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "nous",
+   "reds": [
+    {
+     "workflow": "ci",
+     "conclusion": "failure",
+     "sha": "eaf76dd8",
+     "id": 49651307016,
+     "created": "2026-12-15T21:25:54Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "POLYMATH-ATLAS-GESTALT-CANON",
+   "reds": [
+    {
+     "workflow": "ДОКУМЕНТАЦИЯ",
+     "conclusion": "failure",
+     "sha": "d1576d74",
+     "id": 49649694625,
+     "created": "2026-12-15T21:17:49Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
    "repo": "singulyar-a0-audit",
    "reds": [
     {
      "workflow": "INV-WITNESS — свидетель инвентаризации",
-     "conclusion": "cancelled",
+     "conclusion": "failure",
      "sha": "96813fbd",
      "id": 49420027571,
      "created": "2026-12-14T23:30:34Z"
@@ -333,36 +150,23 @@
      "created": "2026-12-14T23:56:48Z"
     }
    ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "karta",
-   "reds": [
-    {
-     "workflow": "СТОРОЖ (взаимный пульс)",
-     "conclusion": "failure",
-     "sha": "b1a2f7aa",
-     "id": 49542740171,
-     "created": "2026-12-15T12:43:36Z"
-    }
-   ],
-   "state": "реран отправлен"
+   "state": "долг"
   },
   {
    "repo": "fond-host",
    "reds": [
     {
      "workflow": "INV-WITNESS — свидетель инвентаризации",
-     "conclusion": "cancelled",
+     "conclusion": "failure",
      "sha": "d516266b",
      "id": 49421579442,
      "created": "2026-12-14T23:39:53Z"
     }
    ],
-   "state": "реран отправлен"
+   "state": "долг"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: hologram×1 (чужая живая волна — не трогаем); .github×1 (чужая живая волна — не трогаем); combain-v2×1 (чужая живая волна — не трогаем); karaoke-dream×1 (чужая живая волна — не трогаем); ekspozicii×1 (чужая живая волна — не трогаем); POLYMATH-ATLAS-GESTALT-CANON×2 (чужая живая волна — не трогаем); lean-canon×1 (чужая живая волна — не трогаем); ekonomika×1 (чужая живая волна — не трогаем); github-doctrine×1 (чужая живая волна — не трогаем); inv-automat×1 (чужая живая волна — не трогаем); domovoy×1 (чужая живая волна — не трогаем); rtynbirf.github.io×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); rumu×2 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); web-evolution-1991-2026×1 (чужая живая волна — не трогаем); universal-agent×1 (чужая живая волна — не трогаем); uace-pml×1 (чужая живая волна — не трогаем); phoenix-engine×1 (чужая живая волна — не трогаем); mirror-vault×5 (чужая живая волна — не трогаем); singulyar-a0-audit×2 (реран отправлен); karta×1 (реран отправлен); fond-host×1 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: mirror-vault×5 (чужая живая волна — не трогаем); universal-agent×1 (реран отправлен); repo-doctrine×1 (реран отправлен); meta-layer-kit×1 (долг); phoenix-engine×1 (долг); nous×1 (реран отправлен); POLYMATH-ATLAS-GESTALT-CANON×1 (реран отправлен); singulyar-a0-audit×2 (долг); fond-host×1 (долг)"
 }
