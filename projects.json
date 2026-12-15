@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "owner": "rtynbirf",
- "generated": "2026-12-09",
+ "generated": "2026-12-15",
  "note": "ref = фактический SHA головного коммита на момент сверки; актуальность записей проверяется account-organism audit. Активные репозитории аккаунта сверяются с GitHub API; архивные учитываются отдельно.",
  "projects": [
   {
@@ -691,6 +691,14 @@
    "status": "ACTIVE",
    "size_kb": 2205,
    "description": "UACE x PML — POLYMAT UNIFIED userscripts + Cookie Vault MV3 extension. 0 network. Machine-verified releases."
+  },
+  {
+   "id": "universal-agent",
+   "repository": "rtynbirf/universal-agent",
+   "ref": "525a4925e5d2",
+   "status": "ACTIVE",
+   "size_kb": 5434,
+   "description": "Универсальный Целостный Агент (ЦУА) v0.x — историческое тело мозга; с 0.6.0 слит в polymath-multiagent/universal. Архив происхождения. Распакован решением владельца 2026-12-15."
   },
   {
    "id": "voice-atlas-llm",
