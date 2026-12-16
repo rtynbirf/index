@@ -1,18 +1,44 @@
 {
  "schema": 1,
- "generated": "2026-12-16T02:48:27.577174+03:00",
- "run_id": "49676822059",
+ "generated": "2026-12-16T14:36:41.369289+03:00",
+ "run_id": "49786985125",
  "counts": {
   "repos_total": 91,
   "active": 91,
   "archived": 0,
   "public": 91,
   "private": 0,
-  "issues_open": 139,
-  "issues_closed": 465,
-  "prs_open": 372
+  "issues_open": 141,
+  "issues_closed": 470,
+  "prs_open": 416
  },
  "red": [
+  {
+   "repo": "repo-doctrine",
+   "reds": [
+    {
+     "workflow": "wave6-t17-manifest-freshness",
+     "conclusion": "failure",
+     "sha": "8140c568",
+     "id": 49766503567,
+     "created": "2026-12-16T09:41:01Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "nous",
+   "reds": [
+    {
+     "workflow": "ci",
+     "conclusion": "failure",
+     "sha": "ec242f7b",
+     "id": 49766414396,
+     "created": "2026-12-16T09:40:32Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
   {
    "repo": "mirror-vault",
    "reds": [
@@ -33,16 +59,16 @@
     {
      "workflow": "Account Snapshot — Cloudflare R2 (morning)",
      "conclusion": "failure",
-     "sha": "f337e452",
-     "id": 49364106712,
-     "created": "2026-12-14T18:45:32Z"
+     "sha": "f8563b1e",
+     "id": 49687523000,
+     "created": "2026-12-16T00:52:33Z"
     },
     {
      "workflow": "Account Snapshot — Tigris (evening)",
      "conclusion": "failure",
-     "sha": "09bf5fbc",
-     "id": 49617567207,
-     "created": "2026-12-15T18:39:33Z"
+     "sha": "f8563b1e",
+     "id": 49743293627,
+     "created": "2026-12-16T07:23:27Z"
     },
     {
      "workflow": "страж зеркала (mirror-vault#1, Э7/Волна 15)",
@@ -55,79 +81,60 @@
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "universal-agent",
+   "repo": "khozyain",
    "reds": [
     {
-     "workflow": "ci",
+     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
      "conclusion": "failure",
-     "sha": "cfd26bb5",
-     "id": 49651464101,
-     "created": "2026-12-15T21:26:41Z"
+     "sha": "85915a8a",
+     "id": 49692799435,
+     "created": "2026-12-16T01:26:47Z"
+    },
+    {
+     "workflow": "ХОЗЯИН · ночной обход дома",
+     "conclusion": "failure",
+     "sha": "3c24428c",
+     "id": 49703612314,
+     "created": "2026-12-16T02:40:53Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "assembly-protocol",
+   "reds": [
+    {
+     "workflow": "fleet-sweep",
+     "conclusion": "failure",
+     "sha": "c262b040",
+     "id": 49696215645,
+     "created": "2026-12-16T01:50:13Z"
     }
    ],
    "state": "реран отправлен"
   },
   {
-   "repo": "repo-doctrine",
+   "repo": "cell-swarm",
    "reds": [
     {
-     "workflow": "wave6-t17-manifest-freshness",
+     "workflow": "metabolism",
      "conclusion": "failure",
-     "sha": "c378af2a",
-     "id": 49651388188,
-     "created": "2026-12-15T21:26:18Z"
+     "sha": "f0dacb51",
+     "id": 49762763931,
+     "created": "2026-12-16T09:20:39Z"
     }
    ],
    "state": "реран отправлен"
   },
   {
-   "repo": "meta-layer-kit",
+   "repo": "karta",
    "reds": [
     {
-     "workflow": "РЕВО-АВТОМАТ КАНОНА",
-     "conclusion": "cancelled",
-     "sha": "0d6f9a19",
-     "id": 49418336285,
-     "created": "2026-12-14T23:20:37Z"
-    }
-   ],
-   "state": "долг"
-  },
-  {
-   "repo": "phoenix-engine",
-   "reds": [
-    {
-     "workflow": "ATLAS · живой индекс",
-     "conclusion": "cancelled",
-     "sha": "de0cb8d2",
-     "id": 49420005775,
-     "created": "2026-12-14T23:30:27Z"
-    }
-   ],
-   "state": "долг"
-  },
-  {
-   "repo": "nous",
-   "reds": [
-    {
-     "workflow": "ci",
+     "workflow": "СТОРОЖ (взаимный пульс)",
      "conclusion": "failure",
-     "sha": "eaf76dd8",
-     "id": 49651307016,
-     "created": "2026-12-15T21:25:54Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "POLYMATH-ATLAS-GESTALT-CANON",
-   "reds": [
-    {
-     "workflow": "ДОКУМЕНТАЦИЯ",
-     "conclusion": "failure",
-     "sha": "d1576d74",
-     "id": 49649694625,
-     "created": "2026-12-15T21:17:49Z"
+     "sha": "b39c3f0a",
+     "id": 49736272617,
+     "created": "2026-12-16T06:36:05Z"
     }
    ],
    "state": "реран отправлен"
@@ -141,26 +148,6 @@
      "sha": "96813fbd",
      "id": 49420027571,
      "created": "2026-12-14T23:30:34Z"
-    },
-    {
-     "workflow": "РЕВО-АВТОМАТ КАНОНА",
-     "conclusion": "cancelled",
-     "sha": "96813fbd",
-     "id": 49424340977,
-     "created": "2026-12-14T23:56:48Z"
-    }
-   ],
-   "state": "долг"
-  },
-  {
-   "repo": "fond-host",
-   "reds": [
-    {
-     "workflow": "INV-WITNESS — свидетель инвентаризации",
-     "conclusion": "failure",
-     "sha": "d516266b",
-     "id": 49421579442,
-     "created": "2026-12-14T23:39:53Z"
     }
    ],
    "state": "долг"
@@ -168,5 +155,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: mirror-vault×5 (чужая живая волна — не трогаем); universal-agent×1 (реран отправлен); repo-doctrine×1 (реран отправлен); meta-layer-kit×1 (долг); phoenix-engine×1 (долг); nous×1 (реран отправлен); POLYMATH-ATLAS-GESTALT-CANON×1 (реран отправлен); singulyar-a0-audit×2 (долг); fond-host×1 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×5 (чужая живая волна — не трогаем); khozyain×2 (чужая живая волна — не трогаем); assembly-protocol×1 (реран отправлен); cell-swarm×1 (реран отправлен); karta×1 (реран отправлен); singulyar-a0-audit×1 (долг)"
 }
