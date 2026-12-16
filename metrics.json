@@ -1,21 +1,21 @@
 {
  "schema": 1,
  "owner": "rtynbirf",
- "measured": "2026-12-16 07:53 UTC",
+ "measured": "2026-12-16 18:29 UTC",
  "total_repos": 91,
  "live": 91,
  "archived": 0,
- "total_kb": 1693768,
+ "total_kb": 1686081,
  "todo": [
   {
    "kind": "клининг",
-   "what": "FAT>1МБ: singulyar 822МБ, polimat-hub 107МБ, index 72МБ, voice-atlas-llm 70МБ, polymath-core 54МБ, rtynbirf 39МБ, ruvson 20МБ, domovoy 19МБ, H-PE11-PHOENIX 18МБ, polimat-task174 15МБ, ekspozicii 15МБ, polymath-gen 14МБ, red-thread-debt-audit 13МБ, ekonomika 13МБ, revo 13МБ, markitdown 12МБ, lean-canon 12МБ, rtynbirf.github.io 12МБ, polymath-os 9МБ, polymath-atlas 9МБ, uace-pml 9МБ, uace 8МБ, ruvson-rse2 7МБ, neutral-browser 7МБ, ruvson-lyrics 7МБ, commons 7МБ, polymath-tools-atlas 7МБ, release-vault 7МБ, language-through-the-ages 7МБ, domovoy-tweaker 7МБ, cell-swarm 7МБ, .github 7МБ, os-forge 7МБ, cell65-host 7МБ, karaoke-dream 6МБ, runtime-protocol 6МБ, repo-doctrine 6МБ, global-video-platforms-registry 6МБ, polymath-atlas-v107 6МБ, web-evolution-1991-2026 6МБ, cell-rs 6МБ, nous 6МБ, universal-agent 5МБ, rent-mechanism-q43 5МБ, github-doctrine 5МБ, github-runbook 5МБ, singulyar-llm 5МБ, polymath-multiagent 5МБ, task-graph-propagator 5МБ, domovenok 5МБ, inv-automat 4МБ, agryp 4МБ, windows-chronicle 4МБ, invariant-manifest 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, karta 4МБ, edinyy-svod 4МБ, hologram 4МБ, global-practice-atlas 3МБ, polymath-stckg-core 3МБ, lfs-core 3МБ, khozyain 3МБ, combain-v2 3МБ, rumu 3МБ, door-zero 3МБ, assembly-protocol 3МБ, lex-naturae 3МБ, yazyk-skvoz-epohi 3МБ, kb 3МБ, domovoy-ritual 3МБ, dogovor 3МБ, polymat-hive 3МБ, singulyar-a0-audit 3МБ, free-man 3МБ, fond-host 3МБ, linguistic-code 2МБ, noosetka 2МБ, factum 2МБ, uace-polymat 2МБ, relomat 2МБ, repo-seed 2МБ, meta 2МБ, code 2МБ, lex-domus 2МБ, nemoy-svidetel 2МБ, phoenix-engine 2МБ, meta-layer-kit 2МБ, disciplina-myshleniya 1МБ, genesis-v05 1МБ"
+   "what": "FAT>1МБ: singulyar 816МБ, polimat-hub 107МБ, index 72МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 39МБ, ruvson 20МБ, domovoy 19МБ, H-PE11-PHOENIX 18МБ, ekspozicii 16МБ, polimat-task174 15МБ, polymath-gen 14МБ, red-thread-debt-audit 13МБ, ekonomika 13МБ, revo 13МБ, lean-canon 12МБ, markitdown 12МБ, rtynbirf.github.io 12МБ, polymath-atlas 9МБ, polymath-os 9МБ, uace-pml 9МБ, uace 8МБ, neutral-browser 7МБ, ruvson-lyrics 7МБ, commons 7МБ, polymath-tools-atlas 7МБ, language-through-the-ages 7МБ, domovoy-tweaker 7МБ, release-vault 7МБ, .github 7МБ, cell-swarm 7МБ, cell65-host 7МБ, ruvson-rse2 6МБ, karaoke-dream 6МБ, repo-doctrine 6МБ, runtime-protocol 6МБ, global-video-platforms-registry 6МБ, polymath-atlas-v107 6МБ, web-evolution-1991-2026 6МБ, cell-rs 6МБ, nous 6МБ, os-forge 5МБ, universal-agent 5МБ, rent-mechanism-q43 5МБ, github-doctrine 5МБ, github-runbook 5МБ, singulyar-llm 5МБ, polymath-multiagent 5МБ, task-graph-propagator 5МБ, domovenok 5МБ, inv-automat 5МБ, agryp 4МБ, windows-chronicle 4МБ, invariant-manifest 4МБ, karta 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, edinyy-svod 4МБ, hologram 4МБ, global-practice-atlas 3МБ, khozyain 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, combain-v2 3МБ, rumu 3МБ, lex-naturae 3МБ, assembly-protocol 3МБ, door-zero 3МБ, kb 3МБ, yazyk-skvoz-epohi 3МБ, dogovor 3МБ, domovoy-ritual 3МБ, polymat-hive 3МБ, free-man 3МБ, fond-host 3МБ, linguistic-code 3МБ, noosetka 2МБ, factum 2МБ, singulyar-a0-audit 2МБ, uace-polymat 2МБ, repo-seed 2МБ, code 2МБ, relomat 2МБ, meta 2МБ, nemoy-svidetel 2МБ, lex-domus 2МБ, phoenix-engine 2МБ, meta-layer-kit 2МБ, disciplina-myshleniya 1МБ, genesis-v05 1МБ"
   }
  ],
  "repos": [
   {
    "name": "singulyar",
-   "size_kb": 842051,
+   "size_kb": 835997,
    "archived": false,
    "fork": false,
    "description": "СИНГУЛЯР — пространство человеческих возможностей: общение, связь, творчество и автономные инструменты · редизайн пространственной архитектуры и мобильной адаптации связи · караоке-вселенная RUVSON · хаб + 52 двери · PWA (офлайн, без слежки)",
@@ -30,7 +30,7 @@
   },
   {
    "name": "polimat-hub",
-   "size_kb": 109837,
+   "size_kb": 109732,
    "archived": false,
    "fork": false,
    "description": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты.",
@@ -42,11 +42,11 @@
     "pid1",
     "python"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "index",
-   "size_kb": 73437,
+   "size_kb": 73558,
    "archived": false,
    "fork": false,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
@@ -61,7 +61,7 @@
   },
   {
    "name": "voice-atlas-llm",
-   "size_kb": 71213,
+   "size_kb": 70970,
    "archived": false,
    "fork": false,
    "description": "Атлас-LLM: модель-эксперт по клонированию голоса (дизентанглмент, TTS/VC/SVC/SVS) — LoRA-обучение на корпусе атласа 2026, RAG, гейты качества",
@@ -79,7 +79,7 @@
   },
   {
    "name": "polymath-core",
-   "size_kb": 55389,
+   "size_kb": 55443,
    "archived": false,
    "fork": false,
    "description": "КНИГА ПОЛИМАТ-ЯДРА",
@@ -93,7 +93,7 @@
   },
   {
    "name": "rtynbirf",
-   "size_kb": 40084,
+   "size_kb": 40200,
    "archived": false,
    "fork": false,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета",
@@ -112,7 +112,7 @@
   },
   {
    "name": "ruvson",
-   "size_kb": 20917,
+   "size_kb": 20959,
    "archived": false,
    "fork": false,
    "description": "КНИГА RUVSON",
@@ -126,7 +126,7 @@
   },
   {
    "name": "domovoy",
-   "size_kb": 19309,
+   "size_kb": 19384,
    "archived": false,
    "fork": false,
    "description": "КНИГА ДОМОВОГО",
@@ -140,7 +140,7 @@
   },
   {
    "name": "H-PE11-PHOENIX",
-   "size_kb": 17987,
+   "size_kb": 18020,
    "archived": false,
    "fork": false,
    "description": "PHOENIX-11: ворклог операций TH-* (журнал неповторимых результатов), сборки WinPE, сессии. Правила ведения — в rtynbirf/repo-doctrine.",
@@ -155,24 +155,8 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "polimat-task174",
-   "size_kb": 15820,
-   "archived": false,
-   "fork": false,
-   "description": "ПОЛИМАТ · TASK174 — протокол проверки канона по строкам: пломбы sha256, ловушки, Б25.8 приёмка чужаком. Канон v5.1.2 [В]; «ключ внутри» [О]; «протокол работает» [Н]. Прогон 3 — связка красной нити.",
-   "topics": [
-    "audit",
-    "canon",
-    "pid1",
-    "python",
-    "sha256",
-    "verification"
-   ],
-   "pushed_at": "2026-12-15"
-  },
-  {
    "name": "ekspozicii",
-   "size_kb": 15815,
+   "size_kb": 15896,
    "archived": false,
    "fork": false,
    "description": "КНИГА ЭКСПОЗИЦИЙ",
@@ -185,8 +169,24 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "polimat-task174",
+   "size_kb": 15503,
+   "archived": false,
+   "fork": false,
+   "description": "ПОЛИМАТ · TASK174 — протокол проверки канона по строкам: пломбы sha256, ловушки, Б25.8 приёмка чужаком. Канон v5.1.2 [В]; «ключ внутри» [О]; «протокол работает» [Н]. Прогон 3 — связка красной нити.",
+   "topics": [
+    "audit",
+    "canon",
+    "pid1",
+    "python",
+    "sha256",
+    "verification"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "polymath-gen",
-   "size_kb": 14537,
+   "size_kb": 14553,
    "archived": false,
    "fork": false,
    "description": "ПОЛИМАТ-ГЕН: автономный медиа-агент — задание человека -> промпт -> изображение/видео -> самокритика -> доработка. LLM-мозг + open-source руки (ComfyUI/FLUX/Wan2.2)",
@@ -199,11 +199,11 @@
     "prompt-engineering",
     "python"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "red-thread-debt-audit",
-   "size_kb": 13762,
+   "size_kb": 13772,
    "archived": false,
    "fork": false,
    "description": "КРАСНАЯ НИТЬ — аудит динамики суверенного долга: долговая яма = рента. Канон v8.0, матрица переходов 230×17 (10 кейсов), кросс-слой R10 (VA1–VA5, PB1–PB6), движок КОЛЬЦО-1 v1–v8. FACT/CALCULATED/MODEL/UNKNOWN разведены. Наблюдательное исследование.",
@@ -214,11 +214,11 @@
     "pid1",
     "python"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "ekonomika",
-   "size_kb": 13557,
+   "size_kb": 13589,
    "archived": false,
    "fork": false,
    "description": "КНИГА ЭКОНОМИКИ",
@@ -232,7 +232,7 @@
   },
   {
    "name": "revo",
-   "size_kb": 12947,
+   "size_kb": 13035,
    "archived": false,
    "fork": false,
    "description": "REVO — автономный прототип метода Reve: layout → render",
@@ -246,25 +246,8 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "markitdown",
-   "size_kb": 12024,
-   "archived": false,
-   "fork": true,
-   "description": "MarkItDown · форк microsoft/markitdown в составе флота: витрина upstream-интеграции; Actions включены (allowed: all)",
-   "topics": [
-    "document-conversion",
-    "docx",
-    "lab-cell",
-    "markdown",
-    "pdf",
-    "pid1",
-    "python"
-   ],
-   "pushed_at": "2026-12-15"
-  },
-  {
    "name": "lean-canon",
-   "size_kb": 12022,
+   "size_kb": 12042,
    "archived": false,
    "fork": false,
    "description": "КНИГА LEAN-КАНОНА",
@@ -278,8 +261,25 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "markitdown",
+   "size_kb": 12025,
+   "archived": false,
+   "fork": true,
+   "description": "MarkItDown · форк microsoft/markitdown в составе флота: витрина upstream-интеграции; Actions включены (allowed: all)",
+   "topics": [
+    "document-conversion",
+    "docx",
+    "lab-cell",
+    "markdown",
+    "pdf",
+    "pid1",
+    "python"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "rtynbirf.github.io",
-   "size_kb": 11890,
+   "size_kb": 11962,
    "archived": false,
    "fork": false,
    "description": "RTYNBIRF LΛBS — 91 Worlds. One Organism. · фасад вселенной rtynbirf · LACORNIA player (быв. ЛАКОРНИЯ · MEGA-PLAYER SINGULYAR)",
@@ -292,8 +292,24 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "polymath-atlas",
+   "size_kb": 9265,
+   "archived": false,
+   "fork": false,
+   "description": "Operational System Atlas - Lean 4 Gestalt audit: 7 modules, zero sorry, verbatim imperial session archive",
+   "topics": [
+    "atlas",
+    "audit",
+    "formal-verification",
+    "lean4",
+    "pid1",
+    "polymath"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "polymath-os",
-   "size_kb": 9480,
+   "size_kb": 9084,
    "archived": false,
    "fork": false,
    "description": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. 290 tests green.",
@@ -310,24 +326,8 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "polymath-atlas",
-   "size_kb": 9257,
-   "archived": false,
-   "fork": false,
-   "description": "Operational System Atlas - Lean 4 Gestalt audit: 7 modules, zero sorry, verbatim imperial session archive",
-   "topics": [
-    "atlas",
-    "audit",
-    "formal-verification",
-    "lean4",
-    "pid1",
-    "polymath"
-   ],
-   "pushed_at": "2026-12-15"
-  },
-  {
    "name": "uace-pml",
-   "size_kb": 8986,
+   "size_kb": 9000,
    "archived": false,
    "fork": false,
    "description": "UACE x PML — Universal AI Chat Exporter (Evidence First, PML-PANEL 1.0 / PML-STRUCT canon). Final: v29.0.1-evidence",
@@ -341,11 +341,11 @@
     "uace",
     "userscript"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "uace",
-   "size_kb": 8219,
+   "size_kb": 8016,
    "archived": false,
    "fork": false,
    "description": "КНИГА UACE",
@@ -358,24 +358,8 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "ruvson-rse2",
-   "size_kb": 7543,
-   "archived": false,
-   "fork": false,
-   "description": "RUVSON SINGULARITY ENGINE v2 (RSE-2): станок одной песни Шаг 0-6 на мировых трендах 2023-2026 (Mel-Band RoFormer, Seed-VC, OpenVoice+петля, kNN-VC, CREPE-судья). Голос RUVSON.",
-   "topics": [
-    "ai",
-    "music-generation",
-    "pid1",
-    "pipeline",
-    "python",
-    "songwriting"
-   ],
-   "pushed_at": "2026-12-15"
-  },
-  {
    "name": "neutral-browser",
-   "size_kb": 7535,
+   "size_kb": 7646,
    "archived": false,
    "fork": false,
    "description": "Neutral Browser — НЕЙТРАЛЬНЫЙ БРАУЗЕР ПОЛЬЗОВАТЕЛЯ",
@@ -389,7 +373,7 @@
   },
   {
    "name": "ruvson-lyrics",
-   "size_kb": 7441,
+   "size_kb": 7504,
    "archived": false,
    "fork": false,
    "description": "RUVSON — фонд 71: 68 чистовиков + 3 ASR-транскрипции (честно); ФОНД-АВТОМАТ 71x6 в CI; корпус+пломбы sha256; экспозиция 71 страница; звук-сверка 1/71",
@@ -405,7 +389,7 @@
   },
   {
    "name": "commons",
-   "size_kb": 7352,
+   "size_kb": 7357,
    "archived": false,
    "fork": false,
    "description": "COMMONS — один организм из лучших открытых проектов: геном-спеки, синапсы MCP, кровь событий, иммунитет-лицензии. Органы остаются на upstream — единым становится обмен. ЦЕЛОЕ = ЧЕЛОВЕК > суммы частей. Провенанс: здесь нет ни байта чужого (REUSE 3.3).",
@@ -417,11 +401,11 @@
     "pid1",
     "python"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "polymath-tools-atlas",
-   "size_kb": 7234,
+   "size_kb": 7236,
    "archived": false,
    "fork": false,
    "description": "ПОЛИМАТ · TOOLS-ATLAS — каталог 665 AI-инструментов по контракту ГОЛОГРАММА v1 (6 слоёв, 3 статуса, закон цепочек). 147 local vs 151 cloud. 3 конфигурации железа. 12 софт-компонентов. Пломбы SHA256. Проверяй строкой, не смыслом.",
@@ -431,26 +415,11 @@
     "pid1",
     "polymath"
    ],
-   "pushed_at": "2026-12-15"
-  },
-  {
-   "name": "release-vault",
-   "size_kb": 7130,
-   "archived": false,
-   "fork": false,
-   "description": "release-vault — Шифрованное хранилище релизных ассетов",
-   "topics": [
-    "backup",
-    "encryption",
-    "pid1",
-    "releases",
-    "vault"
-   ],
    "pushed_at": "2026-12-16"
   },
   {
    "name": "language-through-the-ages",
-   "size_kb": 7077,
+   "size_kb": 7082,
    "archived": false,
    "fork": false,
    "description": "Язык сквозь эпохи — автономная HTML-экспозиция: семь способов мыслить язык (7 эпох × 7 гарнитур, эпистемические комментарии)",
@@ -462,11 +431,11 @@
     "pid1",
     "typography"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "domovoy-tweaker",
-   "size_kb": 6948,
+   "size_kb": 7047,
    "archived": false,
    "fork": false,
    "description": "ДОМОВОЙ / MEGA=TWEAKER — Windows tweaker as a state, not an event: change ledger, drift sentinel, per-feature undo, effect verification. PowerShell prototype.",
@@ -482,8 +451,37 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "release-vault",
+   "size_kb": 6969,
+   "archived": false,
+   "fork": false,
+   "description": "release-vault — Шифрованное хранилище релизных ассетов",
+   "topics": [
+    "backup",
+    "encryption",
+    "pid1",
+    "releases",
+    "vault"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
+   "name": ".github",
+   "size_kb": 6923,
+   "archived": false,
+   "fork": false,
+   "description": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды",
+   "topics": [
+    "community-health",
+    "github-meta",
+    "org-profile",
+    "pid1"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "cell-swarm",
-   "size_kb": 6742,
+   "size_kb": 6806,
    "archived": false,
    "fork": false,
    "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя",
@@ -499,38 +497,8 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": ".github",
-   "size_kb": 6741,
-   "archived": false,
-   "fork": false,
-   "description": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды",
-   "topics": [
-    "community-health",
-    "github-meta",
-    "org-profile",
-    "pid1"
-   ],
-   "pushed_at": "2026-12-16"
-  },
-  {
-   "name": "os-forge",
-   "size_kb": 6727,
-   "archived": false,
-   "fork": false,
-   "description": "OS-FORGE v0.1.1 — самодостаточный автономный батник: карта среды (железо+ОС по фактам) → решение → сеть (репозиторий пунктов) → сборка актуальной ОС → готовый ISO с манифестом. Windows (cmd+PowerShell) и Linux (bash+xorriso). Ноль прав администратора.",
-   "topics": [
-    "automation",
-    "batch-file",
-    "pid1",
-    "shell",
-    "system-diagnostics",
-    "windows"
-   ],
-   "pushed_at": "2026-12-15"
-  },
-  {
    "name": "cell65-host",
-   "size_kb": 6723,
+   "size_kb": 6778,
    "archived": false,
    "fork": false,
    "description": "cell65-host — Антицензор (Chrome MV3): PAC/DNR/WebRTC-защита, hosts-блокировка, обход блокировок",
@@ -545,8 +513,24 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "ruvson-rse2",
+   "size_kb": 6527,
+   "archived": false,
+   "fork": false,
+   "description": "RUVSON SINGULARITY ENGINE v2 (RSE-2): станок одной песни Шаг 0-6 на мировых трендах 2023-2026 (Mel-Band RoFormer, Seed-VC, OpenVoice+петля, kNN-VC, CREPE-судья). Голос RUVSON.",
+   "topics": [
+    "ai",
+    "music-generation",
+    "pid1",
+    "pipeline",
+    "python",
+    "songwriting"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "karaoke-dream",
-   "size_kb": 6284,
+   "size_kb": 6371,
    "archived": false,
    "fork": false,
    "description": "Браузерное караоке мечты: неон, гид-вокал, оценка голоса в реальном времени и Зелёный коридор — тональность подстраивается под певца. Vanilla JS + WebAudio, zero-dependency.",
@@ -561,24 +545,8 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "runtime-protocol",
-   "size_kb": 6095,
-   "archived": false,
-   "fork": false,
-   "description": "Клетка роя cell-swarm: исполнимая модель динамики узла (уравнение ρ̇, GENESIS_EXEC, VOLATILE_META, CANCER_FILTER). stdlib-only, офлайн.",
-   "topics": [
-    "dynamical-systems",
-    "pid1",
-    "protocol",
-    "python",
-    "simulation",
-    "swarm"
-   ],
-   "pushed_at": "2026-12-16"
-  },
-  {
    "name": "repo-doctrine",
-   "size_kb": 6022,
+   "size_kb": 6133,
    "archived": false,
    "fork": false,
    "description": "Доктрина настройки GitHub-репозиториев: человеком для человека. Чек-листы флагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта.",
@@ -594,8 +562,24 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "runtime-protocol",
+   "size_kb": 6124,
+   "archived": false,
+   "fork": false,
+   "description": "Клетка роя cell-swarm: исполнимая модель динамики узла (уравнение ρ̇, GENESIS_EXEC, VOLATILE_META, CANCER_FILTER). stdlib-only, офлайн.",
+   "topics": [
+    "dynamical-systems",
+    "pid1",
+    "protocol",
+    "python",
+    "simulation",
+    "swarm"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "global-video-platforms-registry",
-   "size_kb": 6008,
+   "size_kb": 6015,
    "archived": false,
    "fork": false,
    "description": "Верифицированный реестр 1071 видеоплатформ (1032 активных) — окт 2026. CSV/JSON/XLSX/PDF + методология + evidence",
@@ -608,11 +592,11 @@
     "registry",
     "video-platforms"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "polymath-atlas-v107",
-   "size_kb": 5885,
+   "size_kb": 5889,
    "archived": false,
    "fork": false,
    "description": "POLYMATH-ATLAS v107.1-FINAL — honest evidence-audit framework in Lean 4. VERIFIED ENGINEERING FRAMEWORK (prototype), not a theorem prover. Open verification protocol in README.",
@@ -622,11 +606,11 @@
     "pid1",
     "polymath"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "web-evolution-1991-2026",
-   "size_kb": 5747,
+   "size_kb": 5751,
    "archived": false,
    "fork": false,
    "description": "Эволюция Веба 1991→2026 — автономная HTML-экспозиция: 5 эпох, таймлайн, WCAG+APCA, один файл 267 КБ, ноль внешних запросов",
@@ -638,11 +622,11 @@
     "timeline",
     "web-history"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "cell-rs",
-   "size_kb": 5641,
+   "size_kb": 5705,
    "archived": false,
    "fork": false,
    "description": "Первая Rust-клетка роя: ядро контура сверки — Tolerance/reconcile/Phase, sha256, байт-цепь. Кровь одна во всех телах.",
@@ -658,7 +642,7 @@
   },
   {
    "name": "nous",
-   "size_kb": 5641,
+   "size_kb": 5642,
    "archived": false,
    "fork": false,
    "description": "НОУС — эмерджентное сингулярное репо: конституция для человека и агентов, ТЗ форжа ISO, дорожная карта, контур исполнения",
@@ -674,8 +658,24 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "os-forge",
+   "size_kb": 5600,
+   "archived": false,
+   "fork": false,
+   "description": "OS-FORGE v0.1.1 — самодостаточный автономный батник: карта среды (железо+ОС по фактам) → решение → сеть (репозиторий пунктов) → сборка актуальной ОС → готовый ISO с манифестом. Windows (cmd+PowerShell) и Linux (bash+xorriso). Ноль прав администратора.",
+   "topics": [
+    "automation",
+    "batch-file",
+    "pid1",
+    "shell",
+    "system-diagnostics",
+    "windows"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "universal-agent",
-   "size_kb": 5563,
+   "size_kb": 5580,
    "archived": false,
    "fork": false,
    "description": "Универсальный Целостный Агент (ЦУА) v0.x — историческое тело мозга; с 0.6.0 слит в polymath-multiagent/universal. Архив происхождения.",
@@ -692,7 +692,7 @@
   },
   {
    "name": "rent-mechanism-q43",
-   "size_kb": 5471,
+   "size_kb": 5486,
    "archived": false,
    "fork": false,
    "description": "Рентный механизм: ядро Q43 v2, шесть законов L1-L6, инвариант I_K. Машинная программа R11-R49 (наблюдение -> атака -> патч).",
@@ -704,11 +704,11 @@
     "python",
     "rent"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "github-doctrine",
-   "size_kb": 5402,
+   "size_kb": 5471,
    "archived": false,
    "fork": false,
    "description": "КНИГА ДОКТРИНЫ",
@@ -723,7 +723,7 @@
   },
   {
    "name": "github-runbook",
-   "size_kb": 5187,
+   "size_kb": 5194,
    "archived": false,
    "fork": false,
    "description": "Ранбук: настройка GitHub-репозитория человеком для человека — все флаги Settings, ветки и защита (Free vs Pro), безопасность, проверенная API-шпаргалка, журнал верификации",
@@ -736,11 +736,11 @@
     "python",
     "runbook"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "singulyar-llm",
-   "size_kb": 4992,
+   "size_kb": 5002,
    "archived": false,
    "fork": false,
    "description": "Локальная модель СИНГУЛЯРА: Qwen2.5-0.5B-Instruct GGUF частями + инструкционный слой (ОБУЧЕНИЕ). Веса Apache-2.0, генерация — в браузере человека.",
@@ -753,11 +753,11 @@
     "python",
     "qwen"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "polymath-multiagent",
-   "size_kb": 4852,
+   "size_kb": 4858,
    "archived": false,
    "fork": false,
    "description": "🧠 Полимат = Мультиагент — параллельная оркестрация ИИ-агентов, где одно другое не исключает | Parallel multi-agent orchestration: skills complement, never exclude",
@@ -767,11 +767,11 @@
     "polymath",
     "python"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "task-graph-propagator",
-   "size_kb": 4746,
+   "size_kb": 4763,
    "archived": false,
    "fork": false,
    "description": "Task Graph Engine: один пропагатор — все функции структуры графа задач (полукольца, Кана, критпуть, резервы, надёжность, крэшинг)",
@@ -782,11 +782,11 @@
     "semirings",
     "task-scheduling"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "domovenok",
-   "size_kb": 4650,
+   "size_kb": 4654,
    "archived": false,
    "fork": false,
    "description": "🏠 Командный центр дома: задачи, комнаты, расходы и индекс порядка. Next.js 16 · TypeScript · Prisma · Vitest · зелёный CI",
@@ -798,11 +798,11 @@
     "prisma",
     "typescript"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "inv-automat",
-   "size_kb": 4572,
+   "size_kb": 4631,
    "archived": false,
    "fork": false,
    "description": "КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой GitHub API → claims-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор",
@@ -817,7 +817,7 @@
   },
   {
    "name": "agryp",
-   "size_kb": 4413,
+   "size_kb": 4454,
    "archived": false,
    "fork": false,
    "description": "agryp — неспящий супервизор агентов уровня PID 1",
@@ -831,7 +831,7 @@
   },
   {
    "name": "windows-chronicle",
-   "size_kb": 4384,
+   "size_kb": 4392,
    "archived": false,
    "fork": false,
    "description": "Полная хроника Microsoft Windows 1985-2026: все версии, боли пользователей, продвижение, рейтинг двух полюсов",
@@ -843,11 +843,11 @@
     "python",
     "windows"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "invariant-manifest",
-   "size_kb": 4311,
+   "size_kb": 4353,
    "archived": false,
    "fork": false,
    "description": "МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым",
@@ -867,22 +867,8 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "POLYMATH-ATLAS-GESTALT-CANON",
-   "size_kb": 3951,
-   "archived": false,
-   "fork": false,
-   "description": "Полимат-Атлас-Гештальт-Канон: Lean 4 формальный канон (301 модуль, 55388 строк, 2916 теорем). Дом=автомат: CI исполняет Устав — сборка, аксиомный свип ⊆ {propext, choice, Quot.sound}, отчёт, вычислимое зеркало.",
-   "topics": [
-    "atlas",
-    "lean",
-    "pid1",
-    "polymath"
-   ],
-   "pushed_at": "2026-12-15"
-  },
-  {
    "name": "karta",
-   "size_kb": 3727,
+   "size_kb": 3875,
    "archived": false,
    "fork": false,
    "description": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ.",
@@ -897,8 +883,22 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "POLYMATH-ATLAS-GESTALT-CANON",
+   "size_kb": 3723,
+   "archived": false,
+   "fork": false,
+   "description": "Полимат-Атлас-Гештальт-Канон: Lean 4 формальный канон (301 модуль, 55388 строк, 2916 теорем). Дом=автомат: CI исполняет Устав — сборка, аксиомный свип ⊆ {propext, choice, Quot.sound}, отчёт, вычислимое зеркало.",
+   "topics": [
+    "atlas",
+    "lean",
+    "pid1",
+    "polymath"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "edinyy-svod",
-   "size_kb": 3674,
+   "size_kb": 3706,
    "archived": false,
    "fork": false,
    "description": "ЕДИНЫЙ СВОД — Конституция Хозяина 4.2: основной закон стенда «ЕДИНЫЙ ХОЗЯИН», 98 статей, XIX глав, стенд singulyar_host v3.2. РЕВО В ОСНОВЕ ВСЕГО · REVE=РЕВО",
@@ -915,7 +915,7 @@
   },
   {
    "name": "hologram",
-   "size_kb": 3590,
+   "size_kb": 3615,
    "archived": false,
    "fork": false,
    "description": "осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 90 репо вселенной (сверка 09.12, было 87 — факт census 2026-12-09: 91 публичных, 1 fork) — РАССИНХРОН-2 закрыт журналом lex-domus), стратегия слоёв",
@@ -932,7 +932,7 @@
   },
   {
    "name": "global-practice-atlas",
-   "size_kb": 3407,
+   "size_kb": 3449,
    "archived": false,
    "fork": false,
    "description": "Глобальный атлас практик 2026 (v1.6): 1145 живых позиций из 1154 строк, 9 поглощений с сохранением строк; РЕЛОМАТ 43/43 · 11/11; сверка полным текстом PDF; open_fields=0",
@@ -949,39 +949,8 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "polymath-stckg-core",
-   "size_kb": 3306,
-   "archived": false,
-   "fork": false,
-   "description": "ST-CKG → Lean 4 bridge contract: 11 machine-verified theorems, 0 sorry, kernel-audited axiom surface. GATE 7R runs as CI — the contract defends itself.",
-   "topics": [
-    "formal-verification",
-    "lean",
-    "lean4",
-    "pid1",
-    "polymath",
-    "theorem-proving"
-   ],
-   "pushed_at": "2026-12-15"
-  },
-  {
-   "name": "lfs-core",
-   "size_kb": 3298,
-   "archived": false,
-   "fork": false,
-   "description": "Испытательный стенд автономного агента: цель/обязательство/пересмотр измеряются, а не декларируются. Канон v0.7 (main) + летопись v0.3→v0.7 (теги).",
-   "topics": [
-    "agent-infrastructure",
-    "audit",
-    "pid1",
-    "python",
-    "testing"
-   ],
-   "pushed_at": "2026-12-16"
-  },
-  {
    "name": "khozyain",
-   "size_kb": 3296,
+   "size_kb": 3357,
    "archived": false,
    "fork": false,
    "description": "ХОЗЯИН ДОМА — аккаунт-уровневый автомат состояния: зелёные main, живые триггеры, ноль открытых состояний и ноль уведомлений. Слой 3 дома поверх repo-doctrine и domovoy-ritual",
@@ -996,8 +965,39 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "lfs-core",
+   "size_kb": 3344,
+   "archived": false,
+   "fork": false,
+   "description": "Испытательный стенд автономного агента: цель/обязательство/пересмотр измеряются, а не декларируются. Канон v0.7 (main) + летопись v0.3→v0.7 (теги).",
+   "topics": [
+    "agent-infrastructure",
+    "audit",
+    "pid1",
+    "python",
+    "testing"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
+   "name": "polymath-stckg-core",
+   "size_kb": 3317,
+   "archived": false,
+   "fork": false,
+   "description": "ST-CKG → Lean 4 bridge contract: 11 machine-verified theorems, 0 sorry, kernel-audited axiom surface. GATE 7R runs as CI — the contract defends itself.",
+   "topics": [
+    "formal-verification",
+    "lean",
+    "lean4",
+    "pid1",
+    "polymath",
+    "theorem-proving"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "combain-v2",
-   "size_kb": 3133,
+   "size_kb": 3179,
    "archived": false,
    "fork": false,
    "description": "COMBAIN v2 — self-hosted messenger",
@@ -1011,7 +1011,7 @@
   },
   {
    "name": "rumu",
-   "size_kb": 3106,
+   "size_kb": 3109,
    "archived": false,
    "fork": false,
    "description": "⚡ СИНГУЛЯР РУМУ — Sovereign BL/GL Streaming. P2P+autopilot, NO corporate. 249 тайтлов. Держатель имени; код — веткой rumu в singulyar. (Восстановлен Полиматом из пломбы polimat-vault 2026-11-08)",
@@ -1027,45 +1027,11 @@
     "streaming",
     "webtorrent"
    ],
-   "pushed_at": "2026-12-15"
-  },
-  {
-   "name": "door-zero",
-   "size_kb": 2913,
-   "archived": false,
-   "fork": false,
-   "description": "Door Zero: дверь без контента. PID 0 системы: удаление ломает boot. GET -> 204, POST/PUT -> 403 Void.",
-   "topics": [
-    "api-guard",
-    "digital-sovereignty",
-    "http",
-    "http-api",
-    "minimalism",
-    "pid1",
-    "shell",
-    "sovereignty",
-    "zero-trust"
-   ],
-   "pushed_at": "2026-12-16"
-  },
-  {
-   "name": "assembly-protocol",
-   "size_kb": 2892,
-   "archived": false,
-   "fork": false,
-   "description": "Верификация через исполнение: протокол сборки v7. Двое независимых исполнителей, шесть вердиктов, ЗАПЛАТ-6. Место второго исполнителя свободно.",
-   "topics": [
-    "build-automation",
-    "pid1",
-    "protocol",
-    "python",
-    "verification"
-   ],
    "pushed_at": "2026-12-16"
   },
   {
    "name": "lex-naturae",
-   "size_kb": 2892,
+   "size_kb": 2954,
    "archived": false,
    "fork": false,
    "description": "Lex Naturae — claim/evidence ledger. Separates observations from hypotheses, philosophical principles and institutional rules. Machine-verifiable: CSV cell extraction, excerpt verification, SHA-256 artifact integrity, unit ranges, graph conflict detection. v0.7 — audited by Z.ai, 70/70 tests, BOM-tolerant.",
@@ -1085,25 +1051,42 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "yazyk-skvoz-epohi",
-   "size_kb": 2856,
+   "name": "assembly-protocol",
+   "size_kb": 2936,
    "archived": false,
    "fork": false,
-   "description": "Язык сквозь эпохи · Дом-Автомат v21 — семиэпохальное эссе, построенное как детерминированный конечный автомат (DFA). Seven epochs × seven cyrillic fonts × three story layers, shipped as a finite automaton.",
+   "description": "Верификация через исполнение: протокол сборки v7. Двое независимых исполнителей, шесть вердиктов, ЗАПЛАТ-6. Место второго исполнителя свободно.",
    "topics": [
-    "essay",
-    "finite-state-machine",
-    "html",
-    "linguistics",
+    "build-automation",
     "pid1",
-    "russian",
-    "typography"
+    "protocol",
+    "python",
+    "verification"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
+  },
+  {
+   "name": "door-zero",
+   "size_kb": 2932,
+   "archived": false,
+   "fork": false,
+   "description": "Door Zero: дверь без контента. PID 0 системы: удаление ломает boot. GET -> 204, POST/PUT -> 403 Void.",
+   "topics": [
+    "api-guard",
+    "digital-sovereignty",
+    "http",
+    "http-api",
+    "minimalism",
+    "pid1",
+    "shell",
+    "sovereignty",
+    "zero-trust"
+   ],
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "kb",
-   "size_kb": 2848,
+   "size_kb": 2901,
    "archived": false,
    "fork": false,
    "description": "Знания дома: канон-тексты, гайды, досье — место по канону §4",
@@ -1117,24 +1100,25 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "domovoy-ritual",
-   "size_kb": 2809,
+   "name": "yazyk-skvoz-epohi",
+   "size_kb": 2859,
    "archived": false,
    "fork": false,
-   "description": "Ритуал дома как конечный автомат: поработал → сделал → убрал за собой. S0-покой гарантирован. FSM: устав + исполняемый автомат (stdlib-only).",
+   "description": "Язык сквозь эпохи · Дом-Автомат v21 — семиэпохальное эссе, построенное как детерминированный конечный автомат (DFA). Seven epochs × seven cyrillic fonts × three story layers, shipped as a finite automaton.",
    "topics": [
-    "discipline",
+    "essay",
     "finite-state-machine",
-    "home-automation",
+    "html",
+    "linguistics",
     "pid1",
-    "python",
-    "ritual"
+    "russian",
+    "typography"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "dogovor",
-   "size_kb": 2655,
+   "size_kb": 2696,
    "archived": false,
    "fork": false,
    "description": "Договор агента: правила, которыми роя связывает себя сам. Правило = карточка 6 строк + автомат. Страж на каждый пуш.",
@@ -1148,8 +1132,24 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "domovoy-ritual",
+   "size_kb": 2680,
+   "archived": false,
+   "fork": false,
+   "description": "Ритуал дома как конечный автомат: поработал → сделал → убрал за собой. S0-покой гарантирован. FSM: устав + исполняемый автомат (stdlib-only).",
+   "topics": [
+    "discipline",
+    "finite-state-machine",
+    "home-automation",
+    "pid1",
+    "python",
+    "ritual"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "polymat-hive",
-   "size_kb": 2644,
+   "size_kb": 2672,
    "archived": false,
    "fork": false,
    "description": "🐝 Живой репозиторий-организм: экипаж автономных AI-агентов в GitHub Actions — Copilot, локальный GGUF-нейромозг или инстинкты. Открой issue — экипаж ответит.",
@@ -1169,8 +1169,91 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "free-man",
+   "size_kb": 2648,
+   "archived": false,
+   "fork": false,
+   "description": "FREE MAN 0.2.2 — browser autonomy for Chrome MV3. 108 tracker/ads/CNAME domains blocked 100% on-device. No account, no cloud, no telemetry.",
+   "topics": [
+    "adblocker",
+    "chrome-extension",
+    "declarative-net-request",
+    "digital-sovereignty",
+    "local-first",
+    "manifest-v3",
+    "no-telemetry",
+    "pid1",
+    "privacy",
+    "self-defense",
+    "tracker-blocker"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
+   "name": "fond-host",
+   "size_kb": 2593,
+   "archived": false,
+   "fork": false,
+   "description": "CORS-хост минус-фонда дома (Н-10 · ADR-0007): Pages отдаёт ACAO:* для лестницы WebAudio плееров",
+   "topics": [
+    "cors",
+    "fond-host",
+    "minus-fund",
+    "pages",
+    "pid1",
+    "static-host"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
+   "name": "linguistic-code",
+   "size_kb": 2563,
+   "archived": false,
+   "fork": false,
+   "description": "Самодостаточный философский артефакт о языке, теле и опыте. δ requires body.",
+   "topics": [
+    "language",
+    "manifesto",
+    "philosophy",
+    "pid1",
+    "python"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
+   "name": "noosetka",
+   "size_kb": 2527,
+   "archived": false,
+   "fork": false,
+   "description": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render",
+   "topics": [
+    "console",
+    "control-panel",
+    "dashboard",
+    "pid1",
+    "polytopy",
+    "worlds"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
+   "name": "factum",
+   "size_kb": 2494,
+   "archived": false,
+   "fork": false,
+   "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",
+   "topics": [
+    "alife",
+    "emergence",
+    "fsm",
+    "pid1",
+    "python"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "singulyar-a0-audit",
-   "size_kb": 2622,
+   "size_kb": 2446,
    "archived": false,
    "fork": false,
    "description": "SINGULYAR × A0 — independent audit (PACKAGE VALID + BRIDGE VALID) and R4 port design",
@@ -1192,91 +1275,8 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "free-man",
-   "size_kb": 2621,
-   "archived": false,
-   "fork": false,
-   "description": "FREE MAN 0.2.2 — browser autonomy for Chrome MV3. 108 tracker/ads/CNAME domains blocked 100% on-device. No account, no cloud, no telemetry.",
-   "topics": [
-    "adblocker",
-    "chrome-extension",
-    "declarative-net-request",
-    "digital-sovereignty",
-    "local-first",
-    "manifest-v3",
-    "no-telemetry",
-    "pid1",
-    "privacy",
-    "self-defense",
-    "tracker-blocker"
-   ],
-   "pushed_at": "2026-12-16"
-  },
-  {
-   "name": "fond-host",
-   "size_kb": 2564,
-   "archived": false,
-   "fork": false,
-   "description": "CORS-хост минус-фонда дома (Н-10 · ADR-0007): Pages отдаёт ACAO:* для лестницы WebAudio плееров",
-   "topics": [
-    "cors",
-    "fond-host",
-    "minus-fund",
-    "pages",
-    "pid1",
-    "static-host"
-   ],
-   "pushed_at": "2026-12-16"
-  },
-  {
-   "name": "linguistic-code",
-   "size_kb": 2554,
-   "archived": false,
-   "fork": false,
-   "description": "Самодостаточный философский артефакт о языке, теле и опыте. δ requires body.",
-   "topics": [
-    "language",
-    "manifesto",
-    "philosophy",
-    "pid1",
-    "python"
-   ],
-   "pushed_at": "2026-12-15"
-  },
-  {
-   "name": "noosetka",
-   "size_kb": 2501,
-   "archived": false,
-   "fork": false,
-   "description": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render",
-   "topics": [
-    "console",
-    "control-panel",
-    "dashboard",
-    "pid1",
-    "polytopy",
-    "worlds"
-   ],
-   "pushed_at": "2026-12-15"
-  },
-  {
-   "name": "factum",
-   "size_kb": 2457,
-   "archived": false,
-   "fork": false,
-   "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч.",
-   "topics": [
-    "alife",
-    "emergence",
-    "fsm",
-    "pid1",
-    "python"
-   ],
-   "pushed_at": "2026-12-16"
-  },
-  {
    "name": "uace-polymat",
-   "size_kb": 2285,
+   "size_kb": 2287,
    "archived": false,
    "fork": false,
    "description": "UACE x PML — POLYMAT UNIFIED userscripts + Cookie Vault MV3 extension. 0 network. Machine-verified releases.",
@@ -1290,26 +1290,11 @@
     "uace",
     "userscript"
    ],
-   "pushed_at": "2026-12-15"
-  },
-  {
-   "name": "relomat",
-   "size_kb": 2277,
-   "archived": false,
-   "fork": false,
-   "description": "РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, TOOL-OF, METHOD-OF, RELATED, COMPLEMENTARY, MEMBER-OF, INSTANCE, FRAMEWORK · stdlib · unittest 11/11",
-   "topics": [
-    "finite-state-machine",
-    "pid1",
-    "python",
-    "stdlib",
-    "typed-relations"
-   ],
    "pushed_at": "2026-12-16"
   },
   {
    "name": "repo-seed",
-   "size_kb": 2226,
+   "size_kb": 2260,
    "archived": false,
    "fork": false,
    "description": "Зерно дома: шаблон новорождённого — мембрана+CI+закон рождения (принцип №7 канона 27). Use this template → оснащённый орган.",
@@ -1323,8 +1308,38 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "code",
+   "size_kb": 2168,
+   "archived": false,
+   "fork": false,
+   "description": "Код дома: скрипты и снипеты — место по канону §4",
+   "topics": [
+    "code",
+    "executable",
+    "pid1",
+    "scripts",
+    "tools"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
+   "name": "relomat",
+   "size_kb": 2057,
+   "archived": false,
+   "fork": false,
+   "description": "РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, TOOL-OF, METHOD-OF, RELATED, COMPLEMENTARY, MEMBER-OF, INSTANCE, FRAMEWORK · stdlib · unittest 11/11",
+   "topics": [
+    "finite-state-machine",
+    "pid1",
+    "python",
+    "stdlib",
+    "typed-relations"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "meta",
-   "size_kb": 2148,
+   "size_kb": 1856,
    "archived": false,
    "fork": false,
    "description": "МЕТА-КАРТА вселенной из публичного API. Подделка = красный CI.",
@@ -1342,39 +1357,8 @@
    "pushed_at": "2026-12-16"
   },
   {
-   "name": "code",
-   "size_kb": 2124,
-   "archived": false,
-   "fork": false,
-   "description": "Код дома: скрипты и снипеты — место по канону §4",
-   "topics": [
-    "code",
-    "executable",
-    "pid1",
-    "scripts",
-    "tools"
-   ],
-   "pushed_at": "2026-12-16"
-  },
-  {
-   "name": "lex-domus",
-   "size_kb": 1793,
-   "archived": false,
-   "fork": false,
-   "description": "ЖУРНАЛ ДОМА: claim→evidence такт 04:21 UTC — вердикты append-only хеш-цепью, канон lex-naturae v0.7",
-   "topics": [
-    "append-only",
-    "claim-evidence",
-    "hash-chain",
-    "house-law",
-    "ledger",
-    "pid1"
-   ],
-   "pushed_at": "2026-12-16"
-  },
-  {
    "name": "nemoy-svidetel",
-   "size_kb": 1787,
+   "size_kb": 1838,
    "archived": false,
    "fork": false,
    "description": "НЕМОЙ СВИДЕТЕЛЬ · Genesis Engine — свидетель = сведёт. Branch Reconciliation Engine v0.8.3: неразрушающее сведение ветвей становления. H_до ⊆ H_после.",
@@ -1391,8 +1375,24 @@
    "pushed_at": "2026-12-16"
   },
   {
+   "name": "lex-domus",
+   "size_kb": 1795,
+   "archived": false,
+   "fork": false,
+   "description": "ЖУРНАЛ ДОМА: claim→evidence такт 04:21 UTC — вердикты append-only хеш-цепью, канон lex-naturae v0.7",
+   "topics": [
+    "append-only",
+    "claim-evidence",
+    "hash-chain",
+    "house-law",
+    "ledger",
+    "pid1"
+   ],
+   "pushed_at": "2026-12-16"
+  },
+  {
    "name": "phoenix-engine",
-   "size_kb": 1762,
+   "size_kb": 1767,
    "archived": false,
    "fork": false,
    "description": "PHOENIX ENGINE · живой атлас Полимат-Универсума: обнаружение, связи, время, свидетельства. GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО",
@@ -1410,7 +1410,7 @@
   },
   {
    "name": "meta-layer-kit",
-   "size_kb": 1682,
+   "size_kb": 1714,
    "archived": false,
    "fork": false,
    "description": "meta-layer-kit: единый ZIP набора мета-управления",
@@ -1431,7 +1431,7 @@
   },
   {
    "name": "disciplina-myshleniya",
-   "size_kb": 1440,
+   "size_kb": 1442,
    "archived": false,
    "fork": false,
    "description": "ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИЗМ УСТРОЙСТВО: конечный автомат устройства. Q=10 состояний, Σ=12 символов, δ=120 клеток (10 переходов, 40 именованных запретов, дыр 0). Голова=свёртка SHA-256 журнала. Реестр практик PID0. 67/67 тестов, stdlib-only.",
@@ -1443,11 +1443,11 @@
     "polimat",
     "state-machine"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "genesis-v05",
-   "size_kb": 1217,
+   "size_kb": 1257,
    "archived": false,
    "fork": false,
    "description": "GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедельно",
@@ -1464,11 +1464,11 @@
     "python",
     "witness"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   },
   {
    "name": "mirror-vault",
-   "size_kb": 635,
+   "size_kb": 639,
    "archived": false,
    "fork": false,
    "description": "Зеркало-хранилище аккаунта rtynbirf: release-активы = части полного зеркала. Сборка: скачать все активы release mirror-2026-12-01 в одну папку, bash СОБРАТЬ-ЗЕРКАЛО.sh",
@@ -1484,7 +1484,7 @@
   },
   {
    "name": "svobodny-dom",
-   "size_kb": 477,
+   "size_kb": 478,
    "archived": false,
    "fork": false,
    "description": "СВОБОДНЫЙ ДОМ — Автономия Браузера 1.0.1: щит 108 доменов (CNAME-клоакинг) + интегратор авто-списков на автомате + паузы/ПКМ + многоликость вкладок + GPC + стирание + экспорты. MV3, Chrome 121+, local-first, ноль телеметрии.",
@@ -1496,7 +1496,7 @@
     "pid1",
     "shield"
    ],
-   "pushed_at": "2026-12-15"
+   "pushed_at": "2026-12-16"
   }
  ]
 }
