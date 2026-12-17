@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-17T18:22:01.323148+03:00",
- "run_id": "50086582797",
+ "generated": "2026-12-17T22:58:20.768663+03:00",
+ "run_id": "50143550557",
  "counts": {
   "repos_total": 91,
   "active": 91,
@@ -10,83 +10,18 @@
   "private": 0,
   "issues_open": 144,
   "issues_closed": 474,
-  "prs_open": 324
+  "prs_open": 326
  },
  "red": [
-  {
-   "repo": "polymath-os",
-   "reds": [
-    {
-     "workflow": "СТРАЖ КРАСНЫХ · 0 молчащих (клетка A)",
-     "conclusion": "failure",
-     "sha": "20b4d24d",
-     "id": 50046249150,
-     "created": "2026-12-17T11:51:20Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
   {
    "repo": "repo-doctrine",
    "reds": [
     {
      "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "6c63ea06",
-     "id": 50080118242,
-     "created": "2026-12-17T14:48:19Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "lean-canon",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "2d884c2c",
-     "id": 50082242616,
-     "created": "2026-12-17T14:58:38Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "uace-polymat",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "8051fc72",
-     "id": 50084501194,
-     "created": "2026-12-17T15:08:58Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "ekonomika",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "a78eaa14",
-     "id": 50082951912,
-     "created": "2026-12-17T15:01:54Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "ekspozicii",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "12525ab7",
-     "id": 50081308208,
-     "created": "2026-12-17T14:54:05Z"
+     "sha": "48cfab30",
+     "id": 50138749546,
+     "created": "2026-12-17T19:29:52Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -97,61 +32,9 @@
     {
      "workflow": "pages build and deployment",
      "conclusion": "cancelled",
-     "sha": "0673187c",
-     "id": 50084276214,
-     "created": "2026-12-17T15:07:55Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "uace",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "259f8acb",
-     "id": 50086967407,
-     "created": "2026-12-17T15:20:23Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "singulyar",
-   "reds": [
-    {
-     "workflow": "Дислокация — живой замер релеев и счётчиков",
-     "conclusion": "failure",
-     "sha": "77304396",
-     "id": 50078481491,
-     "created": "2026-12-17T14:40:28Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "ruvson",
-   "reds": [
-    {
-     "workflow": "pages build and deployment",
-     "conclusion": "cancelled",
-     "sha": "59719601",
-     "id": 50084446385,
-     "created": "2026-12-17T15:08:42Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "nous",
-   "reds": [
-    {
-     "workflow": "ci",
-     "conclusion": "failure",
-     "sha": "b3ff32ca",
-     "id": 50084288123,
-     "created": "2026-12-17T15:07:58Z"
+     "sha": "20203d68",
+     "id": 50143871766,
+     "created": "2026-12-17T19:55:39Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -177,14 +60,66 @@
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "assembly-protocol",
+   "repo": "github-doctrine",
    "reds": [
     {
-     "workflow": "fleet-sweep",
-     "conclusion": "failure",
-     "sha": "80f0db25",
-     "id": 50050578191,
-     "created": "2026-12-17T12:15:39Z"
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "7889ee77",
+     "id": 50141648045,
+     "created": "2026-12-17T19:44:22Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "karaoke-dream",
+   "reds": [
+    {
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "80640e2f",
+     "id": 50141997725,
+     "created": "2026-12-17T19:46:04Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "ekonomika",
+   "reds": [
+    {
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "03bcd51e",
+     "id": 50140958058,
+     "created": "2026-12-17T19:40:53Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "ekspozicii",
+   "reds": [
+    {
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "66f9c115",
+     "id": 50142362574,
+     "created": "2026-12-17T19:47:56Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "commons",
+   "reds": [
+    {
+     "workflow": "Push on main",
+     "conclusion": "cancelled",
+     "sha": "7e2020a6",
+     "id": 50140071493,
+     "created": "2026-12-17T19:36:24Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -195,29 +130,35 @@
     {
      "workflow": "ДОКУМЕНТАЦИЯ",
      "conclusion": "cancelled",
-     "sha": "cc27c160",
-     "id": 50080159042,
-     "created": "2026-12-17T14:48:32Z"
+     "sha": "d37f3917",
+     "id": 50138791462,
+     "created": "2026-12-17T19:30:04Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "khozyain",
+   "repo": "uace-polymat",
    "reds": [
     {
-     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
-     "conclusion": "failure",
-     "sha": "8379918c",
-     "id": 50046270635,
-     "created": "2026-12-17T11:51:27Z"
-    },
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "438fa84b",
+     "id": 50144022071,
+     "created": "2026-12-17T19:56:25Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "singulyar",
+   "reds": [
     {
-     "workflow": "ХОЗЯИН · ночной обход дома",
+     "workflow": "Дислокация — живой замер релеев и счётчиков",
      "conclusion": "failure",
-     "sha": "8379918c",
-     "id": 50068299720,
-     "created": "2026-12-17T13:50:43Z"
+     "sha": "ed69b1b8",
+     "id": 50137838209,
+     "created": "2026-12-17T19:25:13Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -228,12 +169,12 @@
     {
      "workflow": "СТОРОЖ (взаимный пульс)",
      "conclusion": "failure",
-     "sha": "8156f4fc",
-     "id": 50061200407,
-     "created": "2026-12-17T13:13:42Z"
+     "sha": "ae6600a5",
+     "id": 50126547249,
+     "created": "2026-12-17T18:29:07Z"
     }
    ],
-   "state": "реран отправлен"
+   "state": "чужая живая волна — не трогаем"
   },
   {
    "repo": "singulyar-a0-audit",
@@ -264,5 +205,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: polymath-os×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); lean-canon×1 (чужая живая волна — не трогаем); uace-polymat×1 (чужая живая волна — не трогаем); ekonomika×1 (чужая живая волна — не трогаем); ekspozicii×1 (чужая живая волна — не трогаем); noosetka×1 (чужая живая волна — не трогаем); uace×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); ruvson×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); assembly-protocol×1 (чужая живая волна — не трогаем); POLYMATH-ATLAS-GESTALT-CANON×1 (чужая живая волна — не трогаем); khozyain×2 (чужая живая волна — не трогаем); karta×1 (реран отправлен); singulyar-a0-audit×1 (долг); door-zero×1 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (чужая живая волна — не трогаем); noosetka×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); github-doctrine×1 (чужая живая волна — не трогаем); karaoke-dream×1 (чужая живая волна — не трогаем); ekonomika×1 (чужая живая волна — не трогаем); ekspozicii×1 (чужая живая волна — не трогаем); commons×1 (чужая живая волна — не трогаем); POLYMATH-ATLAS-GESTALT-CANON×1 (чужая живая волна — не трогаем); uace-polymat×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); karta×1 (чужая живая волна — не трогаем); singulyar-a0-audit×1 (долг); door-zero×1 (долг)"
 }
