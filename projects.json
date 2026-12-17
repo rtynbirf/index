@@ -7,121 +7,121 @@
   {
    "id": ".github",
    "repository": "rtynbirf/.github",
-   "ref": "1a55e1724c4f",
+   "ref": "fdf5de3956e1",
    "status": "ACTIVE",
-   "size_kb": 6838,
+   "size_kb": 6918,
    "description": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды"
   },
   {
    "id": "agryp",
    "repository": "rtynbirf/agryp",
-   "ref": "485bf7d411a9",
+   "ref": "f99749bc648a",
    "status": "ACTIVE",
-   "size_kb": 4518,
+   "size_kb": 4531,
    "description": "agryp — неспящий супервизор агентов уровня PID 1"
   },
   {
    "id": "assembly-protocol",
    "repository": "rtynbirf/assembly-protocol",
-   "ref": "702367b9295d",
+   "ref": "faf5121d273a",
    "status": "ACTIVE",
-   "size_kb": 3007,
+   "size_kb": 3022,
    "description": "Верификация через исполнение: протокол сборки v7. Двое независимых исполнителей, шесть вердиктов, ЗАПЛАТ-6. Место второго исполнителя свободно."
   },
   {
    "id": "cell-rs",
    "repository": "rtynbirf/cell-rs",
-   "ref": "7076d96ab3e3",
+   "ref": "b4693a19b1e3",
    "status": "ACTIVE",
-   "size_kb": 5772,
+   "size_kb": 5784,
    "description": "Первая Rust-клетка роя: ядро контура сверки — Tolerance/reconcile/Phase, sha256, байт-цепь. Кровь одна во всех телах."
   },
   {
    "id": "cell-swarm",
    "repository": "rtynbirf/cell-swarm",
-   "ref": "999b39c7eb81",
+   "ref": "4da7a419061f",
    "status": "ACTIVE",
-   "size_kb": 6890,
+   "size_kb": 6901,
    "description": "РОЙ (Cell Swarm) — сингулярная эмерджентная архитектура: клетка, окно, указатели, храповик, семя"
   },
   {
    "id": "cell65-host",
    "repository": "rtynbirf/cell65-host",
-   "ref": "37db8ff8874a",
+   "ref": "bccfb3d637e4",
    "status": "ACTIVE",
-   "size_kb": 6516,
+   "size_kb": 6536,
    "description": "cell65-host — Антицензор (Chrome MV3): PAC/DNR/WebRTC-защита, hosts-блокировка, обход блокировок"
   },
   {
    "id": "code",
    "repository": "rtynbirf/code",
-   "ref": "ca0a181d438c",
+   "ref": "789b3387f5cf",
    "status": "ACTIVE",
-   "size_kb": 2072,
+   "size_kb": 2082,
    "description": "Код дома: скрипты и снипеты — место по канону §4"
   },
   {
    "id": "combain-v2",
    "repository": "rtynbirf/combain-v2",
-   "ref": "436a3e100509",
+   "ref": "145a32777fbd",
    "status": "ACTIVE",
-   "size_kb": 2999,
+   "size_kb": 3014,
    "description": "COMBAIN v2 — self-hosted messenger"
   },
   {
    "id": "commons",
    "repository": "rtynbirf/commons",
-   "ref": "a95cab4772d1",
+   "ref": "0aa4816665ff",
    "status": "ACTIVE",
-   "size_kb": 7377,
+   "size_kb": 7383,
    "description": "COMMONS — один организм из лучших открытых проектов: геном-спеки, синапсы MCP, кровь событий, иммунитет-лицензии. Органы остаются на upstream — единым становится обмен. ЦЕЛОЕ = ЧЕЛОВЕК > суммы частей. Провенанс: здесь нет ни байта чужого (REUSE 3.3)."
   },
   {
    "id": "disciplina-myshleniya",
    "repository": "rtynbirf/disciplina-myshleniya",
-   "ref": "b8a6865e40d3",
+   "ref": "05a792c94861",
    "status": "ACTIVE",
-   "size_kb": 1445,
+   "size_kb": 1446,
    "description": "ДИСЦИПЛИНА МЫШЛЕНИЯ = МЕХАНИЗМ УСТРОЙСТВО: конечный автомат устройства. Q=10 состояний, Σ=12 символов, δ=120 клеток (10 переходов, 40 именованных запретов, дыр 0). Голова=свёртка SHA-256 журнала. Реестр практик PID0. 67/67 тестов, stdlib-only."
   },
   {
    "id": "dogovor",
    "repository": "rtynbirf/dogovor",
-   "ref": "d4cc6bf207aa",
+   "ref": "4416ad77c102",
    "status": "ACTIVE",
-   "size_kb": 2512,
+   "size_kb": 2524,
    "description": "Договор агента: правила, которыми роя связывает себя сам. Правило = карточка 6 строк + автомат. Страж на каждый пуш."
   },
   {
    "id": "domovenok",
    "repository": "rtynbirf/domovenok",
-   "ref": "d4b976cfd81f",
+   "ref": "6c67e3c2496d",
    "status": "ACTIVE",
-   "size_kb": 3776,
+   "size_kb": 3779,
    "description": "🏠 Командный центр дома: задачи, комнаты, расходы и индекс порядка. Next.js 16 · TypeScript · Prisma · Vitest · зелёный CI"
   },
   {
    "id": "domovoy",
    "repository": "rtynbirf/domovoy",
-   "ref": "0e3510ffaf96",
+   "ref": "5ebcb07f39ee",
    "status": "ACTIVE",
-   "size_kb": 19431,
+   "size_kb": 19443,
    "description": "КНИГА ДОМОВОГО"
   },
   {
    "id": "domovoy-ritual",
    "repository": "rtynbirf/domovoy-ritual",
-   "ref": "136e2e8ef4a1",
+   "ref": "6f566f314013",
    "status": "ACTIVE",
-   "size_kb": 2693,
+   "size_kb": 2696,
    "description": "Ритуал дома как конечный автомат: поработал → сделал → убрал за собой. S0-покой гарантирован. FSM: устав + исполняемый автомат (stdlib-only)."
   },
   {
    "id": "domovoy-tweaker",
    "repository": "rtynbirf/domovoy-tweaker",
-   "ref": "27d00d6f34ec",
+   "ref": "696a601586b7",
    "status": "ACTIVE",
-   "size_kb": 7137,
+   "size_kb": 7169,
    "description": "ДОМОВОЙ / MEGA=TWEAKER — Windows tweaker as a state, not an event: change ledger, drift sentinel, per-feature undo, effect verification. PowerShell prototype."
   },
   {
@@ -135,33 +135,33 @@
   {
    "id": "edinyy-svod",
    "repository": "rtynbirf/edinyy-svod",
-   "ref": "0e2e70075901",
+   "ref": "dfd373219441",
    "status": "ACTIVE",
-   "size_kb": 3370,
+   "size_kb": 3388,
    "description": "ЕДИНЫЙ СВОД — Конституция Хозяина 4.2: основной закон стенда «ЕДИНЫЙ ХОЗЯИН», 98 статей, XIX глав, стенд singulyar_host v3.2. РЕВО В ОСНОВЕ ВСЕГО · REVE=РЕВО"
   },
   {
    "id": "ekonomika",
    "repository": "rtynbirf/ekonomika",
-   "ref": "9ffdc6a91fd2",
+   "ref": "b231f6fb2819",
    "status": "ACTIVE",
-   "size_kb": 13656,
+   "size_kb": 13668,
    "description": "КНИГА ЭКОНОМИКИ"
   },
   {
    "id": "ekspozicii",
    "repository": "rtynbirf/ekspozicii",
-   "ref": "bdf839c5620a",
+   "ref": "5f0cffcaf35c",
    "status": "ACTIVE",
-   "size_kb": 15947,
+   "size_kb": 15827,
    "description": "КНИГА ЭКСПОЗИЦИЙ"
   },
   {
    "id": "factum",
    "repository": "rtynbirf/factum",
-   "ref": "c6cca15886b2",
+   "ref": "e9a0414b5997",
    "status": "ACTIVE",
-   "size_kb": 2323,
+   "size_kb": 2330,
    "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч."
   },
   {
@@ -175,143 +175,143 @@
   {
    "id": "free-man",
    "repository": "rtynbirf/free-man",
-   "ref": "c2b30f31467b",
+   "ref": "961020540a79",
    "status": "ACTIVE",
-   "size_kb": 2723,
+   "size_kb": 2739,
    "description": "FREE MAN 0.2.2 — browser autonomy for Chrome MV3. 108 tracker/ads/CNAME domains blocked 100% on-device. No account, no cloud, no telemetry."
   },
   {
    "id": "genesis-v05",
    "repository": "rtynbirf/genesis-v05",
-   "ref": "0d8dc4e91915",
+   "ref": "9c08e6ea250c",
    "status": "ACTIVE",
-   "size_kb": 30443,
+   "size_kb": 75858,
    "description": "GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедельно"
   },
   {
    "id": "github-doctrine",
    "repository": "rtynbirf/github-doctrine",
-   "ref": "04ff9bd02f86",
+   "ref": "b2ceb716c48f",
    "status": "ACTIVE",
-   "size_kb": 5534,
+   "size_kb": 5545,
    "description": "КНИГА ДОКТРИНЫ"
   },
   {
    "id": "github-runbook",
    "repository": "rtynbirf/github-runbook",
-   "ref": "2b67ca944b5b",
+   "ref": "0b6ac3d9c78f",
    "status": "ACTIVE",
-   "size_kb": 5221,
+   "size_kb": 5228,
    "description": "Ранбук: настройка GitHub-репозитория человеком для человека — все флаги Settings, ветки и защита (Free vs Pro), безопасность, проверенная API-шпаргалка, журнал верификации"
   },
   {
    "id": "global-practice-atlas",
    "repository": "rtynbirf/global-practice-atlas",
-   "ref": "01e921f1007f",
+   "ref": "5b076575b4f0",
    "status": "ACTIVE",
-   "size_kb": 3522,
+   "size_kb": 3543,
    "description": "Глобальный атлас практик 2026 (v1.6): 1145 живых позиций из 1154 строк, 9 поглощений с сохранением строк; РЕЛОМАТ 43/43 · 11/11; сверка полным текстом PDF; open_fields=0"
   },
   {
    "id": "global-video-platforms-registry",
    "repository": "rtynbirf/global-video-platforms-registry",
-   "ref": "e8bd13e3af0e",
+   "ref": "ea7a006f8a9a",
    "status": "ACTIVE",
-   "size_kb": 6031,
+   "size_kb": 6035,
    "description": "Верифицированный реестр 1071 видеоплатформ (1032 активных) — окт 2026. CSV/JSON/XLSX/PDF + методология + evidence"
   },
   {
    "id": "H-PE11-PHOENIX",
    "repository": "rtynbirf/H-PE11-PHOENIX",
-   "ref": "1e194acfda0a",
+   "ref": "7a17182b34a4",
    "status": "ACTIVE",
-   "size_kb": 17247,
+   "size_kb": 17261,
    "description": "PHOENIX-11: ворклог операций TH-* (журнал неповторимых результатов), сборки WinPE, сессии. Правила ведения — в rtynbirf/repo-doctrine."
   },
   {
    "id": "hologram",
    "repository": "rtynbirf/hologram",
-   "ref": "60d9c4acd327",
+   "ref": "b710bbd625a7",
    "status": "ACTIVE",
-   "size_kb": 3699,
+   "size_kb": 3713,
    "description": "осколок знает целое: Merkle-осколки + Рид-Соломон (Целое из любых k из n), 87 репо вселенной (сверка 30.11, было 64 — РАССИНХРОН-2 закрыт журналом lex-domus), стратегия слоёв"
   },
   {
    "id": "index",
    "repository": "rtynbirf/index",
-   "ref": "fc96687f86d9",
+   "ref": "b3591d26639d",
    "status": "ACTIVE",
-   "size_kb": 73686,
+   "size_kb": 73724,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса"
   },
   {
    "id": "inv-automat",
    "repository": "rtynbirf/inv-automat",
-   "ref": "b3a17d70cdf4",
+   "ref": "5e2b9a1fb659",
    "status": "ACTIVE",
-   "size_kb": 4791,
+   "size_kb": 4830,
    "description": "КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой GitHub API → claims-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор"
   },
   {
    "id": "invariant-manifest",
    "repository": "rtynbirf/invariant-manifest",
-   "ref": "830133917c30",
+   "ref": "1dad1fb8714f",
    "status": "ACTIVE",
-   "size_kb": 4181,
+   "size_kb": 4193,
    "description": "МАНИФЕСТ ИНВАРИАНТА · FORK 3 · v0.2.3 · CONDITIONAL PASS · seed 7170 · stdlib-only · порождение должно мочь быть опровергнутым"
   },
   {
    "id": "karaoke-dream",
    "repository": "rtynbirf/karaoke-dream",
-   "ref": "498e9561361d",
+   "ref": "2ae218f10e7b",
    "status": "ACTIVE",
-   "size_kb": 6237,
+   "size_kb": 6253,
    "description": "Браузерное караоке мечты: неон, гид-вокал, оценка голоса в реальном времени и Зелёный коридор — тональность подстраивается под певца. Vanilla JS + WebAudio, zero-dependency."
   },
   {
    "id": "karta",
    "repository": "rtynbirf/karta",
-   "ref": "ae6600a56e15",
+   "ref": "6d106f1e9f79",
    "status": "ACTIVE",
-   "size_kb": 3491,
+   "size_kb": 3494,
    "description": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ."
   },
   {
    "id": "kb",
    "repository": "rtynbirf/kb",
-   "ref": "6f891b77fd69",
+   "ref": "51ff1af95aa3",
    "status": "ACTIVE",
-   "size_kb": 2956,
+   "size_kb": 2785,
    "description": "Знания дома: канон-тексты, гайды, досье — место по канону §4"
   },
   {
    "id": "khozyain",
    "repository": "rtynbirf/khozyain",
-   "ref": "c9b56cfb6739",
+   "ref": "394ab9ab68cc",
    "status": "ACTIVE",
-   "size_kb": 3425,
+   "size_kb": 3449,
    "description": "ХОЗЯИН ДОМА — аккаунт-уровневый автомат состояния: зелёные main, живые триггеры, ноль открытых состояний и ноль уведомлений. Слой 3 дома поверх repo-doctrine и domovoy-ritual"
   },
   {
    "id": "language-through-the-ages",
    "repository": "rtynbirf/language-through-the-ages",
-   "ref": "bcaa072d8e9b",
+   "ref": "575b9e4c97b3",
    "status": "ACTIVE",
-   "size_kb": 7098,
+   "size_kb": 7101,
    "description": "Язык сквозь эпохи — автономная HTML-экспозиция: семь способов мыслить язык (7 эпох × 7 гарнитур, эпистемические комментарии)"
   },
   {
    "id": "lean-canon",
    "repository": "rtynbirf/lean-canon",
-   "ref": "84f460467d9f",
+   "ref": "7a30af63e4d3",
    "status": "ACTIVE",
-   "size_kb": 12130,
+   "size_kb": 12141,
    "description": "КНИГА LEAN-КАНОНА"
   },
   {
    "id": "lex-domus",
    "repository": "rtynbirf/lex-domus",
-   "ref": "e73dcc31d615",
+   "ref": "a5ae869ea8be",
    "status": "ACTIVE",
    "size_kb": 1915,
    "description": "ЖУРНАЛ ДОМА: claim→evidence такт 04:21 UTC — вердикты append-only хеш-цепью, канон lex-naturae v0.7"
@@ -327,23 +327,23 @@
   {
    "id": "lfs-core",
    "repository": "rtynbirf/lfs-core",
-   "ref": "a20c43dff985",
+   "ref": "3cadc64f5f7d",
    "status": "ACTIVE",
-   "size_kb": 3204,
+   "size_kb": 3216,
    "description": "Испытательный стенд автономного агента: цель/обязательство/пересмотр измеряются, а не декларируются. Канон v0.7 (main) + летопись v0.3→v0.7 (теги)."
   },
   {
    "id": "linguistic-code",
    "repository": "rtynbirf/linguistic-code",
-   "ref": "b375f009dbab",
+   "ref": "61ecd7f13dc9",
    "status": "ACTIVE",
-   "size_kb": 2444,
+   "size_kb": 2447,
    "description": "Самодостаточный философский артефакт о языке, теле и опыте. δ requires body."
   },
   {
    "id": "markitdown",
    "repository": "rtynbirf/markitdown",
-   "ref": "70cad21fe771",
+   "ref": "17f31a70d65d",
    "status": "ACTIVE",
    "size_kb": 12003,
    "description": "MarkItDown"
@@ -351,289 +351,289 @@
   {
    "id": "meta",
    "repository": "rtynbirf/meta",
-   "ref": "8da8c71dbae4",
+   "ref": "e2e8df788e2e",
    "status": "ACTIVE",
-   "size_kb": 2191,
+   "size_kb": 2314,
    "description": "МЕТА-КАРТА вселенной из публичного API. Подделка = красный CI."
   },
   {
    "id": "meta-layer-kit",
    "repository": "rtynbirf/meta-layer-kit",
-   "ref": "63b69762384b",
+   "ref": "ae53a5afcad7",
    "status": "ACTIVE",
-   "size_kb": 1780,
+   "size_kb": 1801,
    "description": "meta-layer-kit: единый ZIP набора мета-управления"
   },
   {
    "id": "mirror-vault",
    "repository": "rtynbirf/mirror-vault",
-   "ref": "b88004d0e304",
+   "ref": "bbe2156b18be",
    "status": "ACTIVE",
-   "size_kb": 644,
+   "size_kb": 646,
    "description": "Зеркало-хранилище аккаунта rtynbirf: release-активы = части полного зеркала. Сборка: скачать все активы release mirror-2026-12-01 в одну папку, bash СОБРАТЬ-ЗЕРКАЛО.sh"
   },
   {
    "id": "nemoy-svidetel",
    "repository": "rtynbirf/nemoy-svidetel",
-   "ref": "61133c3efbc3",
+   "ref": "116cc889b4f5",
    "status": "ACTIVE",
-   "size_kb": 1941,
+   "size_kb": 1968,
    "description": "НЕМОЙ СВИДЕТЕЛЬ · Genesis Engine — свидетель = сведёт. Branch Reconciliation Engine v0.8.3: неразрушающее сведение ветвей становления. H_до ⊆ H_после."
   },
   {
    "id": "neutral-browser",
    "repository": "rtynbirf/neutral-browser",
-   "ref": "b6a6c94923f8",
+   "ref": "120eb2622448",
    "status": "ACTIVE",
-   "size_kb": 7858,
+   "size_kb": 7928,
    "description": "Neutral Browser — НЕЙТРАЛЬНЫЙ БРАУЗЕР ПОЛЬЗОВАТЕЛЯ"
   },
   {
    "id": "noosetka",
    "repository": "rtynbirf/noosetka",
-   "ref": "e4218f3a128f",
+   "ref": "7148825e6dc9",
    "status": "ACTIVE",
-   "size_kb": 2582,
+   "size_kb": 2586,
    "description": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render"
   },
   {
    "id": "nous",
    "repository": "rtynbirf/nous",
-   "ref": "b3ff32cac64c",
+   "ref": "8d0925684d5b",
    "status": "ACTIVE",
-   "size_kb": 5643,
+   "size_kb": 5644,
    "description": "НОУС — эмерджентное сингулярное репо: конституция для человека и агентов, ТЗ форжа ISO, дорожная карта, контур исполнения"
   },
   {
    "id": "os-forge",
    "repository": "rtynbirf/os-forge",
-   "ref": "58639f146bd7",
+   "ref": "bfdc65fdcb7f",
    "status": "ACTIVE",
-   "size_kb": 5620,
+   "size_kb": 5624,
    "description": "OS-FORGE v0.1.1 — самодостаточный автономный батник: карта среды (железо+ОС по фактам) → решение → сеть (репозиторий пунктов) → сборка актуальной ОС → готовый ISO с манифестом. Windows (cmd+PowerShell) и Linux (bash+xorriso). Ноль прав администратора."
   },
   {
    "id": "phoenix-engine",
    "repository": "rtynbirf/phoenix-engine",
-   "ref": "fa27b7ed2c6a",
+   "ref": "8d13fa23e90b",
    "status": "ACTIVE",
-   "size_kb": 1774,
+   "size_kb": 1775,
    "description": "PHOENIX ENGINE · живой атлас Полимат-Универсума: обнаружение, связи, время, свидетельства. GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО"
   },
   {
    "id": "polimat-hub",
    "repository": "rtynbirf/polimat-hub",
-   "ref": "512ba157e456",
+   "ref": "08f967d19d58",
    "status": "ACTIVE",
-   "size_kb": 109782,
+   "size_kb": 109796,
    "description": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты."
   },
   {
    "id": "polimat-task174",
    "repository": "rtynbirf/polimat-task174",
-   "ref": "0bedef723477",
+   "ref": "66753794b7b2",
    "status": "ACTIVE",
-   "size_kb": 15520,
+   "size_kb": 15525,
    "description": "ПОЛИМАТ · TASK174 — протокол проверки канона по строкам: пломбы sha256, ловушки, Б25.8 приёмка чужаком. Канон v5.1.2 [В]; «ключ внутри» [О]; «протокол работает» [Н]. Прогон 3 — связка красной нити."
   },
   {
    "id": "polymat-hive",
    "repository": "rtynbirf/polymat-hive",
-   "ref": "adf471b2c464",
+   "ref": "af0772bc2eff",
    "status": "ACTIVE",
-   "size_kb": 2751,
+   "size_kb": 2515,
    "description": "🐝 Живой репозиторий-организм: экипаж автономных AI-агентов в GitHub Actions — Copilot, локальный GGUF-нейромозг или инстинкты. Открой issue — экипаж ответит."
   },
   {
    "id": "polymath-atlas",
    "repository": "rtynbirf/polymath-atlas",
-   "ref": "3b90b4c132c2",
+   "ref": "72af67be3a25",
    "status": "ACTIVE",
-   "size_kb": 8560,
+   "size_kb": 8564,
    "description": "Operational System Atlas - Lean 4 Gestalt audit: 7 modules, zero sorry, verbatim imperial session archive"
   },
   {
    "id": "POLYMATH-ATLAS-GESTALT-CANON",
    "repository": "rtynbirf/POLYMATH-ATLAS-GESTALT-CANON",
-   "ref": "c54f4c332310",
+   "ref": "f72677bc819b",
    "status": "ACTIVE",
-   "size_kb": 3735,
+   "size_kb": 3738,
    "description": "Полимат-Атлас-Гештальт-Канон: Lean 4 формальный канон (301 модуль, 55388 строк, 2916 теорем). Дом=автомат: CI исполняет Устав — сборка, аксиомный свип ⊆ {propext, choice, Quot.sound}, отчёт, вычислимое зеркало."
   },
   {
    "id": "polymath-atlas-v107",
    "repository": "rtynbirf/polymath-atlas-v107",
-   "ref": "8e9b48af5b9f",
+   "ref": "0748e97e6de4",
    "status": "ACTIVE",
-   "size_kb": 5905,
+   "size_kb": 5910,
    "description": "POLYMATH-ATLAS v107.1-FINAL — honest evidence-audit framework in Lean 4. VERIFIED ENGINEERING FRAMEWORK (prototype), not a theorem prover. Open verification protocol in README."
   },
   {
    "id": "polymath-core",
    "repository": "rtynbirf/polymath-core",
-   "ref": "23e1a7ad0c53",
+   "ref": "3e2efb988e48",
    "status": "ACTIVE",
-   "size_kb": 55260,
+   "size_kb": 55281,
    "description": "КНИГА ПОЛИМАТ-ЯДРА"
   },
   {
    "id": "polymath-gen",
    "repository": "rtynbirf/polymath-gen",
-   "ref": "0640570795f1",
+   "ref": "e133299a3e46",
    "status": "ACTIVE",
-   "size_kb": 14570,
+   "size_kb": 14575,
    "description": "ПОЛИМАТ-ГЕН: автономный медиа-агент — задание человека -> промпт -> изображение/видео -> самокритика -> доработка. LLM-мозг + open-source руки (ComfyUI/FLUX/Wan2.2)"
   },
   {
    "id": "polymath-multiagent",
    "repository": "rtynbirf/polymath-multiagent",
-   "ref": "d7aaab4663e0",
+   "ref": "d638cd77249a",
    "status": "ACTIVE",
-   "size_kb": 4872,
+   "size_kb": 4876,
    "description": "🧠 Полимат = Мультиагент — параллельная оркестрация ИИ-агентов, где одно другое не исключает | Parallel multi-agent orchestration: skills complement, never exclude"
   },
   {
    "id": "polymath-os",
    "repository": "rtynbirf/polymath-os",
-   "ref": "1a69b70ad4c8",
+   "ref": "1e91a6042bbc",
    "status": "ACTIVE",
-   "size_kb": 9234,
+   "size_kb": 9282,
    "description": "Personal sovereign media-OS. 5-layer LFS-style self-bootstrapping repo. SINGULYAR Emergent Intent Runtime v0.6. 35 ADRs. make verify 33/33. 290 tests green."
   },
   {
    "id": "polymath-stckg-core",
    "repository": "rtynbirf/polymath-stckg-core",
-   "ref": "0e2e75d3c1cd",
+   "ref": "b1fa95a011f8",
    "status": "ACTIVE",
-   "size_kb": 3331,
+   "size_kb": 3194,
    "description": "ST-CKG → Lean 4 bridge contract: 11 machine-verified theorems, 0 sorry, kernel-audited axiom surface. GATE 7R runs as CI — the contract defends itself."
   },
   {
    "id": "polymath-tools-atlas",
    "repository": "rtynbirf/polymath-tools-atlas",
-   "ref": "7fb32788eecc",
+   "ref": "af5d9eabef84",
    "status": "ACTIVE",
-   "size_kb": 7252,
+   "size_kb": 7257,
    "description": "ПОЛИМАТ · TOOLS-ATLAS — каталог 665 AI-инструментов по контракту ГОЛОГРАММА v1 (6 слоёв, 3 статуса, закон цепочек). 147 local vs 151 cloud. 3 конфигурации железа. 12 софт-компонентов. Пломбы SHA256. Проверяй строкой, не смыслом."
   },
   {
    "id": "red-thread-debt-audit",
    "repository": "rtynbirf/red-thread-debt-audit",
-   "ref": "049a7d625932",
+   "ref": "811ad69392f3",
    "status": "ACTIVE",
-   "size_kb": 13785,
+   "size_kb": 13789,
    "description": "КРАСНАЯ НИТЬ — аудит динамики суверенного долга: долговая яма = рента. Канон v8.0, матрица переходов 230×17 (10 кейсов), кросс-слой R10 (VA1–VA5, PB1–PB6), движок КОЛЬЦО-1 v1–v8. FACT/CALCULATED/MODEL/UNKNOWN разведены. Наблюдательное исследование."
   },
   {
    "id": "release-vault",
    "repository": "rtynbirf/release-vault",
-   "ref": "b0d33f357228",
+   "ref": "20746555528b",
    "status": "ACTIVE",
-   "size_kb": 7048,
+   "size_kb": 7071,
    "description": "release-vault — Шифрованное хранилище релизных ассетов"
   },
   {
    "id": "relomat",
    "repository": "rtynbirf/relomat",
-   "ref": "5ce4d5fabf12",
+   "ref": "47bc3579ee12",
    "status": "ACTIVE",
-   "size_kb": 2129,
+   "size_kb": 2153,
    "description": "РЕЛОМАТ — канон типизированных отношений как конечный детерминированный автомат: SAME, IS-A, PART-OF, TOOL-OF, METHOD-OF, RELATED, COMPLEMENTARY, MEMBER-OF, INSTANCE, FRAMEWORK · stdlib · unittest 11/11"
   },
   {
    "id": "rent-mechanism-q43",
    "repository": "rtynbirf/rent-mechanism-q43",
-   "ref": "1015f6f420e9",
+   "ref": "5a2c478ee1c3",
    "status": "ACTIVE",
-   "size_kb": 5499,
+   "size_kb": 5503,
    "description": "Рентный механизм: ядро Q43 v2, шесть законов L1-L6, инвариант I_K. Машинная программа R11-R49 (наблюдение -> атака -> патч)."
   },
   {
    "id": "repo-doctrine",
    "repository": "rtynbirf/repo-doctrine",
-   "ref": "14fc2ca461d5",
+   "ref": "c39c329fcb3d",
    "status": "ACTIVE",
-   "size_kb": 6316,
+   "size_kb": 6372,
    "description": "Доктрина настройки GitHub-репозиториев: человеком для человека. Чек-листы флагов, защита веток, токены, конвенции агентов, аварийные процедуры, карта аккаунта."
   },
   {
    "id": "repo-seed",
    "repository": "rtynbirf/repo-seed",
-   "ref": "f4e73b5092e1",
+   "ref": "6f1d1a7e65b6",
    "status": "ACTIVE",
-   "size_kb": 2280,
+   "size_kb": 2284,
    "description": "Зерно дома: шаблон новорождённого — мембрана+CI+закон рождения (принцип №7 канона 27). Use this template → оснащённый орган."
   },
   {
    "id": "revo",
    "repository": "rtynbirf/revo",
-   "ref": "6f0cd9cef066",
+   "ref": "f926daad6369",
    "status": "ACTIVE",
-   "size_kb": 12794,
+   "size_kb": 12810,
    "description": "REVO — автономный прототип метода Reve: layout → render"
   },
   {
    "id": "rtynbirf",
    "repository": "rtynbirf/rtynbirf",
-   "ref": "55395ec07d83",
+   "ref": "e3b092c5b4a8",
    "status": "ACTIVE",
-   "size_kb": 40120,
+   "size_kb": 40178,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета"
   },
   {
    "id": "rtynbirf.github.io",
    "repository": "rtynbirf/rtynbirf.github.io",
-   "ref": "76c6d9a4c13c",
+   "ref": "c507ee33bd1e",
    "status": "ACTIVE",
-   "size_kb": 12048,
+   "size_kb": 11778,
    "description": "ЛАКОРНИЯ · MEGA-PLAYER SINGULYAR"
   },
   {
    "id": "rumu",
    "repository": "rtynbirf/rumu",
-   "ref": "ff5811e34842",
+   "ref": "601e834809c1",
    "status": "ACTIVE",
-   "size_kb": 3122,
+   "size_kb": 3126,
    "description": "⚡ СИНГУЛЯР РУМУ — Sovereign BL/GL Streaming. P2P+autopilot, NO corporate. 249 тайтлов. Держатель имени; код — веткой rumu в singulyar. (Восстановлен Полиматом из пломбы polimat-vault 2026-11-08)"
   },
   {
    "id": "runtime-protocol",
    "repository": "rtynbirf/runtime-protocol",
-   "ref": "f0ae30e0aae7",
+   "ref": "bd8c854f412c",
    "status": "ACTIVE",
-   "size_kb": 6212,
+   "size_kb": 6239,
    "description": "Клетка роя cell-swarm: исполнимая модель динамики узла (уравнение ρ̇, GENESIS_EXEC, VOLATILE_META, CANCER_FILTER). stdlib-only, офлайн."
   },
   {
    "id": "ruvson",
    "repository": "rtynbirf/ruvson",
-   "ref": "0c6ee3ec3057",
+   "ref": "697fbd89c1d2",
    "status": "ACTIVE",
-   "size_kb": 21019,
+   "size_kb": 21040,
    "description": "КНИГА RUVSON"
   },
   {
    "id": "ruvson-lyrics",
    "repository": "rtynbirf/ruvson-lyrics",
-   "ref": "18487be1af88",
+   "ref": "4558d9e8b0a0",
    "status": "ACTIVE",
-   "size_kb": 6863,
+   "size_kb": 6902,
    "description": "RUVSON — тексты 65 треков: черновики, пайплайн, финальный ZIP"
   },
   {
    "id": "ruvson-rse2",
    "repository": "rtynbirf/ruvson-rse2",
-   "ref": "103d4d568c8f",
+   "ref": "65bbfe1e365b",
    "status": "ACTIVE",
-   "size_kb": 6394,
+   "size_kb": 6399,
    "description": "RUVSON SINGULARITY ENGINE v2 (RSE-2): станок одной песни Шаг 0-6 на мировых трендах 2023-2026 (Mel-Band RoFormer, Seed-VC, OpenVoice+петля, kNN-VC, CREPE-судья). Голос RUVSON."
   },
   {
    "id": "singulyar",
    "repository": "rtynbirf/singulyar",
-   "ref": "ed69b1b88181",
+   "ref": "9272d22a8c9a",
    "status": "ACTIVE",
-   "size_kb": 836092,
+   "size_kb": 836094,
    "description": "СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + 52 двери · PWA (офлайн, без слежки)"
   },
   {
@@ -647,89 +647,89 @@
   {
    "id": "singulyar-llm",
    "repository": "rtynbirf/singulyar-llm",
-   "ref": "8decb340f392",
+   "ref": "85cd6354f3cb",
    "status": "ACTIVE",
-   "size_kb": 4863,
+   "size_kb": 4868,
    "description": "Локальная модель СИНГУЛЯРА: Qwen2.5-0.5B-Instruct GGUF частями + инструкционный слой (ОБУЧЕНИЕ). Веса Apache-2.0, генерация — в браузере человека."
   },
   {
    "id": "svobodny-dom",
    "repository": "rtynbirf/svobodny-dom",
-   "ref": "fccf2974c425",
+   "ref": "b0ff070c0920",
    "status": "ACTIVE",
-   "size_kb": 480,
+   "size_kb": 481,
    "description": "СВОБОДНЫЙ ДОМ — Автономия Браузера 1.0.1: щит 108 доменов (CNAME-клоакинг) + интегратор авто-списков на автомате + паузы/ПКМ + многоликость вкладок + GPC + стирание + экспорты. MV3, Chrome 121+, local-first, ноль телеметрии."
   },
   {
    "id": "task-graph-propagator",
    "repository": "rtynbirf/task-graph-propagator",
-   "ref": "e378d5f6895f",
+   "ref": "3625c3ed74a9",
    "status": "ACTIVE",
-   "size_kb": 4778,
+   "size_kb": 4783,
    "description": "Task Graph Engine: один пропагатор — все функции структуры графа задач (полукольца, Кана, критпуть, резервы, надёжность, крэшинг)"
   },
   {
    "id": "uace",
    "repository": "rtynbirf/uace",
-   "ref": "34f0b1e5bc72",
+   "ref": "712d1f9b12b0",
    "status": "ACTIVE",
-   "size_kb": 8081,
+   "size_kb": 8101,
    "description": "КНИГА UACE"
   },
   {
    "id": "uace-pml",
    "repository": "rtynbirf/uace-pml",
-   "ref": "984640573b74",
+   "ref": "f4fd06f12207",
    "status": "ACTIVE",
-   "size_kb": 9014,
+   "size_kb": 9019,
    "description": "UACE x PML — Universal AI Chat Exporter (Evidence First, PML-PANEL 1.0 / PML-STRUCT canon). Final: v29.0.1-evidence"
   },
   {
    "id": "uace-polymat",
    "repository": "rtynbirf/uace-polymat",
-   "ref": "6f3c5c6bee58",
+   "ref": "ba8cca50e573",
    "status": "ACTIVE",
-   "size_kb": 2210,
+   "size_kb": 2214,
    "description": "UACE x PML — POLYMAT UNIFIED userscripts + Cookie Vault MV3 extension. 0 network. Machine-verified releases."
   },
   {
    "id": "universal-agent",
    "repository": "rtynbirf/universal-agent",
-   "ref": "87edea4ad90b",
+   "ref": "7db98f88a37c",
    "status": "ACTIVE",
-   "size_kb": 5633,
+   "size_kb": 5650,
    "description": "Универсальный Целостный Агент (ЦУА) v0.x — историческое тело мозга; с 0.6.0 слит в polymath-multiagent/universal. Архив происхождения. Распакован решением владельца 2026-12-15."
   },
   {
    "id": "voice-atlas-llm",
    "repository": "rtynbirf/voice-atlas-llm",
-   "ref": "382d127b39e5",
+   "ref": "c903e81939b9",
    "status": "ACTIVE",
-   "size_kb": 71098,
+   "size_kb": 71129,
    "description": "Атлас-LLM: модель-эксперт по клонированию голоса (дизентанглмент, TTS/VC/SVC/SVS) — LoRA-обучение на корпусе атласа 2026, RAG, гейты качества"
   },
   {
    "id": "web-evolution-1991-2026",
    "repository": "rtynbirf/web-evolution-1991-2026",
-   "ref": "25c9afb03784",
+   "ref": "91f795c1035c",
    "status": "ACTIVE",
-   "size_kb": 5766,
+   "size_kb": 5771,
    "description": "Эволюция Веба 1991→2026 — автономная HTML-экспозиция: 5 эпох, таймлайн, WCAG+APCA, один файл 267 КБ, ноль внешних запросов"
   },
   {
    "id": "windows-chronicle",
    "repository": "rtynbirf/windows-chronicle",
-   "ref": "374d4c37f0c1",
+   "ref": "fb47b909f356",
    "status": "ACTIVE",
-   "size_kb": 4409,
+   "size_kb": 4414,
    "description": "Полная хроника Microsoft Windows 1985-2026: все версии, боли пользователей, продвижение, рейтинг двух полюсов"
   },
   {
    "id": "yazyk-skvoz-epohi",
    "repository": "rtynbirf/yazyk-skvoz-epohi",
-   "ref": "643768a0016f",
+   "ref": "49ee466592fd",
    "status": "ACTIVE",
-   "size_kb": 2874,
+   "size_kb": 2717,
    "description": "Язык сквозь эпохи · Дом-Автомат v21 — семиэпохальное эссе, построенное как детерминированный конечный автомат (DFA). Seven epochs × seven cyrillic fonts × three story layers, shipped as a finite automaton."
   }
  ]
