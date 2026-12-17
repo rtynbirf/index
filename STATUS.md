@@ -1,6 +1,6 @@
 # STATUS — живой реестр аккаунта rtynbirf
 
-Пересчитано автоматом: **2026-12-17 00:26 UTC** (cron каждый час). Это не декларация — это замер.
+Пересчитано автоматом: **2026-12-17 00:46 UTC** (cron каждый час). Это не декларация — это замер.
 
 **Репо: 91** (живых 91, архив 0) · **Вес: 1674 МБ**
 
@@ -10,21 +10,21 @@
 |---|---|---|---|---|
 | [singulyar](https://github.com/rtynbirf/singulyar) | 816.2 | 5 | 241 | 2026-12-16 |
 | [polimat-hub](https://github.com/rtynbirf/polimat-hub) | 107.2 | 6 | 109 | 2026-12-16 |
-| [index](https://github.com/rtynbirf/index) | 71.7 | 5 | 60 | 2026-12-16 |
+| [index](https://github.com/rtynbirf/index) | 71.7 | 5 | 60 | 2026-12-17 |
 | [voice-atlas-llm](https://github.com/rtynbirf/voice-atlas-llm) | 69.3 | 8 | 141 | 2026-12-16 |
 | [polymath-core](https://github.com/rtynbirf/polymath-core) | 54.2 | 4 | 18 | 2026-12-16 |
-| [rtynbirf](https://github.com/rtynbirf/rtynbirf) | 39.2 | 9 | 117 | 2026-12-16 |
+| [rtynbirf](https://github.com/rtynbirf/rtynbirf) | 39.2 | 9 | 117 | 2026-12-17 |
 | [genesis-v05](https://github.com/rtynbirf/genesis-v05) | 29.7 | 11 | 143 | 2026-12-16 |
-| [ruvson](https://github.com/rtynbirf/ruvson) | 20.5 | 4 | 12 | 2026-12-16 |
+| [ruvson](https://github.com/rtynbirf/ruvson) | 20.5 | 4 | 12 | 2026-12-17 |
 | [domovoy](https://github.com/rtynbirf/domovoy) | 18.9 | 4 | 14 | 2026-12-16 |
 | [H-PE11-PHOENIX](https://github.com/rtynbirf/H-PE11-PHOENIX) | 16.8 | 6 | 134 | 2026-12-16 |
 | [ekspozicii](https://github.com/rtynbirf/ekspozicii) | 15.5 | 4 | 16 | 2026-12-16 |
 | [polimat-task174](https://github.com/rtynbirf/polimat-task174) | 15.1 | 6 | 197 | 2026-12-16 |
 | [polymath-gen](https://github.com/rtynbirf/polymath-gen) | 14.2 | 7 | 164 | 2026-12-16 |
 | [red-thread-debt-audit](https://github.com/rtynbirf/red-thread-debt-audit) | 13.5 | 5 | 248 | 2026-12-16 |
-| [ekonomika](https://github.com/rtynbirf/ekonomika) | 13.3 | 4 | 15 | 2026-12-16 |
+| [ekonomika](https://github.com/rtynbirf/ekonomika) | 13.3 | 4 | 15 | 2026-12-17 |
 | [revo](https://github.com/rtynbirf/revo) | 12.8 | 5 | 55 | 2026-12-16 |
-| [lean-canon](https://github.com/rtynbirf/lean-canon) | 11.8 | 5 | 17 | 2026-12-16 |
+| [lean-canon](https://github.com/rtynbirf/lean-canon) | 11.8 | 5 | 17 | 2026-12-17 |
 | [markitdown](https://github.com/rtynbirf/markitdown) | 11.7 | 7 | 116 | 2026-12-16 |
 | [rtynbirf.github.io](https://github.com/rtynbirf/rtynbirf.github.io) | 11.7 | 4 | 125 | 2026-12-16 |
 | [polymath-atlas](https://github.com/rtynbirf/polymath-atlas) | 9.1 | 6 | 105 | 2026-12-16 |
@@ -37,7 +37,7 @@
 | [language-through-the-ages](https://github.com/rtynbirf/language-through-the-ages) | 6.9 | 6 | 124 | 2026-12-16 |
 | [domovoy-tweaker](https://github.com/rtynbirf/domovoy-tweaker) | 6.9 | 7 | 158 | 2026-12-16 |
 | [.github](https://github.com/rtynbirf/.github) | 6.8 | 4 | 59 | 2026-12-16 |
-| [release-vault](https://github.com/rtynbirf/release-vault) | 6.8 | 5 | 54 | 2026-12-16 |
+| [release-vault](https://github.com/rtynbirf/release-vault) | 6.8 | 5 | 54 | 2026-12-17 |
 | [cell-swarm](https://github.com/rtynbirf/cell-swarm) | 6.7 | 7 | 96 | 2026-12-16 |
 | [cell65-host](https://github.com/rtynbirf/cell65-host) | 6.7 | 6 | 96 | 2026-12-16 |
 | [ruvson-lyrics](https://github.com/rtynbirf/ruvson-lyrics) | 6.6 | 6 | 149 | 2026-12-16 |
@@ -62,30 +62,30 @@
 | [domovenok](https://github.com/rtynbirf/domovenok) | 4.5 | 6 | 121 | 2026-12-16 |
 | [agryp](https://github.com/rtynbirf/agryp) | 4.4 | 4 | 48 | 2026-12-16 |
 | [windows-chronicle](https://github.com/rtynbirf/windows-chronicle) | 4.3 | 6 | 109 | 2026-12-16 |
-| [invariant-manifest](https://github.com/rtynbirf/invariant-manifest) | 4.0 | 11 | 126 | 2026-12-16 |
+| [invariant-manifest](https://github.com/rtynbirf/invariant-manifest) | 4.0 | 11 | 126 | 2026-12-17 |
 | [karta](https://github.com/rtynbirf/karta) | 3.8 | 6 | 206 | 2026-12-17 |
 | [edinyy-svod](https://github.com/rtynbirf/edinyy-svod) | 3.7 | 7 | 157 | 2026-12-16 |
 | [POLYMATH-ATLAS-GESTALT-CANON](https://github.com/rtynbirf/POLYMATH-ATLAS-GESTALT-CANON) | 3.6 | 4 | 210 | 2026-12-16 |
 | [hologram](https://github.com/rtynbirf/hologram) | 3.6 | 7 | 222 | 2026-12-16 |
 | [global-practice-atlas](https://github.com/rtynbirf/global-practice-atlas) | 3.4 | 8 | 169 | 2026-12-16 |
 | [khozyain](https://github.com/rtynbirf/khozyain) | 3.3 | 6 | 174 | 2026-12-16 |
-| [lfs-core](https://github.com/rtynbirf/lfs-core) | 3.3 | 5 | 147 | 2026-12-16 |
+| [lfs-core](https://github.com/rtynbirf/lfs-core) | 3.3 | 5 | 147 | 2026-12-17 |
 | [polymath-stckg-core](https://github.com/rtynbirf/polymath-stckg-core) | 3.2 | 6 | 151 | 2026-12-16 |
 | [rumu](https://github.com/rtynbirf/rumu) | 3.0 | 10 | 194 | 2026-12-16 |
 | [assembly-protocol](https://github.com/rtynbirf/assembly-protocol) | 2.9 | 5 | 143 | 2026-12-16 |
 | [lex-naturae](https://github.com/rtynbirf/lex-naturae) | 2.9 | 11 | 307 | 2026-12-16 |
 | [combain-v2](https://github.com/rtynbirf/combain-v2) | 2.9 | 4 | 34 | 2026-12-16 |
-| [door-zero](https://github.com/rtynbirf/door-zero) | 2.9 | 9 | 101 | 2026-12-16 |
-| [kb](https://github.com/rtynbirf/kb) | 2.9 | 5 | 60 | 2026-12-16 |
+| [door-zero](https://github.com/rtynbirf/door-zero) | 2.9 | 9 | 101 | 2026-12-17 |
+| [kb](https://github.com/rtynbirf/kb) | 2.9 | 5 | 60 | 2026-12-17 |
 | [yazyk-skvoz-epohi](https://github.com/rtynbirf/yazyk-skvoz-epohi) | 2.8 | 7 | 205 | 2026-12-16 |
 | [dogovor](https://github.com/rtynbirf/dogovor) | 2.7 | 5 | 116 | 2026-12-16 |
 | [polymat-hive](https://github.com/rtynbirf/polymat-hive) | 2.6 | 11 | 157 | 2026-12-16 |
 | [domovoy-ritual](https://github.com/rtynbirf/domovoy-ritual) | 2.6 | 6 | 141 | 2026-12-16 |
 | [free-man](https://github.com/rtynbirf/free-man) | 2.6 | 11 | 139 | 2026-12-16 |
-| [fond-host](https://github.com/rtynbirf/fond-host) | 2.5 | 6 | 95 | 2026-12-16 |
+| [fond-host](https://github.com/rtynbirf/fond-host) | 2.5 | 6 | 95 | 2026-12-17 |
 | [linguistic-code](https://github.com/rtynbirf/linguistic-code) | 2.5 | 5 | 76 | 2026-12-16 |
 | [noosetka](https://github.com/rtynbirf/noosetka) | 2.5 | 6 | 141 | 2026-12-16 |
-| [singulyar-a0-audit](https://github.com/rtynbirf/singulyar-a0-audit) | 2.4 | 13 | 84 | 2026-12-16 |
+| [singulyar-a0-audit](https://github.com/rtynbirf/singulyar-a0-audit) | 2.4 | 13 | 84 | 2026-12-17 |
 | [uace-polymat](https://github.com/rtynbirf/uace-polymat) | 2.2 | 8 | 108 | 2026-12-16 |
 | [factum](https://github.com/rtynbirf/factum) | 2.2 | 5 | 131 | 2026-12-17 |
 | [repo-seed](https://github.com/rtynbirf/repo-seed) | 2.2 | 5 | 124 | 2026-12-16 |
