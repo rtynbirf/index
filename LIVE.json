@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-19T02:52:43.020964+03:00",
- "run_id": "50413462136",
+ "generated": "2026-12-19T07:48:24.212829+03:00",
+ "run_id": "50445067598",
  "counts": {
   "repos_total": 91,
   "active": 91,
@@ -10,7 +10,7 @@
   "private": 0,
   "issues_open": 150,
   "issues_closed": 480,
-  "prs_open": 401
+  "prs_open": 410
  },
  "red": [
   {
@@ -19,9 +19,9 @@
     {
      "workflow": "Дислокация — живой замер релеев и счётчиков",
      "conclusion": "failure",
-     "sha": "2ddc0788",
-     "id": 50411876799,
-     "created": "2026-12-18T23:38:36Z"
+     "sha": "11a7ab60",
+     "id": 50433476310,
+     "created": "2026-12-19T02:45:03Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -32,25 +32,25 @@
     {
      "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "97b5a7d9",
-     "id": 50409691160,
-     "created": "2026-12-18T23:22:24Z"
+     "sha": "52da78e9",
+     "id": 50428937687,
+     "created": "2026-12-19T02:01:21Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
-   "repo": "cell65-host",
+   "repo": "cell-swarm",
    "reds": [
     {
-     "workflow": "witness of the swarm",
-     "conclusion": "cancelled",
-     "sha": "453f2fc0",
-     "id": 50407549115,
-     "created": "2026-12-18T23:07:24Z"
+     "workflow": "metabolism",
+     "conclusion": "failure",
+     "sha": "ee16026c",
+     "id": 50428354343,
+     "created": "2026-12-19T01:55:45Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
    "repo": "nous",
@@ -58,12 +58,12 @@
     {
      "workflow": "ci",
      "conclusion": "failure",
-     "sha": "e5613fed",
-     "id": 50409627527,
-     "created": "2026-12-18T23:21:57Z"
+     "sha": "cac306e4",
+     "id": 50428892426,
+     "created": "2026-12-19T02:00:59Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
    "repo": "mirror-vault",
@@ -83,7 +83,7 @@
      "created": "2026-12-18T19:44:53Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
    "repo": "singulyar-a0-audit",
@@ -114,5 +114,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); cell65-host×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); singulyar-a0-audit×1 (долг); door-zero×1 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (реран отправлен); cell-swarm×1 (реран отправлен); nous×1 (реран отправлен); mirror-vault×2 (реран отправлен); singulyar-a0-audit×1 (долг); door-zero×1 (долг)"
 }
