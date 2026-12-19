@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "generated": "2026-12-19T22:42:41.498651+03:00",
- "run_id": "50531056139",
+ "generated": "2026-12-20T01:55:34.935540+03:00",
+ "run_id": "50550410149",
  "counts": {
   "repos_total": 91,
   "active": 91,
   "archived": 0,
   "public": 91,
   "private": 0,
-  "issues_open": 150,
-  "issues_closed": 483,
-  "prs_open": 440
+  "issues_open": 171,
+  "issues_closed": 492,
+  "prs_open": 443
  },
  "red": [
   {
@@ -19,9 +19,9 @@
     {
      "workflow": "Дислокация — живой замер релеев и счётчиков",
      "conclusion": "failure",
-     "sha": "07c8d2ed",
-     "id": 50526535744,
-     "created": "2026-12-19T18:55:55Z"
+     "sha": "feef9d07",
+     "id": 50545345480,
+     "created": "2026-12-19T22:02:49Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -32,9 +32,9 @@
     {
      "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "8227d7f0",
-     "id": 50522576104,
-     "created": "2026-12-19T18:17:59Z"
+     "sha": "e3e28ead",
+     "id": 50540475930,
+     "created": "2026-12-19T21:13:48Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -45,9 +45,9 @@
     {
      "workflow": "ci",
      "conclusion": "failure",
-     "sha": "82852810",
-     "id": 50522541629,
-     "created": "2026-12-19T18:17:38Z"
+     "sha": "ae933692",
+     "id": 50540439820,
+     "created": "2026-12-19T21:13:25Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -73,6 +73,19 @@
    "state": "чужая живая волна — не трогаем"
   },
   {
+   "repo": "index",
+   "reds": [
+    {
+     "workflow": "notify-sweeper — КА уведомлений (инбокс держится на нуле)",
+     "conclusion": "failure",
+     "sha": "70a40cea",
+     "id": 50542203490,
+     "created": "2026-12-19T21:30:56Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
    "repo": "singulyar-a0-audit",
    "reds": [
     {
@@ -88,5 +101,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); singulyar-a0-audit×1 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); index×1 (чужая живая волна — не трогаем); singulyar-a0-audit×1 (долг)"
 }
