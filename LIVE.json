@@ -1,56 +1,30 @@
 {
  "schema": 1,
- "generated": "2026-12-20T17:16:54.620525+03:00",
- "run_id": "50636072912",
+ "generated": "2026-12-20T21:47:02.426133+03:00",
+ "run_id": "50664963577",
  "counts": {
-  "repos_total": 91,
-  "active": 91,
+  "repos_total": 92,
+  "active": 92,
   "archived": 0,
-  "public": 91,
+  "public": 92,
   "private": 0,
   "issues_open": 171,
   "issues_closed": 492,
-  "prs_open": 535
+  "prs_open": 541
  },
  "red": [
   {
-   "repo": "genesis-v05",
+   "repo": "singulyar",
    "reds": [
     {
-     "workflow": "А ПОЧЕМУ? — production validation",
+     "workflow": "Дислокация — живой замер релеев и счётчиков",
      "conclusion": "failure",
-     "sha": "71f4b5c3",
-     "id": 50631498660,
-     "created": "2026-12-20T13:30:26Z"
+     "sha": "a3675b09",
+     "id": 50657133136,
+     "created": "2026-12-20T17:31:17Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "H-PE11-PHOENIX",
-   "reds": [
-    {
-     "workflow": "страж пломб (раз/сутки)",
-     "conclusion": "failure",
-     "sha": "32b77d8f",
-     "id": 50622164009,
-     "created": "2026-12-20T11:59:22Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "singulyar-a0-audit",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "e8a106aa",
-     "id": 49820174886,
-     "created": "2026-12-16T14:29:27Z"
-    }
-   ],
-   "state": "долг"
   },
   {
    "repo": "repo-doctrine",
@@ -58,9 +32,9 @@
     {
      "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "37344a79",
-     "id": 50610903014,
-     "created": "2026-12-20T10:02:37Z"
+     "sha": "919ca00a",
+     "id": 50646572598,
+     "created": "2026-12-20T15:53:03Z"
     }
    ],
    "state": "реран отправлен"
@@ -74,19 +48,6 @@
      "sha": "130b0489",
      "id": 50616425076,
      "created": "2026-12-20T10:59:57Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "assembly-protocol",
-   "reds": [
-    {
-     "workflow": "fleet-sweep",
-     "conclusion": "failure",
-     "sha": "27c80fcb",
-     "id": 50619526155,
-     "created": "2026-12-20T11:31:45Z"
     }
    ],
    "state": "реран отправлен"
@@ -112,6 +73,19 @@
    "state": "реран отправлен"
   },
   {
+   "repo": "nous",
+   "reds": [
+    {
+     "workflow": "ci",
+     "conclusion": "failure",
+     "sha": "cafc5ff3",
+     "id": 50646525593,
+     "created": "2026-12-20T15:52:35Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
    "repo": "mirror-vault",
    "reds": [
     {
@@ -132,20 +106,53 @@
    "state": "реран отправлен"
   },
   {
-   "repo": "nous",
+   "repo": "H-PE11-PHOENIX",
    "reds": [
     {
-     "workflow": "ci",
+     "workflow": "страж пломб (раз/сутки)",
      "conclusion": "failure",
-     "sha": "8c9c60e4",
-     "id": 50610867888,
-     "created": "2026-12-20T10:02:16Z"
+     "sha": "32b77d8f",
+     "id": 50622164009,
+     "created": "2026-12-20T11:59:22Z"
     }
    ],
    "state": "реран отправлен"
+  },
+  {
+   "repo": "assembly-protocol",
+   "reds": [
+    {
+     "workflow": "fleet-sweep",
+     "conclusion": "failure",
+     "sha": "27c80fcb",
+     "id": 50619526155,
+     "created": "2026-12-20T11:31:45Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "singulyar-a0-audit",
+   "reds": [
+    {
+     "workflow": "CodeQL",
+     "conclusion": "failure",
+     "sha": "e8a106aa",
+     "id": 49820174886,
+     "created": "2026-12-16T14:29:27Z"
+    }
+   ],
+   "state": "долг"
   }
  ],
- "membrane_holes": [],
+ "membrane_holes": [
+  {
+   "repo": "pid-integrity",
+   "missing": [
+    "CODEOWNERS"
+   ]
+  }
+ ],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: genesis-v05×1 (чужая живая волна — не трогаем); H-PE11-PHOENIX×1 (чужая живая волна — не трогаем); singulyar-a0-audit×1 (долг); repo-doctrine×1 (реран отправлен); polymath-os×1 (реран отправлен); assembly-protocol×1 (реран отправлен); khozyain×2 (реран отправлен); mirror-vault×2 (реран отправлен); nous×1 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (реран отправлен); polymath-os×1 (реран отправлен); khozyain×2 (реран отправлен); nous×1 (реран отправлен); mirror-vault×2 (реран отправлен); H-PE11-PHOENIX×1 (реран отправлен); assembly-protocol×1 (реран отправлен); singulyar-a0-audit×1 (долг)"
 }
