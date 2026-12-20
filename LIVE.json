@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-20T10:52:03.580676+03:00",
- "run_id": "50598448032",
+ "generated": "2026-12-20T17:16:54.620525+03:00",
+ "run_id": "50636072912",
  "counts": {
   "repos_total": 91,
   "active": 91,
@@ -10,67 +10,34 @@
   "private": 0,
   "issues_open": 171,
   "issues_closed": 492,
-  "prs_open": 462
+  "prs_open": 535
  },
  "red": [
   {
-   "repo": "singulyar",
+   "repo": "genesis-v05",
    "reds": [
     {
-     "workflow": "Дислокация — живой замер релеев и счётчиков",
+     "workflow": "А ПОЧЕМУ? — production validation",
      "conclusion": "failure",
-     "sha": "37291261",
-     "id": 50589839427,
-     "created": "2026-12-20T06:12:23Z"
+     "sha": "71f4b5c3",
+     "id": 50631498660,
+     "created": "2026-12-20T13:30:26Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "repo-doctrine",
+   "repo": "H-PE11-PHOENIX",
    "reds": [
     {
-     "workflow": "wave6-t17-manifest-freshness",
+     "workflow": "страж пломб (раз/сутки)",
      "conclusion": "failure",
-     "sha": "a46c224a",
-     "id": 50576510080,
-     "created": "2026-12-20T03:36:53Z"
+     "sha": "32b77d8f",
+     "id": 50622164009,
+     "created": "2026-12-20T11:59:22Z"
     }
    ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "nous",
-   "reds": [
-    {
-     "workflow": "ci",
-     "conclusion": "failure",
-     "sha": "235c5144",
-     "id": 50576479102,
-     "created": "2026-12-20T03:36:32Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "mirror-vault",
-   "reds": [
-    {
-     "workflow": "Account Snapshot — Cloudflare R2 (morning)",
-     "conclusion": "failure",
-     "sha": "60c4cf5d",
-     "id": 50469520485,
-     "created": "2026-12-19T09:14:10Z"
-    },
-    {
-     "workflow": "Account Snapshot — Tigris (evening)",
-     "conclusion": "failure",
-     "sha": "e8985ae0",
-     "id": 50527649387,
-     "created": "2026-12-19T19:06:44Z"
-    }
-   ],
-   "state": "реран отправлен"
+   "state": "чужая живая волна — не трогаем"
   },
   {
    "repo": "singulyar-a0-audit",
@@ -84,9 +51,101 @@
     }
    ],
    "state": "долг"
+  },
+  {
+   "repo": "repo-doctrine",
+   "reds": [
+    {
+     "workflow": "wave6-t17-manifest-freshness",
+     "conclusion": "failure",
+     "sha": "37344a79",
+     "id": 50610903014,
+     "created": "2026-12-20T10:02:37Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "polymath-os",
+   "reds": [
+    {
+     "workflow": "СТРАЖ КРАСНЫХ · 0 молчащих (клетка A)",
+     "conclusion": "failure",
+     "sha": "130b0489",
+     "id": 50616425076,
+     "created": "2026-12-20T10:59:57Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "assembly-protocol",
+   "reds": [
+    {
+     "workflow": "fleet-sweep",
+     "conclusion": "failure",
+     "sha": "27c80fcb",
+     "id": 50619526155,
+     "created": "2026-12-20T11:31:45Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "khozyain",
+   "reds": [
+    {
+     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
+     "conclusion": "failure",
+     "sha": "b67cedbc",
+     "id": 50616427107,
+     "created": "2026-12-20T10:59:59Z"
+    },
+    {
+     "workflow": "ХОЗЯИН · ночной обход дома",
+     "conclusion": "failure",
+     "sha": "bd60b9dd",
+     "id": 50627867944,
+     "created": "2026-12-20T12:55:06Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "mirror-vault",
+   "reds": [
+    {
+     "workflow": "Account Snapshot — Cloudflare R2 (morning)",
+     "conclusion": "failure",
+     "sha": "d205cc47",
+     "id": 50607148714,
+     "created": "2026-12-20T09:23:13Z"
+    },
+    {
+     "workflow": "Account Snapshot — Tigris (evening)",
+     "conclusion": "failure",
+     "sha": "e8985ae0",
+     "id": 50527649387,
+     "created": "2026-12-19T19:06:44Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "nous",
+   "reds": [
+    {
+     "workflow": "ci",
+     "conclusion": "failure",
+     "sha": "8c9c60e4",
+     "id": 50610867888,
+     "created": "2026-12-20T10:02:16Z"
+    }
+   ],
+   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (реран отправлен); nous×1 (реран отправлен); mirror-vault×2 (реран отправлен); singulyar-a0-audit×1 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: genesis-v05×1 (чужая живая волна — не трогаем); H-PE11-PHOENIX×1 (чужая живая волна — не трогаем); singulyar-a0-audit×1 (долг); repo-doctrine×1 (реран отправлен); polymath-os×1 (реран отправлен); assembly-protocol×1 (реран отправлен); khozyain×2 (реран отправлен); mirror-vault×2 (реран отправлен); nous×1 (реран отправлен)"
 }
