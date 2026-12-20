@@ -1,27 +1,27 @@
 {
  "schema": 1,
- "generated": "2026-12-20T21:47:02.426133+03:00",
- "run_id": "50664963577",
+ "generated": "2026-12-21T01:16:02.425530+03:00",
+ "run_id": "50686995736",
  "counts": {
   "repos_total": 92,
   "active": 92,
   "archived": 0,
   "public": 92,
   "private": 0,
-  "issues_open": 171,
+  "issues_open": 172,
   "issues_closed": 492,
-  "prs_open": 541
+  "prs_open": 551
  },
  "red": [
   {
-   "repo": "singulyar",
+   "repo": "singulyar-a0-audit",
    "reds": [
     {
-     "workflow": "Дислокация — живой замер релеев и счётчиков",
+     "workflow": "CodeQL",
      "conclusion": "failure",
-     "sha": "a3675b09",
-     "id": 50657133136,
-     "created": "2026-12-20T17:31:17Z"
+     "sha": "e8a106aa",
+     "id": 49820174886,
+     "created": "2026-12-16T14:29:27Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -32,55 +32,22 @@
     {
      "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "919ca00a",
-     "id": 50646572598,
-     "created": "2026-12-20T15:53:03Z"
+     "sha": "2378f50e",
+     "id": 50671336303,
+     "created": "2026-12-20T19:44:16Z"
     }
    ],
    "state": "реран отправлен"
   },
   {
-   "repo": "polymath-os",
+   "repo": "polimat-hub",
    "reds": [
     {
-     "workflow": "СТРАЖ КРАСНЫХ · 0 молчащих (клетка A)",
+     "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
      "conclusion": "failure",
-     "sha": "130b0489",
-     "id": 50616425076,
-     "created": "2026-12-20T10:59:57Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "khozyain",
-   "reds": [
-    {
-     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
-     "conclusion": "failure",
-     "sha": "b67cedbc",
-     "id": 50616427107,
-     "created": "2026-12-20T10:59:59Z"
-    },
-    {
-     "workflow": "ХОЗЯИН · ночной обход дома",
-     "conclusion": "failure",
-     "sha": "bd60b9dd",
-     "id": 50627867944,
-     "created": "2026-12-20T12:55:06Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "nous",
-   "reds": [
-    {
-     "workflow": "ci",
-     "conclusion": "failure",
-     "sha": "cafc5ff3",
-     "id": 50646525593,
-     "created": "2026-12-20T15:52:35Z"
+     "sha": "af1805a0",
+     "id": 50665332043,
+     "created": "2026-12-20T18:47:49Z"
     }
    ],
    "state": "реран отправлен"
@@ -98,22 +65,9 @@
     {
      "workflow": "Account Snapshot — Tigris (evening)",
      "conclusion": "failure",
-     "sha": "e8985ae0",
-     "id": 50527649387,
-     "created": "2026-12-19T19:06:44Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "H-PE11-PHOENIX",
-   "reds": [
-    {
-     "workflow": "страж пломб (раз/сутки)",
-     "conclusion": "failure",
-     "sha": "32b77d8f",
-     "id": 50622164009,
-     "created": "2026-12-20T11:59:22Z"
+     "sha": "7da0950d",
+     "id": 50668713301,
+     "created": "2026-12-20T19:19:20Z"
     }
    ],
    "state": "реран отправлен"
@@ -122,37 +76,17 @@
    "repo": "assembly-protocol",
    "reds": [
     {
-     "workflow": "fleet-sweep",
+     "workflow": "pasichnik",
      "conclusion": "failure",
-     "sha": "27c80fcb",
-     "id": 50619526155,
-     "created": "2026-12-20T11:31:45Z"
+     "sha": "8a5b390b",
+     "id": 50667423732,
+     "created": "2026-12-20T19:07:20Z"
     }
    ],
    "state": "реран отправлен"
-  },
-  {
-   "repo": "singulyar-a0-audit",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "e8a106aa",
-     "id": 49820174886,
-     "created": "2026-12-16T14:29:27Z"
-    }
-   ],
-   "state": "долг"
   }
  ],
- "membrane_holes": [
-  {
-   "repo": "pid-integrity",
-   "missing": [
-    "CODEOWNERS"
-   ]
-  }
- ],
+ "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (реран отправлен); polymath-os×1 (реран отправлен); khozyain×2 (реран отправлен); nous×1 (реран отправлен); mirror-vault×2 (реран отправлен); H-PE11-PHOENIX×1 (реран отправлен); assembly-protocol×1 (реран отправлен); singulyar-a0-audit×1 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar-a0-audit×1 (чужая живая волна — не трогаем); repo-doctrine×1 (реран отправлен); polimat-hub×1 (реран отправлен); mirror-vault×2 (реран отправлен); assembly-protocol×1 (реран отправлен)"
 }
