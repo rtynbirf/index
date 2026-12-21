@@ -1,34 +1,40 @@
 {
  "schema": 1,
- "generated": "2026-12-21T10:51:15.012682+03:00",
- "run_id": "50754487741",
+ "generated": "2026-12-21T20:48:56.856577+03:00",
+ "run_id": "50861491305",
  "counts": {
   "repos_total": 92,
   "active": 92,
   "archived": 0,
   "public": 92,
   "private": 0,
-  "issues_open": 173,
-  "issues_closed": 494,
-  "prs_open": 552
+  "issues_open": 175,
+  "issues_closed": 495,
+  "prs_open": 559
  },
  "red": [
   {
    "repo": "singulyar",
    "reds": [
     {
-     "workflow": "Дислокация — живой замер релеев и счётчиков",
-     "conclusion": "failure",
-     "sha": "929c2261",
-     "id": 50735010898,
-     "created": "2026-12-21T05:24:47Z"
-    },
-    {
      "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
-     "sha": "e0cdb1ba",
-     "id": 50752693402,
-     "created": "2026-12-21T07:36:36Z"
+     "sha": "b3f6b259",
+     "id": 50844138239,
+     "created": "2026-12-21T16:17:42Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "polimat-hub",
+   "reds": [
+    {
+     "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
+     "conclusion": "failure",
+     "sha": "94a0c024",
+     "id": 50842135499,
+     "created": "2026-12-21T16:07:52Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -37,14 +43,86 @@
    "repo": "repo-doctrine",
    "reds": [
     {
-     "workflow": "pin-drift-watch",
+     "workflow": "wf-lint — zizmor-храповик гигиены воркфлоу",
      "conclusion": "failure",
-     "sha": "4bd5088d",
-     "id": 50753515522,
-     "created": "2026-12-21T07:42:30Z"
+     "sha": "02d7edc6",
+     "id": 50839742331,
+     "created": "2026-12-21T15:55:56Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "nous",
+   "reds": [
+    {
+     "workflow": "ci",
+     "conclusion": "failure",
+     "sha": "0b063fa3",
+     "id": 50763239867,
+     "created": "2026-12-21T08:46:51Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "khozyain",
+   "reds": [
+    {
+     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
+     "conclusion": "failure",
+     "sha": "8db820ae",
+     "id": 50810616937,
+     "created": "2026-12-21T13:25:05Z"
+    },
+    {
+     "workflow": "ХОЗЯИН · ночной обход дома",
+     "conclusion": "failure",
+     "sha": "2eeec51b",
+     "id": 50844524123,
+     "created": "2026-12-21T16:19:37Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "karta",
+   "reds": [
+    {
+     "workflow": "СТОРОЖ (взаимный пульс)",
+     "conclusion": "failure",
+     "sha": "a5bca387",
+     "id": 50765251538,
+     "created": "2026-12-21T08:59:47Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "inv-automat",
+   "reds": [
+    {
+     "workflow": "СМОУК-СТРАЖ",
+     "conclusion": "failure",
+     "sha": "2ea8276b",
+     "id": 50812326281,
+     "created": "2026-12-21T13:34:30Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "assembly-protocol",
+   "reds": [
+    {
+     "workflow": "fleet-sweep",
+     "conclusion": "failure",
+     "sha": "2b75e5e3",
+     "id": 50817429880,
+     "created": "2026-12-21T14:02:53Z"
+    }
+   ],
+   "state": "реран отправлен"
   },
   {
    "repo": "mirror-vault",
@@ -52,9 +130,9 @@
     {
      "workflow": "Account Snapshot — Cloudflare R2 (morning)",
      "conclusion": "failure",
-     "sha": "d205cc47",
-     "id": 50607148714,
-     "created": "2026-12-20T09:23:13Z"
+     "sha": "4d4e31f5",
+     "id": 50781582180,
+     "created": "2026-12-21T10:34:54Z"
     },
     {
      "workflow": "Account Snapshot — Tigris (evening)",
@@ -71,36 +149,10 @@
      "created": "2026-12-21T07:17:38Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "singulyar-a0-audit",
-   "reds": [
-    {
-     "workflow": "CodeQL",
-     "conclusion": "failure",
-     "sha": "e8a106aa",
-     "id": 49820174886,
-     "created": "2026-12-16T14:29:27Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "polimat-hub",
-   "reds": [
-    {
-     "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
-     "conclusion": "failure",
-     "sha": "f6d10471",
-     "id": 50741348554,
-     "created": "2026-12-21T06:14:38Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×2 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); mirror-vault×3 (чужая живая волна — не трогаем); singulyar-a0-audit×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); repo-doctrine×1 (реран отправлен); nous×1 (реран отправлен); khozyain×2 (реран отправлен); karta×1 (реран отправлен); inv-automat×1 (реран отправлен); assembly-protocol×1 (реран отправлен); mirror-vault×3 (реран отправлен)"
 }
