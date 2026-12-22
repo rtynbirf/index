@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-22T03:20:45.611743+03:00",
- "run_id": "50933713853",
+ "generated": "2026-12-22T10:00:21.741350+03:00",
+ "run_id": "50995301470",
  "counts": {
   "repos_total": 92,
   "active": 92,
@@ -10,7 +10,7 @@
   "private": 0,
   "issues_open": 178,
   "issues_closed": 495,
-  "prs_open": 565
+  "prs_open": 569
  },
  "red": [
   {
@@ -19,25 +19,12 @@
     {
      "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
-     "sha": "060e083d",
-     "id": 50907605133,
-     "created": "2026-12-21T21:50:53Z"
+     "sha": "845a0607",
+     "id": 50958860742,
+     "created": "2026-12-22T02:58:49Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "polimat-hub",
-   "reds": [
-    {
-     "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
-     "conclusion": "failure",
-     "sha": "a7f61798",
-     "id": 50922861601,
-     "created": "2026-12-21T23:14:19Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
    "repo": "inv-automat",
@@ -58,9 +45,9 @@
     {
      "workflow": "СТОРОЖ (взаимный пульс)",
      "conclusion": "failure",
-     "sha": "b3eb6580",
-     "id": 50875986543,
-     "created": "2026-12-21T19:03:10Z"
+     "sha": "689964fa",
+     "id": 50945067717,
+     "created": "2026-12-22T01:29:24Z"
     }
    ],
    "state": "реран отправлен"
@@ -71,16 +58,22 @@
     {
      "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "53575937",
-     "id": 50869281956,
-     "created": "2026-12-21T18:27:16Z"
-    },
+     "sha": "709521d7",
+     "id": 50943132147,
+     "created": "2026-12-22T01:17:11Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "polimat-hub",
+   "reds": [
     {
-     "workflow": "wf-lint — zizmor-храповик гигиены воркфлоу",
+     "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
      "conclusion": "failure",
-     "sha": "02d7edc6",
-     "id": 50839742331,
-     "created": "2026-12-21T15:55:56Z"
+     "sha": "a7f61798",
+     "id": 50922861601,
+     "created": "2026-12-21T23:14:19Z"
     }
    ],
    "state": "реран отправлен"
@@ -91,22 +84,9 @@
     {
      "workflow": "ci-gate",
      "conclusion": "failure",
-     "sha": "1255f113",
-     "id": 50869146197,
-     "created": "2026-12-21T18:26:33Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "assembly-protocol",
-   "reds": [
-    {
-     "workflow": "fleet-sweep",
-     "conclusion": "failure",
-     "sha": "2b75e5e3",
-     "id": 50817429880,
-     "created": "2026-12-21T14:02:53Z"
+     "sha": "3e24227e",
+     "id": 50943045299,
+     "created": "2026-12-22T01:16:37Z"
     }
    ],
    "state": "реран отправлен"
@@ -117,9 +97,9 @@
     {
      "workflow": "ci",
      "conclusion": "failure",
-     "sha": "af37a5cc",
-     "id": 50869168808,
-     "created": "2026-12-21T18:26:40Z"
+     "sha": "92b0df1d",
+     "id": 50943063771,
+     "created": "2026-12-22T01:16:44Z"
     }
    ],
    "state": "реран отправлен"
@@ -150,29 +130,9 @@
     }
    ],
    "state": "реран отправлен"
-  },
-  {
-   "repo": "khozyain",
-   "reds": [
-    {
-     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
-     "conclusion": "failure",
-     "sha": "8db820ae",
-     "id": 50810616937,
-     "created": "2026-12-21T13:25:05Z"
-    },
-    {
-     "workflow": "ХОЗЯИН · ночной обход дома",
-     "conclusion": "failure",
-     "sha": "2eeec51b",
-     "id": 50844524123,
-     "created": "2026-12-21T16:19:37Z"
-    }
-   ],
-   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); inv-automat×1 (реран отправлен); karta×1 (реран отправлен); repo-doctrine×2 (реран отправлен); meta-layer-kit×1 (реран отправлен); assembly-protocol×1 (реран отправлен); nous×1 (реран отправлен); mirror-vault×3 (реран отправлен); khozyain×2 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (реран отправлен); inv-automat×1 (реран отправлен); karta×1 (реран отправлен); repo-doctrine×1 (реран отправлен); polimat-hub×1 (реран отправлен); meta-layer-kit×1 (реран отправлен); nous×1 (реран отправлен); mirror-vault×3 (реран отправлен)"
 }
