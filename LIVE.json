@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "generated": "2026-12-21T20:48:56.856577+03:00",
- "run_id": "50861491305",
+ "generated": "2026-12-22T03:20:45.611743+03:00",
+ "run_id": "50933713853",
  "counts": {
   "repos_total": 92,
   "active": 92,
   "archived": 0,
   "public": 92,
   "private": 0,
-  "issues_open": 175,
+  "issues_open": 178,
   "issues_closed": 495,
-  "prs_open": 559
+  "prs_open": 565
  },
  "red": [
   {
@@ -19,9 +19,9 @@
     {
      "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
-     "sha": "b3f6b259",
-     "id": 50844138239,
-     "created": "2026-12-21T16:17:42Z"
+     "sha": "060e083d",
+     "id": 50907605133,
+     "created": "2026-12-21T21:50:53Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -32,16 +32,49 @@
     {
      "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
      "conclusion": "failure",
-     "sha": "94a0c024",
-     "id": 50842135499,
-     "created": "2026-12-21T16:07:52Z"
+     "sha": "a7f61798",
+     "id": 50922861601,
+     "created": "2026-12-21T23:14:19Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
+   "repo": "inv-automat",
+   "reds": [
+    {
+     "workflow": "СМОУК-СТРАЖ",
+     "conclusion": "failure",
+     "sha": "2ea8276b",
+     "id": 50812326281,
+     "created": "2026-12-21T13:34:30Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "karta",
+   "reds": [
+    {
+     "workflow": "СТОРОЖ (взаимный пульс)",
+     "conclusion": "failure",
+     "sha": "b3eb6580",
+     "id": 50875986543,
+     "created": "2026-12-21T19:03:10Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
    "repo": "repo-doctrine",
    "reds": [
+    {
+     "workflow": "wave6-t17-manifest-freshness",
+     "conclusion": "failure",
+     "sha": "53575937",
+     "id": 50869281956,
+     "created": "2026-12-21T18:27:16Z"
+    },
     {
      "workflow": "wf-lint — zizmor-храповик гигиены воркфлоу",
      "conclusion": "failure",
@@ -53,14 +86,67 @@
    "state": "реран отправлен"
   },
   {
+   "repo": "meta-layer-kit",
+   "reds": [
+    {
+     "workflow": "ci-gate",
+     "conclusion": "failure",
+     "sha": "1255f113",
+     "id": 50869146197,
+     "created": "2026-12-21T18:26:33Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "assembly-protocol",
+   "reds": [
+    {
+     "workflow": "fleet-sweep",
+     "conclusion": "failure",
+     "sha": "2b75e5e3",
+     "id": 50817429880,
+     "created": "2026-12-21T14:02:53Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
    "repo": "nous",
    "reds": [
     {
      "workflow": "ci",
      "conclusion": "failure",
-     "sha": "0b063fa3",
-     "id": 50763239867,
-     "created": "2026-12-21T08:46:51Z"
+     "sha": "af37a5cc",
+     "id": 50869168808,
+     "created": "2026-12-21T18:26:40Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "mirror-vault",
+   "reds": [
+    {
+     "workflow": "Account Snapshot — Cloudflare R2 (morning)",
+     "conclusion": "failure",
+     "sha": "4d4e31f5",
+     "id": 50781582180,
+     "created": "2026-12-21T10:34:54Z"
+    },
+    {
+     "workflow": "Account Snapshot — Tigris (evening)",
+     "conclusion": "failure",
+     "sha": "277f0f5e",
+     "id": 50916344277,
+     "created": "2026-12-21T22:37:47Z"
+    },
+    {
+     "workflow": "коммуникатор (месячная пересборка капсулы)",
+     "conclusion": "failure",
+     "sha": "a8383595",
+     "id": 50749959618,
+     "created": "2026-12-21T07:17:38Z"
     }
    ],
    "state": "реран отправлен"
@@ -84,75 +170,9 @@
     }
    ],
    "state": "реран отправлен"
-  },
-  {
-   "repo": "karta",
-   "reds": [
-    {
-     "workflow": "СТОРОЖ (взаимный пульс)",
-     "conclusion": "failure",
-     "sha": "a5bca387",
-     "id": 50765251538,
-     "created": "2026-12-21T08:59:47Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "inv-automat",
-   "reds": [
-    {
-     "workflow": "СМОУК-СТРАЖ",
-     "conclusion": "failure",
-     "sha": "2ea8276b",
-     "id": 50812326281,
-     "created": "2026-12-21T13:34:30Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "assembly-protocol",
-   "reds": [
-    {
-     "workflow": "fleet-sweep",
-     "conclusion": "failure",
-     "sha": "2b75e5e3",
-     "id": 50817429880,
-     "created": "2026-12-21T14:02:53Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "mirror-vault",
-   "reds": [
-    {
-     "workflow": "Account Snapshot — Cloudflare R2 (morning)",
-     "conclusion": "failure",
-     "sha": "4d4e31f5",
-     "id": 50781582180,
-     "created": "2026-12-21T10:34:54Z"
-    },
-    {
-     "workflow": "Account Snapshot — Tigris (evening)",
-     "conclusion": "failure",
-     "sha": "7da0950d",
-     "id": 50668713301,
-     "created": "2026-12-20T19:19:20Z"
-    },
-    {
-     "workflow": "коммуникатор (месячная пересборка капсулы)",
-     "conclusion": "failure",
-     "sha": "a8383595",
-     "id": 50749959618,
-     "created": "2026-12-21T07:17:38Z"
-    }
-   ],
-   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); repo-doctrine×1 (реран отправлен); nous×1 (реран отправлен); khozyain×2 (реран отправлен); karta×1 (реран отправлен); inv-automat×1 (реран отправлен); assembly-protocol×1 (реран отправлен); mirror-vault×3 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); inv-automat×1 (реран отправлен); karta×1 (реран отправлен); repo-doctrine×2 (реран отправлен); meta-layer-kit×1 (реран отправлен); assembly-protocol×1 (реран отправлен); nous×1 (реран отправлен); mirror-vault×3 (реран отправлен); khozyain×2 (реран отправлен)"
 }
