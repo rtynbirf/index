@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-24T04:47:03.975951+03:00",
- "run_id": "51485147454",
+ "generated": "2026-12-24T11:38:48.123341+03:00",
+ "run_id": "51546965394",
  "counts": {
   "repos_total": 92,
   "active": 92,
@@ -10,31 +10,18 @@
   "private": 0,
   "issues_open": 178,
   "issues_closed": 496,
-  "prs_open": 461
+  "prs_open": 459
  },
  "red": [
   {
-   "repo": "hologram",
+   "repo": "repo-doctrine",
    "reds": [
     {
-     "workflow": "ГОЛОГРАММА · целое из репо",
+     "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "ae7e555b",
-     "id": 51480929014,
-     "created": "2026-12-24T01:17:04Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "inv-automat",
-   "reds": [
-    {
-     "workflow": "СМОУК-СТРАЖ",
-     "conclusion": "failure",
-     "sha": "f8535f5d",
-     "id": 51335015873,
-     "created": "2026-12-23T12:42:43Z"
+     "sha": "db74347f",
+     "id": 51541426768,
+     "created": "2026-12-24T08:02:20Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -53,14 +40,14 @@
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "repo-doctrine",
+   "repo": "meta-layer-kit",
    "reds": [
     {
-     "workflow": "wave6-t17-manifest-freshness",
+     "workflow": "ci-gate",
      "conclusion": "failure",
-     "sha": "01689a42",
-     "id": 51482733297,
-     "created": "2026-12-24T01:28:47Z"
+     "sha": "fedfa27a",
+     "id": 51541343613,
+     "created": "2026-12-24T08:01:49Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -71,22 +58,9 @@
     {
      "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
-     "sha": "eeb54153",
-     "id": 51447270900,
-     "created": "2026-12-23T21:55:15Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "meta-layer-kit",
-   "reds": [
-    {
-     "workflow": "ci-gate",
-     "conclusion": "failure",
-     "sha": "9dbb5afc",
-     "id": 51482634461,
-     "created": "2026-12-24T01:28:07Z"
+     "sha": "2ce25a5b",
+     "id": 51492235992,
+     "created": "2026-12-24T02:31:45Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -97,9 +71,9 @@
     {
      "workflow": "ci",
      "conclusion": "failure",
-     "sha": "27d75b29",
-     "id": 51482653550,
-     "created": "2026-12-24T01:28:14Z"
+     "sha": "6c90e981",
+     "id": 51541360420,
+     "created": "2026-12-24T08:01:55Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -130,16 +104,16 @@
     {
      "workflow": "dogovor-guard",
      "conclusion": "failure",
-     "sha": "51192f13",
-     "id": 51480879648,
-     "created": "2026-12-24T01:16:45Z"
+     "sha": "92deb0e0",
+     "id": 51539413113,
+     "created": "2026-12-24T07:49:22Z"
     },
     {
      "workflow": "dom-avtomat",
      "conclusion": "failure",
-     "sha": "51192f13",
-     "id": 51480879568,
-     "created": "2026-12-24T01:16:45Z"
+     "sha": "92deb0e0",
+     "id": 51539413023,
+     "created": "2026-12-24T07:49:22Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -150,9 +124,9 @@
     {
      "workflow": "СТОРОЖ (взаимный пульс)",
      "conclusion": "failure",
-     "sha": "78b14648",
-     "id": 51459285406,
-     "created": "2026-12-23T23:02:26Z"
+     "sha": "750b79c2",
+     "id": 51499477082,
+     "created": "2026-12-24T03:20:29Z"
     }
    ],
    "state": "реран отправлен"
@@ -160,5 +134,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: hologram×1 (чужая живая волна — не трогаем); inv-automat×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем); karta×1 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем); karta×1 (реран отправлен)"
 }
