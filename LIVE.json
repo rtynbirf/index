@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-25T11:51:20.464637+03:00",
- "run_id": "51758030929",
+ "generated": "2026-12-25T19:26:18.889571+03:00",
+ "run_id": "51814079858",
  "counts": {
   "repos_total": 92,
   "active": 92,
@@ -10,18 +10,57 @@
   "private": 0,
   "issues_open": 178,
   "issues_closed": 496,
-  "prs_open": 464
+  "prs_open": 466
  },
  "red": [
+  {
+   "repo": "polimat-hub",
+   "reds": [
+    {
+     "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
+     "conclusion": "failure",
+     "sha": "b77a46e5",
+     "id": 51810705252,
+     "created": "2026-12-25T15:57:14Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
   {
    "repo": "repo-doctrine",
    "reds": [
     {
      "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "376640f1",
-     "id": 51753372614,
-     "created": "2026-12-25T08:13:20Z"
+     "sha": "9b712f0d",
+     "id": 51809061066,
+     "created": "2026-12-25T15:43:43Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "meta-layer-kit",
+   "reds": [
+    {
+     "workflow": "ci-gate",
+     "conclusion": "failure",
+     "sha": "dc2f387d",
+     "id": 51808987632,
+     "created": "2026-12-25T15:43:08Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "polymath-os",
+   "reds": [
+    {
+     "workflow": "СТРАЖ КРАСНЫХ · 0 молчащих (клетка A)",
+     "conclusion": "failure",
+     "sha": "3d3393da",
+     "id": 51785221215,
+     "created": "2026-12-25T12:29:32Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -32,42 +71,9 @@
     {
      "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
-     "sha": "c3808577",
-     "id": 51705514681,
-     "created": "2026-12-25T01:57:08Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "polimat-hub",
-   "reds": [
-    {
-     "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
-     "conclusion": "failure",
-     "sha": "45a40823",
-     "id": 51743104655,
-     "created": "2026-12-25T06:54:42Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "dogovor",
-   "reds": [
-    {
-     "workflow": "dogovor-guard",
-     "conclusion": "failure",
-     "sha": "3c5b582c",
-     "id": 51751969627,
-     "created": "2026-12-25T08:02:45Z"
-    },
-    {
-     "workflow": "dom-avtomat",
-     "conclusion": "failure",
-     "sha": "3c5b582c",
-     "id": 51751969669,
-     "created": "2026-12-25T08:02:45Z"
+     "sha": "d3941b1a",
+     "id": 51758977042,
+     "created": "2026-12-25T08:56:58Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -78,9 +84,9 @@
     {
      "workflow": "ci",
      "conclusion": "failure",
-     "sha": "9e44df57",
-     "id": 51753302058,
-     "created": "2026-12-25T08:12:48Z"
+     "sha": "9b473564",
+     "id": 51809002812,
+     "created": "2026-12-25T15:43:15Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -91,9 +97,9 @@
     {
      "workflow": "Account Snapshot — Cloudflare R2 (morning)",
      "conclusion": "failure",
-     "sha": "21371395",
-     "id": 51564960987,
-     "created": "2026-12-24T10:23:51Z"
+     "sha": "d93e412f",
+     "id": 51771132205,
+     "created": "2026-12-25T10:33:01Z"
     },
     {
      "workflow": "Account Snapshot — Tigris (evening)",
@@ -106,33 +112,60 @@
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "meta-layer-kit",
+   "repo": "inv-automat",
    "reds": [
     {
-     "workflow": "ci-gate",
+     "workflow": "СМОУК-СТРАЖ",
      "conclusion": "failure",
-     "sha": "9686838a",
-     "id": 51752049353,
-     "created": "2026-12-25T08:03:21Z"
+     "sha": "be8ca516",
+     "id": 51786492238,
+     "created": "2026-12-25T12:39:46Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "karta",
+   "repo": "khozyain",
    "reds": [
     {
-     "workflow": "ФЕНС (gitleaks)",
+     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
      "conclusion": "failure",
-     "sha": "666fa5fb",
-     "id": 51661215220,
-     "created": "2026-12-24T20:25:19Z"
+     "sha": "ec84030d",
+     "id": 51785236551,
+     "created": "2026-12-25T12:29:41Z"
+    },
+    {
+     "workflow": "ХОЗЯИН · ночной обход дома",
+     "conclusion": "failure",
+     "sha": "c6bf2a0f",
+     "id": 51798822374,
+     "created": "2026-12-25T14:20:54Z"
     }
    ],
-   "state": "реран отправлен"
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "dogovor",
+   "reds": [
+    {
+     "workflow": "dogovor-guard",
+     "conclusion": "failure",
+     "sha": "e90a73f9",
+     "id": 51807510002,
+     "created": "2026-12-25T15:31:11Z"
+    },
+    {
+     "workflow": "dom-avtomat",
+     "conclusion": "failure",
+     "sha": "e90a73f9",
+     "id": 51807509982,
+     "created": "2026-12-25T15:31:11Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); karta×1 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: polimat-hub×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); polymath-os×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); inv-automat×1 (чужая живая волна — не трогаем); khozyain×2 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем)"
 }
