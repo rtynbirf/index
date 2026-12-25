@@ -1,8 +1,8 @@
 # STATUS — живой реестр аккаунта rtynbirf
 
-Пересчитано автоматом: **2026-12-25 13:16 UTC** (cron каждый час). Это не декларация — это замер.
+Пересчитано автоматом: **2026-12-25 19:37 UTC** (cron каждый час). Это не декларация — это замер.
 
-**Репо: 92** (живых 92, архив 0) · **Вес: 2176 МБ**
+**Репо: 92** (живых 92, архив 0) · **Вес: 2177 МБ**
 
 ## Живые
 
@@ -11,37 +11,37 @@
 | [singulyar](https://github.com/rtynbirf/singulyar) | 1006.3 | 5 | 241 | 2026-12-25 |
 | [genesis-v05](https://github.com/rtynbirf/genesis-v05) | 331.9 | 11 | 143 | 2026-12-25 |
 | [polimat-hub](https://github.com/rtynbirf/polimat-hub) | 107.4 | 6 | 109 | 2026-12-25 |
-| [index](https://github.com/rtynbirf/index) | 72.0 | 5 | 60 | 2026-12-25 |
+| [index](https://github.com/rtynbirf/index) | 72.1 | 5 | 60 | 2026-12-25 |
 | [voice-atlas-llm](https://github.com/rtynbirf/voice-atlas-llm) | 69.4 | 8 | 141 | 2026-12-25 |
 | [polymath-core](https://github.com/rtynbirf/polymath-core) | 54.1 | 4 | 18 | 2026-12-25 |
-| [rtynbirf](https://github.com/rtynbirf/rtynbirf) | 39.9 | 9 | 117 | 2026-12-25 |
+| [rtynbirf](https://github.com/rtynbirf/rtynbirf) | 40.0 | 9 | 117 | 2026-12-25 |
 | [ruvson](https://github.com/rtynbirf/ruvson) | 20.7 | 4 | 12 | 2026-12-25 |
-| [H-PE11-PHOENIX](https://github.com/rtynbirf/H-PE11-PHOENIX) | 20.6 | 6 | 134 | 2026-12-25 |
+| [H-PE11-PHOENIX](https://github.com/rtynbirf/H-PE11-PHOENIX) | 20.7 | 6 | 134 | 2026-12-25 |
 | [domovoy](https://github.com/rtynbirf/domovoy) | 19.1 | 4 | 14 | 2026-12-25 |
-| [ekspozicii](https://github.com/rtynbirf/ekspozicii) | 15.7 | 4 | 16 | 2026-12-25 |
+| [ekspozicii](https://github.com/rtynbirf/ekspozicii) | 15.5 | 4 | 16 | 2026-12-25 |
 | [polimat-task174](https://github.com/rtynbirf/polimat-task174) | 15.3 | 6 | 197 | 2026-12-25 |
 | [polymath-gen](https://github.com/rtynbirf/polymath-gen) | 14.2 | 7 | 164 | 2026-12-25 |
 | [ekonomika](https://github.com/rtynbirf/ekonomika) | 13.5 | 4 | 15 | 2026-12-25 |
 | [red-thread-debt-audit](https://github.com/rtynbirf/red-thread-debt-audit) | 13.5 | 5 | 248 | 2026-12-25 |
-| [revo](https://github.com/rtynbirf/revo) | 12.7 | 5 | 55 | 2026-12-25 |
+| [revo](https://github.com/rtynbirf/revo) | 12.8 | 5 | 55 | 2026-12-25 |
 | [lean-canon](https://github.com/rtynbirf/lean-canon) | 12.0 | 5 | 17 | 2026-12-25 |
 | [markitdown](https://github.com/rtynbirf/markitdown) | 11.7 | 7 | 116 | 2026-12-25 |
 | [rtynbirf.github.io](https://github.com/rtynbirf/rtynbirf.github.io) | 11.7 | 4 | 125 | 2026-12-25 |
-| [polymath-os](https://github.com/rtynbirf/polymath-os) | 9.4 | 8 | 156 | 2026-12-25 |
+| [polymath-os](https://github.com/rtynbirf/polymath-os) | 9.1 | 8 | 156 | 2026-12-25 |
 | [uace-pml](https://github.com/rtynbirf/uace-pml) | 8.8 | 8 | 115 | 2026-12-25 |
 | [polymath-atlas](https://github.com/rtynbirf/polymath-atlas) | 8.5 | 6 | 105 | 2026-12-25 |
+| [neutral-browser](https://github.com/rtynbirf/neutral-browser) | 8.1 | 4 | 50 | 2026-12-25 |
 | [uace](https://github.com/rtynbirf/uace) | 8.1 | 4 | 10 | 2026-12-25 |
-| [neutral-browser](https://github.com/rtynbirf/neutral-browser) | 8.0 | 4 | 50 | 2026-12-25 |
+| [domovoy-tweaker](https://github.com/rtynbirf/domovoy-tweaker) | 7.2 | 7 | 158 | 2026-12-25 |
 | [commons](https://github.com/rtynbirf/commons) | 7.1 | 6 | 250 | 2026-12-25 |
-| [domovoy-tweaker](https://github.com/rtynbirf/domovoy-tweaker) | 7.1 | 7 | 158 | 2026-12-25 |
 | [release-vault](https://github.com/rtynbirf/release-vault) | 7.1 | 5 | 54 | 2026-12-25 |
 | [polymath-tools-atlas](https://github.com/rtynbirf/polymath-tools-atlas) | 7.1 | 4 | 228 | 2026-12-25 |
-| [language-through-the-ages](https://github.com/rtynbirf/language-through-the-ages) | 7.0 | 6 | 124 | 2026-12-25 |
 | [ruvson-lyrics](https://github.com/rtynbirf/ruvson-lyrics) | 7.0 | 6 | 149 | 2026-12-25 |
+| [language-through-the-ages](https://github.com/rtynbirf/language-through-the-ages) | 7.0 | 6 | 124 | 2026-12-25 |
 | [.github](https://github.com/rtynbirf/.github) | 6.9 | 4 | 59 | 2026-12-25 |
-| [repo-doctrine](https://github.com/rtynbirf/repo-doctrine) | 6.6 | 7 | 159 | 2026-12-25 |
 | [cell-swarm](https://github.com/rtynbirf/cell-swarm) | 6.6 | 7 | 96 | 2026-12-25 |
-| [cell65-host](https://github.com/rtynbirf/cell65-host) | 6.4 | 6 | 96 | 2026-12-25 |
+| [repo-doctrine](https://github.com/rtynbirf/repo-doctrine) | 6.6 | 7 | 159 | 2026-12-25 |
+| [cell65-host](https://github.com/rtynbirf/cell65-host) | 6.5 | 6 | 96 | 2026-12-25 |
 | [ruvson-rse2](https://github.com/rtynbirf/ruvson-rse2) | 6.4 | 6 | 175 | 2026-12-25 |
 | [runtime-protocol](https://github.com/rtynbirf/runtime-protocol) | 6.3 | 6 | 135 | 2026-12-25 |
 | [karaoke-dream](https://github.com/rtynbirf/karaoke-dream) | 6.2 | 6 | 173 | 2026-12-25 |
@@ -67,34 +67,34 @@
 | [hologram](https://github.com/rtynbirf/hologram) | 3.7 | 7 | 222 | 2026-12-25 |
 | [karta](https://github.com/rtynbirf/karta) | 3.6 | 6 | 206 | 2026-12-25 |
 | [global-practice-atlas](https://github.com/rtynbirf/global-practice-atlas) | 3.6 | 8 | 169 | 2026-12-25 |
-| [khozyain](https://github.com/rtynbirf/khozyain) | 3.5 | 6 | 174 | 2026-12-25 |
+| [khozyain](https://github.com/rtynbirf/khozyain) | 3.6 | 6 | 174 | 2026-12-25 |
 | [edinyy-svod](https://github.com/rtynbirf/edinyy-svod) | 3.4 | 7 | 157 | 2026-12-25 |
-| [lfs-core](https://github.com/rtynbirf/lfs-core) | 3.2 | 5 | 147 | 2026-12-25 |
+| [lfs-core](https://github.com/rtynbirf/lfs-core) | 3.3 | 5 | 147 | 2026-12-25 |
 | [polymath-stckg-core](https://github.com/rtynbirf/polymath-stckg-core) | 3.2 | 6 | 151 | 2026-12-25 |
-| [rumu](https://github.com/rtynbirf/rumu) | 3.0 | 10 | 194 | 2026-12-25 |
 | [assembly-protocol](https://github.com/rtynbirf/assembly-protocol) | 3.0 | 5 | 143 | 2026-12-25 |
-| [kb](https://github.com/rtynbirf/kb) | 3.0 | 5 | 60 | 2026-12-25 |
-| [lex-naturae](https://github.com/rtynbirf/lex-naturae) | 2.8 | 11 | 307 | 2026-12-25 |
+| [rumu](https://github.com/rtynbirf/rumu) | 3.0 | 10 | 194 | 2026-12-25 |
 | [free-man](https://github.com/rtynbirf/free-man) | 2.8 | 11 | 139 | 2026-12-25 |
+| [kb](https://github.com/rtynbirf/kb) | 2.8 | 5 | 60 | 2026-12-25 |
+| [lex-naturae](https://github.com/rtynbirf/lex-naturae) | 2.8 | 11 | 307 | 2026-12-25 |
 | [door-zero](https://github.com/rtynbirf/door-zero) | 2.8 | 9 | 101 | 2026-12-25 |
 | [yazyk-skvoz-epohi](https://github.com/rtynbirf/yazyk-skvoz-epohi) | 2.8 | 7 | 205 | 2026-12-25 |
+| [lex-domus](https://github.com/rtynbirf/lex-domus) | 2.7 | 6 | 99 | 2026-12-25 |
 | [combain-v2](https://github.com/rtynbirf/combain-v2) | 2.7 | 4 | 34 | 2026-12-25 |
 | [domovoy-ritual](https://github.com/rtynbirf/domovoy-ritual) | 2.7 | 6 | 141 | 2026-12-25 |
 | [polymat-hive](https://github.com/rtynbirf/polymat-hive) | 2.7 | 11 | 157 | 2026-12-25 |
-| [lex-domus](https://github.com/rtynbirf/lex-domus) | 2.6 | 6 | 99 | 2026-12-25 |
-| [noosetka](https://github.com/rtynbirf/noosetka) | 2.5 | 6 | 141 | 2026-12-25 |
+| [meta](https://github.com/rtynbirf/meta) | 2.6 | 9 | 62 | 2026-12-25 |
+| [noosetka](https://github.com/rtynbirf/noosetka) | 2.6 | 6 | 141 | 2026-12-25 |
 | [dogovor](https://github.com/rtynbirf/dogovor) | 2.5 | 5 | 116 | 2026-12-25 |
-| [meta](https://github.com/rtynbirf/meta) | 2.5 | 9 | 62 | 2026-12-25 |
+| [factum](https://github.com/rtynbirf/factum) | 2.5 | 5 | 131 | 2026-12-25 |
 | [fond-host](https://github.com/rtynbirf/fond-host) | 2.5 | 6 | 95 | 2026-12-25 |
 | [singulyar-a0-audit](https://github.com/rtynbirf/singulyar-a0-audit) | 2.5 | 13 | 84 | 2026-12-25 |
 | [linguistic-code](https://github.com/rtynbirf/linguistic-code) | 2.5 | 5 | 76 | 2026-12-25 |
-| [factum](https://github.com/rtynbirf/factum) | 2.4 | 5 | 131 | 2026-12-25 |
 | [uace-polymat](https://github.com/rtynbirf/uace-polymat) | 2.3 | 8 | 108 | 2026-12-25 |
-| [repo-seed](https://github.com/rtynbirf/repo-seed) | 2.2 | 5 | 124 | 2026-12-25 |
+| [repo-seed](https://github.com/rtynbirf/repo-seed) | 2.3 | 5 | 124 | 2026-12-25 |
 | [relomat](https://github.com/rtynbirf/relomat) | 2.2 | 5 | 202 | 2026-12-25 |
 | [code](https://github.com/rtynbirf/code) | 2.1 | 5 | 48 | 2026-12-25 |
 | [meta-layer-kit](https://github.com/rtynbirf/meta-layer-kit) | 1.9 | 11 | 49 | 2026-12-25 |
-| [nemoy-svidetel](https://github.com/rtynbirf/nemoy-svidetel) | 1.8 | 8 | 150 | 2026-12-25 |
+| [nemoy-svidetel](https://github.com/rtynbirf/nemoy-svidetel) | 1.9 | 8 | 150 | 2026-12-25 |
 | [phoenix-engine](https://github.com/rtynbirf/phoenix-engine) | 1.8 | 8 | 174 | 2026-12-25 |
 | [disciplina-myshleniya](https://github.com/rtynbirf/disciplina-myshleniya) | 1.2 | 6 | 243 | 2026-12-25 |
 | [mirror-vault](https://github.com/rtynbirf/mirror-vault) | 0.7 | 6 | 167 | 2026-12-25 |
@@ -103,7 +103,7 @@
 
 ## Недоделки (авто-контроль)
 
-- **клининг:** FAT>1МБ: singulyar 1006МБ, genesis-v05 332МБ, polimat-hub 107МБ, index 72МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 40МБ, ruvson 21МБ, H-PE11-PHOENIX 21МБ, domovoy 19МБ, ekspozicii 16МБ, polimat-task174 15МБ, polymath-gen 14МБ, ekonomika 13МБ, red-thread-debt-audit 13МБ, revo 13МБ, lean-canon 12МБ, markitdown 12МБ, rtynbirf.github.io 12МБ, polymath-os 9МБ, uace-pml 9МБ, polymath-atlas 8МБ, uace 8МБ, neutral-browser 8МБ, commons 7МБ, domovoy-tweaker 7МБ, release-vault 7МБ, polymath-tools-atlas 7МБ, language-through-the-ages 7МБ, ruvson-lyrics 7МБ, .github 7МБ, repo-doctrine 7МБ, cell-swarm 7МБ, cell65-host 6МБ, ruvson-rse2 6МБ, runtime-protocol 6МБ, karaoke-dream 6МБ, global-video-platforms-registry 6МБ, polymath-atlas-v107 6МБ, cell-rs 6МБ, web-evolution-1991-2026 6МБ, os-forge 6МБ, nous 6МБ, github-doctrine 5МБ, rent-mechanism-q43 5МБ, inv-automat 5МБ, github-runbook 5МБ, polymath-multiagent 5МБ, singulyar-llm 5МБ, task-graph-propagator 5МБ, agryp 4МБ, windows-chronicle 4МБ, universal-agent 4МБ, invariant-manifest 4МБ, domovenok 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, hologram 4МБ, karta 4МБ, global-practice-atlas 4МБ, khozyain 4МБ, edinyy-svod 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, rumu 3МБ, assembly-protocol 3МБ, kb 3МБ, lex-naturae 3МБ, free-man 3МБ, door-zero 3МБ, yazyk-skvoz-epohi 3МБ, combain-v2 3МБ, domovoy-ritual 3МБ, polymat-hive 3МБ, lex-domus 3МБ, noosetka 3МБ, dogovor 3МБ, meta 2МБ, fond-host 2МБ, singulyar-a0-audit 2МБ, linguistic-code 2МБ, factum 2МБ, uace-polymat 2МБ, repo-seed 2МБ, relomat 2МБ, code 2МБ, meta-layer-kit 2МБ, nemoy-svidetel 2МБ, phoenix-engine 2МБ, disciplina-myshleniya 1МБ
+- **клининг:** FAT>1МБ: singulyar 1006МБ, genesis-v05 332МБ, polimat-hub 107МБ, index 72МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 40МБ, ruvson 21МБ, H-PE11-PHOENIX 21МБ, domovoy 19МБ, ekspozicii 15МБ, polimat-task174 15МБ, polymath-gen 14МБ, ekonomika 14МБ, red-thread-debt-audit 13МБ, revo 13МБ, lean-canon 12МБ, markitdown 12МБ, rtynbirf.github.io 12МБ, polymath-os 9МБ, uace-pml 9МБ, polymath-atlas 8МБ, neutral-browser 8МБ, uace 8МБ, domovoy-tweaker 7МБ, commons 7МБ, release-vault 7МБ, polymath-tools-atlas 7МБ, ruvson-lyrics 7МБ, language-through-the-ages 7МБ, .github 7МБ, cell-swarm 7МБ, repo-doctrine 7МБ, cell65-host 6МБ, ruvson-rse2 6МБ, runtime-protocol 6МБ, karaoke-dream 6МБ, global-video-platforms-registry 6МБ, polymath-atlas-v107 6МБ, cell-rs 6МБ, web-evolution-1991-2026 6МБ, os-forge 6МБ, nous 6МБ, github-doctrine 6МБ, rent-mechanism-q43 5МБ, inv-automat 5МБ, github-runbook 5МБ, polymath-multiagent 5МБ, singulyar-llm 5МБ, task-graph-propagator 5МБ, agryp 5МБ, windows-chronicle 4МБ, universal-agent 4МБ, invariant-manifest 4МБ, domovenok 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, hologram 4МБ, karta 4МБ, global-practice-atlas 4МБ, khozyain 4МБ, edinyy-svod 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, assembly-protocol 3МБ, rumu 3МБ, free-man 3МБ, kb 3МБ, lex-naturae 3МБ, door-zero 3МБ, yazyk-skvoz-epohi 3МБ, lex-domus 3МБ, combain-v2 3МБ, domovoy-ritual 3МБ, polymat-hive 3МБ, meta 3МБ, noosetka 3МБ, dogovor 3МБ, factum 3МБ, fond-host 2МБ, singulyar-a0-audit 2МБ, linguistic-code 2МБ, uace-polymat 2МБ, repo-seed 2МБ, relomat 2МБ, code 2МБ, meta-layer-kit 2МБ, nemoy-svidetel 2МБ, phoenix-engine 2МБ, disciplina-myshleniya 1МБ
 
 ## Архив (0)
 
