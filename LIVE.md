@@ -1,4 +1,4 @@
-# ⚡ LIVE · цифры = территории · пересчёт 26.12.2026 22:40 МСК · run 51998250071
+# ⚡ LIVE · цифры = территории · пересчёт 27.12.2026 02:31 МСК · run 52025067732
 
 | Метрика | Значение |
 |---|---|
@@ -10,18 +10,18 @@
 | Красные последние прогоны (default-ветки активных) | **10** |
 | Мембрана активных (непустые деревья) | **92/92** |
 
-**Вердикт:** ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); inv-automat×1 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем)
+**Вердикт:** ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем); inv-automat×1 (чужая живая волна — не трогаем)
 
 ## Красные (честные долги)
-- `singulyar` · Оракулы дома зелёные (sovereign check) = failure (2e9008bf) — чужая живая волна — не трогаем
-- `polimat-hub` · СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime = failure (e2ca2d1a) — чужая живая волна — не трогаем
-- `repo-doctrine` · wave6-t17-manifest-freshness = failure (a34e15b4) — чужая живая волна — не трогаем
-- `nous` · ci = failure (37913be4) — чужая живая волна — не трогаем
+- `repo-doctrine` · wave6-t17-manifest-freshness = failure (fb51112d) — чужая живая волна — не трогаем
+- `polimat-hub` · СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime = failure (e02e1daa) — чужая живая волна — не трогаем
+- `meta-layer-kit` · ci-gate = failure (4615c1dc) — чужая живая волна — не трогаем
+- `singulyar` · Оракулы дома зелёные (sovereign check) = failure (25007750) — чужая живая волна — не трогаем
+- `nous` · ci = failure (3105414b) — чужая живая волна — не трогаем
 - `mirror-vault` · Account Snapshot — Cloudflare R2 (morning) = failure (fdd11eba) — чужая живая волна — не трогаем
-- `mirror-vault` · Account Snapshot — Tigris (evening) = failure (dc9d5ce2) — чужая живая волна — не трогаем
-- `meta-layer-kit` · ci-gate = failure (f8445f26) — чужая живая волна — не трогаем
+- `mirror-vault` · Account Snapshot — Tigris (evening) = failure (8c103309) — чужая живая волна — не трогаем
+- `dogovor` · dogovor-guard = failure (b7318256) — чужая живая волна — не трогаем
+- `dogovor` · dom-avtomat = failure (b7318256) — чужая живая волна — не трогаем
 - `inv-automat` · СМОУК-СТРАЖ = failure (87a0bf08) — чужая живая волна — не трогаем
-- `dogovor` · dogovor-guard = failure (99b858e6) — чужая живая волна — не трогаем
-- `dogovor` · dom-avtomat = failure (99b858e6) — чужая живая волна — не трогаем
 
 _Генерация: `house-live` (крон 30 мин, stdlib). Файл переписывается целиком — история в `dosezor/live-ledger.jsonl` (.github)._
