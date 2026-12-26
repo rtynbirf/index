@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-26T04:42:06.663464+03:00",
- "run_id": "51878821665",
+ "generated": "2026-12-26T11:30:10.054744+03:00",
+ "run_id": "51921774507",
  "counts": {
   "repos_total": 92,
   "active": 92,
@@ -10,31 +10,18 @@
   "private": 0,
   "issues_open": 178,
   "issues_closed": 496,
-  "prs_open": 466
+  "prs_open": 465
  },
  "red": [
   {
-   "repo": "inv-automat",
+   "repo": "singulyar",
    "reds": [
     {
-     "workflow": "СМОУК-СТРАЖ",
+     "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
-     "sha": "be8ca516",
-     "id": 51786492238,
-     "created": "2026-12-25T12:39:46Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "repo-doctrine",
-   "reds": [
-    {
-     "workflow": "wave6-t17-manifest-freshness",
-     "conclusion": "failure",
-     "sha": "fff2dfc3",
-     "id": 51875717986,
-     "created": "2026-12-26T01:11:33Z"
+     "sha": "4f5e25d2",
+     "id": 51919748256,
+     "created": "2026-12-26T08:08:43Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -45,9 +32,22 @@
     {
      "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
      "conclusion": "failure",
-     "sha": "b9280658",
-     "id": 51851229930,
-     "created": "2026-12-25T21:33:47Z"
+     "sha": "e2b0963b",
+     "id": 51884999778,
+     "created": "2026-12-26T02:37:11Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "repo-doctrine",
+   "reds": [
+    {
+     "workflow": "wave6-t17-manifest-freshness",
+     "conclusion": "failure",
+     "sha": "e7280859",
+     "id": 51914498448,
+     "created": "2026-12-26T07:18:13Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -58,22 +58,9 @@
     {
      "workflow": "ci-gate",
      "conclusion": "failure",
-     "sha": "ed9393dc",
-     "id": 51875663061,
-     "created": "2026-12-26T01:11:04Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "singulyar",
-   "reds": [
-    {
-     "workflow": "Оракулы дома зелёные (sovereign check)",
-     "conclusion": "failure",
-     "sha": "c0b97c82",
-     "id": 51851435045,
-     "created": "2026-12-25T21:35:31Z"
+     "sha": "2ed89ebf",
+     "id": 51914447638,
+     "created": "2026-12-26T07:17:45Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -84,9 +71,9 @@
     {
      "workflow": "ci",
      "conclusion": "failure",
-     "sha": "9dfc44b6",
-     "id": 51875674751,
-     "created": "2026-12-26T01:11:10Z"
+     "sha": "2461d49d",
+     "id": 51914456828,
+     "created": "2026-12-26T07:17:50Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -117,16 +104,16 @@
     {
      "workflow": "dogovor-guard",
      "conclusion": "failure",
-     "sha": "d95005f7",
-     "id": 51874080692,
-     "created": "2026-12-26T00:56:52Z"
+     "sha": "316d1bd0",
+     "id": 51912664208,
+     "created": "2026-12-26T07:01:04Z"
     },
     {
      "workflow": "dom-avtomat",
      "conclusion": "failure",
-     "sha": "d95005f7",
-     "id": 51874080694,
-     "created": "2026-12-26T00:56:52Z"
+     "sha": "316d1bd0",
+     "id": 51912663893,
+     "created": "2026-12-26T07:01:04Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -134,5 +121,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: inv-automat×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем)"
 }
