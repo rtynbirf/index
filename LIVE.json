@@ -1,14 +1,14 @@
 {
  "schema": 1,
- "generated": "2026-12-26T11:30:10.054744+03:00",
- "run_id": "51921774507",
+ "generated": "2026-12-26T18:14:46.331718+03:00",
+ "run_id": "51966279699",
  "counts": {
   "repos_total": 92,
   "active": 92,
   "archived": 0,
   "public": 92,
   "private": 0,
-  "issues_open": 178,
+  "issues_open": 179,
   "issues_closed": 496,
   "prs_open": 465
  },
@@ -19,9 +19,62 @@
     {
      "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
-     "sha": "4f5e25d2",
-     "id": 51919748256,
-     "created": "2026-12-26T08:08:43Z"
+     "sha": "64c2787f",
+     "id": 51962827274,
+     "created": "2026-12-26T14:42:16Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "repo-doctrine",
+   "reds": [
+    {
+     "workflow": "pin-drift-watch",
+     "conclusion": "failure",
+     "sha": "86b3414a",
+     "id": 51944327816,
+     "created": "2026-12-26T11:57:46Z"
+    },
+    {
+     "workflow": "wave6-t17-manifest-freshness",
+     "conclusion": "failure",
+     "sha": "7b13e2f4",
+     "id": 51958846096,
+     "created": "2026-12-26T14:07:43Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "polymath-os",
+   "reds": [
+    {
+     "workflow": "СТРАЖ КРАСНЫХ · 0 молчащих (клетка A)",
+     "conclusion": "failure",
+     "sha": "e4b7e364",
+     "id": 51943563506,
+     "created": "2026-12-26T11:50:28Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "khozyain",
+   "reds": [
+    {
+     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
+     "conclusion": "failure",
+     "sha": "d9a79d02",
+     "id": 51943568464,
+     "created": "2026-12-26T11:50:31Z"
+    },
+    {
+     "workflow": "ХОЗЯИН · ночной обход дома",
+     "conclusion": "failure",
+     "sha": "c58a01b9",
+     "id": 51956618521,
+     "created": "2026-12-26T13:47:58Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -32,22 +85,9 @@
     {
      "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
      "conclusion": "failure",
-     "sha": "e2b0963b",
-     "id": 51884999778,
-     "created": "2026-12-26T02:37:11Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "repo-doctrine",
-   "reds": [
-    {
-     "workflow": "wave6-t17-manifest-freshness",
-     "conclusion": "failure",
-     "sha": "e7280859",
-     "id": 51914498448,
-     "created": "2026-12-26T07:18:13Z"
+     "sha": "e6c2aeef",
+     "id": 51925460325,
+     "created": "2026-12-26T09:02:38Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -58,9 +98,9 @@
     {
      "workflow": "ci-gate",
      "conclusion": "failure",
-     "sha": "2ed89ebf",
-     "id": 51914447638,
-     "created": "2026-12-26T07:17:45Z"
+     "sha": "306d85d9",
+     "id": 51958133999,
+     "created": "2026-12-26T14:01:35Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -71,9 +111,9 @@
     {
      "workflow": "ci",
      "conclusion": "failure",
-     "sha": "2461d49d",
-     "id": 51914456828,
-     "created": "2026-12-26T07:17:50Z"
+     "sha": "25dfb17b",
+     "id": 51958797554,
+     "created": "2026-12-26T14:07:18Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -84,9 +124,9 @@
     {
      "workflow": "Account Snapshot — Cloudflare R2 (morning)",
      "conclusion": "failure",
-     "sha": "d93e412f",
-     "id": 51771132205,
-     "created": "2026-12-25T10:33:01Z"
+     "sha": "fdd11eba",
+     "id": 51931482797,
+     "created": "2026-12-26T09:58:51Z"
     },
     {
      "workflow": "Account Snapshot — Tigris (evening)",
@@ -104,16 +144,29 @@
     {
      "workflow": "dogovor-guard",
      "conclusion": "failure",
-     "sha": "316d1bd0",
-     "id": 51912664208,
-     "created": "2026-12-26T07:01:04Z"
+     "sha": "2fba1166",
+     "id": 51958065755,
+     "created": "2026-12-26T14:01:02Z"
     },
     {
      "workflow": "dom-avtomat",
      "conclusion": "failure",
-     "sha": "316d1bd0",
-     "id": 51912663893,
-     "created": "2026-12-26T07:01:04Z"
+     "sha": "2fba1166",
+     "id": 51958065682,
+     "created": "2026-12-26T14:01:02Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "inv-automat",
+   "reds": [
+    {
+     "workflow": "СМОУК-СТРАЖ",
+     "conclusion": "failure",
+     "sha": "87a0bf08",
+     "id": 51944295802,
+     "created": "2026-12-26T11:57:27Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -121,5 +174,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×2 (чужая живая волна — не трогаем); polymath-os×1 (чужая живая волна — не трогаем); khozyain×2 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем); inv-automat×1 (чужая живая волна — не трогаем)"
 }
