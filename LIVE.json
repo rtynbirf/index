@@ -1,40 +1,164 @@
 {
  "schema": 1,
- "generated": "2026-12-27T05:50:44.586340+03:00",
- "run_id": "52046520768",
+ "generated": "2026-12-27T13:05:47.124214+03:00",
+ "run_id": "52091574837",
  "counts": {
-  "repos_total": 92,
-  "active": 92,
+  "repos_total": 93,
+  "active": 93,
   "archived": 0,
-  "public": 92,
+  "public": 93,
   "private": 0,
-  "issues_open": 179,
-  "issues_closed": 496,
+  "issues_open": 178,
+  "issues_closed": 497,
   "prs_open": 466
  },
  "red": [
+  {
+   "repo": "domovoy",
+   "reds": [
+    {
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "4923faf2",
+     "id": 52091982262,
+     "created": "2026-12-27T10:02:33Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "ekspozicii",
+   "reds": [
+    {
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "7940f96f",
+     "id": 52091572466,
+     "created": "2026-12-27T09:59:09Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "lean-canon",
+   "reds": [
+    {
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "46f3e7b1",
+     "id": 52091331849,
+     "created": "2026-12-27T09:56:53Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "inv-automat",
+   "reds": [
+    {
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "c4544b3f",
+     "id": 52091317869,
+     "created": "2026-12-27T09:56:45Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "github-doctrine",
+   "reds": [
+    {
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "3a1617aa",
+     "id": 52091750299,
+     "created": "2026-12-27T10:00:39Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "hologram",
+   "reds": [
+    {
+     "workflow": "ГОЛОГРАММА · целое из репо",
+     "conclusion": "cancelled",
+     "sha": "4c8243cc",
+     "id": 52088618486,
+     "created": "2026-12-27T09:32:21Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "assembly-protocol",
+   "reds": [
+    {
+     "workflow": "pasichnik",
+     "conclusion": "failure",
+     "sha": "7e9761b8",
+     "id": 52091263953,
+     "created": "2026-12-27T09:56:14Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "karaoke-dream",
+   "reds": [
+    {
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "06eb304b",
+     "id": 52091528131,
+     "created": "2026-12-27T09:58:44Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "POLYMATH-ATLAS-GESTALT-CANON",
+   "reds": [
+    {
+     "workflow": "ДОКУМЕНТАЦИЯ",
+     "conclusion": "cancelled",
+     "sha": "d66e7aa3",
+     "id": 52088579795,
+     "created": "2026-12-27T09:32:01Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "dogovor",
+   "reds": [
+    {
+     "workflow": "dogovor-guard",
+     "conclusion": "failure",
+     "sha": "7e5b9fe7",
+     "id": 52091283912,
+     "created": "2026-12-27T09:56:26Z"
+    },
+    {
+     "workflow": "dom-avtomat",
+     "conclusion": "failure",
+     "sha": "7e5b9fe7",
+     "id": 52091283834,
+     "created": "2026-12-27T09:56:26Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
   {
    "repo": "repo-doctrine",
    "reds": [
     {
      "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "e98b066f",
-     "id": 52045036930,
-     "created": "2026-12-27T02:33:47Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "polimat-hub",
-   "reds": [
-    {
-     "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
-     "conclusion": "failure",
-     "sha": "53e9f225",
-     "id": 52028355746,
-     "created": "2026-12-26T23:59:16Z"
+     "sha": "e0204141",
+     "id": 52088607113,
+     "created": "2026-12-27T09:32:15Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -45,35 +169,35 @@
     {
      "workflow": "ci-gate",
      "conclusion": "failure",
-     "sha": "096541c1",
-     "id": 52044988026,
-     "created": "2026-12-27T02:33:19Z"
+     "sha": "839b94b9",
+     "id": 52088595716,
+     "created": "2026-12-27T09:32:09Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "singulyar",
+   "repo": "polimat-hub",
    "reds": [
     {
-     "workflow": "Оракулы дома зелёные (sovereign check)",
+     "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
      "conclusion": "failure",
-     "sha": "c98a93a8",
-     "id": 52044867345,
-     "created": "2026-12-27T02:32:09Z"
+     "sha": "61362334",
+     "id": 52069001551,
+     "created": "2026-12-27T06:29:06Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "nous",
+   "repo": "noosetka",
    "reds": [
     {
-     "workflow": "ci",
-     "conclusion": "failure",
-     "sha": "a2cb29be",
-     "id": 52045000069,
-     "created": "2026-12-27T02:33:26Z"
+     "workflow": "pages build and deployment",
+     "conclusion": "cancelled",
+     "sha": "5d1d91da",
+     "id": 52092060389,
+     "created": "2026-12-27T10:03:14Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -99,27 +223,30 @@
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "dogovor",
+   "repo": "karta",
    "reds": [
     {
-     "workflow": "dogovor-guard",
+     "workflow": "СТОРОЖ (взаимный пульс)",
      "conclusion": "failure",
-     "sha": "a4aea3cb",
-     "id": 52043647420,
-     "created": "2026-12-27T02:20:41Z"
-    },
-    {
-     "workflow": "dom-avtomat",
-     "conclusion": "failure",
-     "sha": "a4aea3cb",
-     "id": 52043647476,
-     "created": "2026-12-27T02:20:41Z"
+     "sha": "eaa0ecef",
+     "id": 52084288865,
+     "created": "2026-12-27T08:54:10Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   }
  ],
- "membrane_holes": [],
+ "membrane_holes": [
+  {
+   "repo": "protochelovek",
+   "missing": [
+    "AGENTS.md",
+    "SECURITY.md",
+    "CODEOWNERS",
+    "LICENSE"
+   ]
+  }
+ ],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: domovoy×1 (чужая живая волна — не трогаем); ekspozicii×1 (чужая живая волна — не трогаем); lean-canon×1 (чужая живая волна — не трогаем); inv-automat×1 (чужая живая волна — не трогаем); github-doctrine×1 (чужая живая волна — не трогаем); hologram×1 (чужая живая волна — не трогаем); assembly-protocol×1 (чужая живая волна — не трогаем); karaoke-dream×1 (чужая живая волна — не трогаем); POLYMATH-ATLAS-GESTALT-CANON×1 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); noosetka×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); karta×1 (чужая живая волна — не трогаем)"
 }
