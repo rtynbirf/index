@@ -1,8 +1,8 @@
 {
  "hologram": 1,
- "root": "912eea69f15be7dd76f5946ffb2f32357b16962826951a26589238f6d5648f25",
- "n": 93,
- "storage": 88,
+ "root": "7df9630af50f1d6e01424d412778bc59ee9e241128768d0546c2699d2a032dfc",
+ "n": 94,
+ "storage": 89,
  "r": 3,
  "self": {
   "name": "index",
@@ -380,6 +380,10 @@
    "hash": "1d96419185ba27170bf599249e7bcaf3be74d2cfb7931f01adf0f9ff14eea3bc"
   },
   {
+   "name": "witness-protocol",
+   "hash": "9469efb2519ad7158c8ff9d0d568e785e9a874f979b7a35992b2b894e27408ee"
+  },
+  {
    "name": "yazyk-skvoz-epohi",
    "hash": "de0df46af273e6d90efb2731a14536ac56381bd3680d442fbe68512e93167bdd"
   }
@@ -389,6 +393,12 @@
    "name": "ekspozicii",
    "desc": "КНИГА ЭКСПОЗИЦИЙ",
    "lang": "HTML",
+   "cluster": ""
+  },
+  {
+   "name": "witness-protocol",
+   "desc": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА: claim → evidence {run_id, sha, http, sha256, такт} — открытый стандарт машинной приёмки роя. Спека v0.1 (witness/1) + JSON Schema + stdlib-верификатор. Честный красный лучше зе",
+   "lang": "Python",
    "cluster": ""
   }
  ]
