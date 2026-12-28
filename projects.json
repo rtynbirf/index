@@ -731,6 +731,14 @@
    "status": "ACTIVE",
    "size_kb": 2793,
    "description": "Язык сквозь эпохи · Дом-Автомат v21 — семиэпохальное эссе, построенное как детерминированный конечный автомат (DFA). Seven epochs × seven cyrillic fonts × three story layers, shipped as a finite automaton."
+  },
+  {
+   "id": "witness-protocol",
+   "repository": "rtynbirf/witness-protocol",
+   "ref": "187abb79dc883fe3e8d884b1984afbf6f1e85a00",
+   "status": "ACTIVE",
+   "description": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА: открытый стандарт машинной приёмки роя (claim → evidence; witness/1)",
+   "size_kb": 7268
   }
  ]
 }
