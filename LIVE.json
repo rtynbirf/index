@@ -1,92 +1,48 @@
 {
  "schema": 1,
- "generated": "2026-12-28T04:35:37.088225+03:00",
- "run_id": "52202965420",
+ "generated": "2026-12-28T12:38:53.104282+03:00",
+ "run_id": "52267563868",
  "counts": {
   "repos_total": 93,
   "active": 93,
   "archived": 0,
   "public": 93,
   "private": 0,
-  "issues_open": 181,
-  "issues_closed": 500,
-  "prs_open": 470
+  "issues_open": 182,
+  "issues_closed": 504,
+  "prs_open": 475
  },
  "red": [
-  {
-   "repo": "inv-automat",
-   "reds": [
-    {
-     "workflow": "СМОУК-СТРАЖ",
-     "conclusion": "failure",
-     "sha": "fb72c387",
-     "id": 52106244831,
-     "created": "2026-12-27T12:08:44Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "singulyar",
-   "reds": [
-    {
-     "workflow": "Оракулы дома зелёные (sovereign check)",
-     "conclusion": "failure",
-     "sha": "3b1d80c9",
-     "id": 52199281111,
-     "created": "2026-12-28T01:02:35Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "repo-doctrine",
-   "reds": [
-    {
-     "workflow": "wave6-t17-manifest-freshness",
-     "conclusion": "failure",
-     "sha": "3844fec5",
-     "id": 52198275479,
-     "created": "2026-12-28T00:54:17Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
   {
    "repo": "polimat-hub",
    "reds": [
     {
+     "workflow": ".github/workflows/master118-agent-worker.yml",
+     "conclusion": "failure",
+     "sha": "e80f025b",
+     "id": 52252751886,
+     "created": "2026-12-28T08:01:20Z"
+    },
+    {
+     "workflow": ".github/workflows/master118-independent-verifier.yml",
+     "conclusion": "failure",
+     "sha": "e80f025b",
+     "id": 52252753821,
+     "created": "2026-12-28T08:01:21Z"
+    },
+    {
      "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
      "conclusion": "failure",
-     "sha": "070a705a",
-     "id": 52193266059,
-     "created": "2026-12-28T00:13:12Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "meta-layer-kit",
-   "reds": [
+     "sha": "926c0ff4",
+     "id": 52256734835,
+     "created": "2026-12-28T08:27:32Z"
+    },
     {
-     "workflow": "ci-gate",
+     "workflow": "СМОУК-СТРАЖ",
      "conclusion": "failure",
-     "sha": "59bf846a",
-     "id": 52198214502,
-     "created": "2026-12-28T00:53:48Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "nous",
-   "reds": [
-    {
-     "workflow": "ci",
-     "conclusion": "failure",
-     "sha": "0c720fd9",
-     "id": 52198225959,
-     "created": "2026-12-28T00:53:54Z"
+     "sha": "e80f025b",
+     "id": 52252756078,
+     "created": "2026-12-28T08:01:21Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -94,6 +50,13 @@
   {
    "repo": "mirror-vault",
    "reds": [
+    {
+     "workflow": ".github/workflows/account-inventory.yml",
+     "conclusion": "failure",
+     "sha": "cf718e24",
+     "id": 52257484276,
+     "created": "2026-12-28T08:32:26Z"
+    },
     {
      "workflow": "Account Snapshot — Cloudflare R2 (morning)",
      "conclusion": "failure",
@@ -112,40 +75,20 @@
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "dogovor",
+   "repo": "inv-automat",
    "reds": [
     {
-     "workflow": "dogovor-guard",
+     "workflow": "СМОУК-СТРАЖ",
      "conclusion": "failure",
-     "sha": "25d17dc7",
-     "id": 52196527212,
-     "created": "2026-12-28T00:39:54Z"
-    },
-    {
-     "workflow": "dom-avtomat",
-     "conclusion": "failure",
-     "sha": "25d17dc7",
-     "id": 52196527356,
-     "created": "2026-12-28T00:39:55Z"
+     "sha": "fb72c387",
+     "id": 52106244831,
+     "created": "2026-12-27T12:08:44Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "assembly-protocol",
-   "reds": [
-    {
-     "workflow": "pasichnik",
-     "conclusion": "failure",
-     "sha": "30dfa37a",
-     "id": 52196507542,
-     "created": "2026-12-28T00:39:45Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: inv-automat×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); meta-layer-kit×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×2 (чужая живая волна — не трогаем); dogovor×2 (чужая живая волна — не трогаем); assembly-protocol×1 (чужая живая волна — не трогаем)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: polimat-hub×4 (чужая живая волна — не трогаем); mirror-vault×3 (чужая живая волна — не трогаем); inv-automat×1 (реран отправлен)"
 }
