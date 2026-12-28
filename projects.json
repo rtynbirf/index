@@ -735,9 +735,9 @@
   {
    "id": "witness-protocol",
    "repository": "rtynbirf/witness-protocol",
-   "ref": "07ce464ee5ae",
+   "ref": "e02388e2051a",
    "status": "ACTIVE",
-   "description": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА: witness/1 + внутренняя SHA-256 летопись приёмки; stdlib-only, без сетевых API",
+   "description": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА + конечный автомат жизненного цикла изменений: witness/1, SHA-256 ledger, FSM policy, stdlib-only",
    "size_kb": 165
   }
  ]
