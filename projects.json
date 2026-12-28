@@ -737,7 +737,7 @@
    "repository": "rtynbirf/witness-protocol",
    "ref": "07ce464ee5ae",
    "status": "ACTIVE",
-   "description": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА: открытый стандарт машинной приёмки роя (claim → evidence; witness/1)",
+   "description": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА: witness/1 + внутренняя SHA-256 летопись приёмки; stdlib-only, без сетевых API",
    "size_kb": 165
   }
  ]
