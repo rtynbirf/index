@@ -739,6 +739,22 @@
    "status": "ACTIVE",
    "description": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА: открытый стандарт машинной приёмки роя (claim → evidence; witness/1)",
    "size_kb": 108
+  },
+  {
+   "id": "pid-integrity",
+   "repository": "rtynbirf/pid-integrity",
+   "ref": "972d93ece5c8",
+   "status": "ACTIVE",
+   "size_kb": 318,
+   "description": "Закон Сохранения Целостности (PID — Process-Invariant Dynamics): канон ЗСЦ дословно + исполнимая верификация (Нётер flat/U(1) = ДЕРЖИТСЯ, Маделунг 4/4, CBF-демо) + ревизия второго исполнителя · тело дома rtynbirf"
+  },
+  {
+   "id": "protochelovek",
+   "repository": "rtynbirf/protochelovek",
+   "ref": "12fbc408a403",
+   "status": "ACTIVE",
+   "size_kb": 1165,
+   "description": "Проточеловек — корпус, синтез, аудит"
   }
  ]
 }
