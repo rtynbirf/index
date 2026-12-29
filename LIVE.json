@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-29T06:35:16.745949+03:00",
- "run_id": "52441807895",
+ "generated": "2026-12-29T15:15:07.803759+03:00",
+ "run_id": "52518038926",
  "counts": {
   "repos_total": 94,
   "active": 94,
@@ -10,25 +10,51 @@
   "private": 0,
   "issues_open": 184,
   "issues_closed": 504,
-  "prs_open": 482
+  "prs_open": 484
  },
  "red": [
+  {
+   "repo": "singulyar",
+   "reds": [
+    {
+     "workflow": "Оракулы дома зелёные (sovereign check)",
+     "conclusion": "failure",
+     "sha": "c98f1eb9",
+     "id": 52494987139,
+     "created": "2026-12-29T09:51:08Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "repo-doctrine",
+   "reds": [
+    {
+     "workflow": "wave6-t17-manifest-freshness",
+     "conclusion": "failure",
+     "sha": "54db1ca3",
+     "id": 52490259050,
+     "created": "2026-12-29T09:22:08Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
   {
    "repo": "polimat-hub",
    "reds": [
     {
      "workflow": ".github/workflows/master118-agent-worker.yml",
      "conclusion": "failure",
-     "sha": "7991005a",
-     "id": 52430451867,
-     "created": "2026-12-29T02:06:33Z"
+     "sha": "c6da88da",
+     "id": 52490182281,
+     "created": "2026-12-29T09:21:39Z"
     },
     {
      "workflow": ".github/workflows/master118-independent-verifier.yml",
      "conclusion": "failure",
-     "sha": "7991005a",
-     "id": 52430450509,
-     "created": "2026-12-29T02:06:32Z"
+     "sha": "c6da88da",
+     "id": 52490184009,
+     "created": "2026-12-29T09:21:40Z"
     },
     {
      "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
@@ -40,51 +66,25 @@
     {
      "workflow": "СМОУК-СТРАЖ",
      "conclusion": "failure",
-     "sha": "7991005a",
-     "id": 52430453561,
-     "created": "2026-12-29T02:06:34Z"
+     "sha": "c6da88da",
+     "id": 52490186106,
+     "created": "2026-12-29T09:21:41Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   },
   {
-   "repo": "polymat-hive",
+   "repo": "assembly-protocol",
    "reds": [
     {
-     "workflow": "github_actions in /. - Update #1832607291",
+     "workflow": "pasichnik",
      "conclusion": "failure",
-     "sha": "5694dbd1",
-     "id": 52436553911,
-     "created": "2026-12-29T02:53:13Z"
+     "sha": "95740c66",
+     "id": 52487604194,
+     "created": "2026-12-29T09:05:46Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "singulyar",
-   "reds": [
-    {
-     "workflow": "Оракулы дома зелёные (sovereign check)",
-     "conclusion": "failure",
-     "sha": "25254dd9",
-     "id": 52432423984,
-     "created": "2026-12-29T02:21:34Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "repo-doctrine",
-   "reds": [
-    {
-     "workflow": "wave6-t17-manifest-freshness",
-     "conclusion": "failure",
-     "sha": "5dbfbba1",
-     "id": 52430501966,
-     "created": "2026-12-29T02:06:56Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
    "repo": "nous",
@@ -92,12 +92,12 @@
     {
      "workflow": "ci",
      "conclusion": "failure",
-     "sha": "883a8336",
-     "id": 52430437522,
-     "created": "2026-12-29T02:06:27Z"
+     "sha": "d70ae3d1",
+     "id": 52490161751,
+     "created": "2026-12-29T09:21:32Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
    "repo": "mirror-vault",
@@ -105,16 +105,16 @@
     {
      "workflow": ".github/workflows/account-inventory.yml",
      "conclusion": "failure",
-     "sha": "a307af4a",
-     "id": 52430423914,
-     "created": "2026-12-29T02:06:21Z"
+     "sha": "b746414d",
+     "id": 52490141337,
+     "created": "2026-12-29T09:21:25Z"
     },
     {
      "workflow": "Account Snapshot — Cloudflare R2 (morning)",
      "conclusion": "failure",
-     "sha": "dc79b6ac",
-     "id": 52285724567,
-     "created": "2026-12-28T11:29:56Z"
+     "sha": "b746414d",
+     "id": 52505939909,
+     "created": "2026-12-29T10:58:26Z"
     },
     {
      "workflow": "Account Snapshot — Tigris (evening)",
@@ -124,23 +124,10 @@
      "created": "2026-12-29T00:11:08Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "inv-automat",
-   "reds": [
-    {
-     "workflow": "СМОУК-СТРАЖ",
-     "conclusion": "failure",
-     "sha": "92a7389e",
-     "id": 52319591221,
-     "created": "2026-12-28T14:52:27Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "долг"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: polimat-hub×4 (чужая живая волна — не трогаем); polymat-hive×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем); mirror-vault×3 (чужая живая волна — не трогаем); inv-automat×1 (чужая живая волна — не трогаем)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: singulyar×1 (реран отправлен); repo-doctrine×1 (реран отправлен); polimat-hub×4 (долг); assembly-protocol×1 (реран отправлен); nous×1 (реран отправлен); mirror-vault×3 (долг)"
 }
