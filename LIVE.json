@@ -1,30 +1,56 @@
 {
  "schema": 1,
- "generated": "2026-12-23T04:14:08.024558+03:00",
- "run_id": "51215767415",
+ "generated": "2026-12-30T11:36:00.426912+03:00",
+ "run_id": "52712623261",
  "counts": {
-  "repos_total": 92,
-  "active": 92,
+  "repos_total": 95,
+  "active": 95,
   "archived": 0,
-  "public": 92,
+  "public": 95,
   "private": 0,
-  "issues_open": 178,
-  "issues_closed": 496,
-  "prs_open": 445
+  "issues_open": 185,
+  "issues_closed": 504,
+  "prs_open": 460
  },
  "red": [
   {
-   "repo": "repo-doctrine",
+   "repo": "karta",
    "reds": [
     {
-     "workflow": "wave6-t17-manifest-freshness",
+     "workflow": "СТОРОЖ (взаимный пульс)",
      "conclusion": "failure",
-     "sha": "ef747c98",
-     "id": 51214014768,
-     "created": "2026-12-23T01:00:43Z"
+     "sha": "3efe5f58",
+     "id": 52707344100,
+     "created": "2026-12-30T07:57:35Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": "inv-automat",
+   "reds": [
+    {
+     "workflow": "СМОУК-СТРАЖ",
+     "conclusion": "failure",
+     "sha": "1b96c866",
+     "id": 52536150528,
+     "created": "2026-12-29T13:59:23Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
+  {
+   "repo": ".github",
+   "reds": [
+    {
+     "workflow": "ГОЛОГРАММА-ГЕНЕРАТОР · осколки рождаются в доме",
+     "conclusion": "failure",
+     "sha": "3ec7299d",
+     "id": 52673269765,
+     "created": "2026-12-30T03:43:39Z"
+    }
+   ],
+   "state": "реран отправлен"
   },
   {
    "repo": "singulyar",
@@ -32,22 +58,9 @@
     {
      "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
-     "sha": "7f7a19d5",
-     "id": 51186194466,
-     "created": "2026-12-22T22:26:34Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "karta",
-   "reds": [
-    {
-     "workflow": "СТОРОЖ (взаимный пульс)",
-     "conclusion": "failure",
-     "sha": "cb61cdfc",
-     "id": 51181190047,
-     "created": "2026-12-22T22:01:43Z"
+     "sha": "0f3c0a29",
+     "id": 52671367207,
+     "created": "2026-12-30T03:29:44Z"
     }
    ],
    "state": "реран отправлен"
@@ -56,11 +69,52 @@
    "repo": "polimat-hub",
    "reds": [
     {
+     "workflow": ".github/workflows/master118-agent-worker.yml",
+     "conclusion": "failure",
+     "sha": "6492a0e1",
+     "id": 52637635550,
+     "created": "2026-12-29T23:32:54Z"
+    },
+    {
+     "workflow": ".github/workflows/master118-independent-verifier.yml",
+     "conclusion": "failure",
+     "sha": "6492a0e1",
+     "id": 52637637307,
+     "created": "2026-12-29T23:32:55Z"
+    },
+    {
      "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
      "conclusion": "failure",
-     "sha": "c54b2807",
-     "id": 51176779969,
-     "created": "2026-12-22T21:39:44Z"
+     "sha": "dfcd721f",
+     "id": 52667097828,
+     "created": "2026-12-30T02:58:27Z"
+    },
+    {
+     "workflow": "СМОУК-СТРАЖ",
+     "conclusion": "failure",
+     "sha": "6492a0e1",
+     "id": 52637639157,
+     "created": "2026-12-29T23:32:56Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "index",
+   "reds": [
+    {
+     "workflow": "metrics — живой реестр аккаунта",
+     "conclusion": "failure",
+     "sha": "f7cfa2f7",
+     "id": 52705132274,
+     "created": "2026-12-30T07:41:53Z"
+    },
+    {
+     "workflow": "notify-sweeper — КА уведомлений (инбокс держится на нуле)",
+     "conclusion": "failure",
+     "sha": "f7cfa2f7",
+     "id": 52698389770,
+     "created": "2026-12-30T06:53:56Z"
     }
    ],
    "state": "реран отправлен"
@@ -71,22 +125,55 @@
     {
      "workflow": "ГОЛОГРАММА · целое из репо",
      "conclusion": "failure",
-     "sha": "1bd9f3bb",
-     "id": 51167841255,
-     "created": "2026-12-22T20:56:48Z"
+     "sha": "9e370829",
+     "id": 52637670308,
+     "created": "2026-12-29T23:33:07Z"
     }
    ],
    "state": "реран отправлен"
   },
   {
-   "repo": "meta-layer-kit",
+   "repo": "repo-doctrine",
    "reds": [
     {
-     "workflow": "ci-gate",
+     "workflow": "wave6-t17-manifest-freshness",
      "conclusion": "failure",
-     "sha": "70c0f1a8",
-     "id": 51167820602,
-     "created": "2026-12-22T20:56:43Z"
+     "sha": "55d7264d",
+     "id": 52637648716,
+     "created": "2026-12-29T23:33:00Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "polymath-os",
+   "reds": [
+    {
+     "workflow": "npm_and_yarn in /. for minimatch - Update #1836034256",
+     "conclusion": "failure",
+     "sha": "66c69f50",
+     "id": 52668952510,
+     "created": "2026-12-30T03:11:57Z"
+    },
+    {
+     "workflow": "СТРАЖ КРАСНЫХ · 0 молчащих (клетка A)",
+     "conclusion": "failure",
+     "sha": "c3a56c11",
+     "id": 52534493256,
+     "created": "2026-12-29T13:49:48Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "github-runbook",
+   "reds": [
+    {
+     "workflow": "GENESIS Governor — read-only fleet audit",
+     "conclusion": "failure",
+     "sha": "a418e79d",
+     "id": 52698196464,
+     "created": "2026-12-30T06:52:31Z"
     }
    ],
    "state": "реран отправлен"
@@ -95,24 +182,24 @@
    "repo": "domovenok",
    "reds": [
     {
-     "workflow": "npm_and_yarn in /. - Update #1813177261",
+     "workflow": "npm_and_yarn in /. - Update #1834105036",
      "conclusion": "failure",
-     "sha": "0f054459",
-     "id": 51104251771,
-     "created": "2026-12-22T16:04:37Z"
+     "sha": "715e3454",
+     "id": 52559376902,
+     "created": "2026-12-29T16:04:30Z"
     }
    ],
    "state": "долг"
   },
   {
-   "repo": "inv-automat",
+   "repo": "assembly-protocol",
    "reds": [
     {
-     "workflow": "СМОУК-СТРАЖ",
+     "workflow": "pasichnik",
      "conclusion": "failure",
-     "sha": "f457a0e6",
-     "id": 51063571244,
-     "created": "2026-12-22T12:59:17Z"
+     "sha": "80efefb3",
+     "id": 52637600286,
+     "created": "2026-12-29T23:32:41Z"
     }
    ],
    "state": "реран отправлен"
@@ -121,25 +208,38 @@
    "repo": "mirror-vault",
    "reds": [
     {
+     "workflow": ".github/workflows/account-inventory.yml",
+     "conclusion": "failure",
+     "sha": "fbf4dd34",
+     "id": 52637629812,
+     "created": "2026-12-29T23:32:52Z"
+    },
+    {
      "workflow": "Account Snapshot — Cloudflare R2 (morning)",
      "conclusion": "failure",
-     "sha": "8a29fee7",
-     "id": 51031362718,
-     "created": "2026-12-22T10:14:14Z"
+     "sha": "b746414d",
+     "id": 52505939909,
+     "created": "2026-12-29T10:58:26Z"
     },
     {
      "workflow": "Account Snapshot — Tigris (evening)",
      "conclusion": "failure",
-     "sha": "4609c39a",
-     "id": 51166718807,
-     "created": "2026-12-22T20:51:19Z"
-    },
+     "sha": "08aefad9",
+     "id": 52621229384,
+     "created": "2026-12-29T21:49:57Z"
+    }
+   ],
+   "state": "долг"
+  },
+  {
+   "repo": "genesis-v05",
+   "reds": [
     {
-     "workflow": "коммуникатор (месячная пересборка капсулы)",
+     "workflow": "pentad",
      "conclusion": "failure",
-     "sha": "a8383595",
-     "id": 50749959618,
-     "created": "2026-12-21T07:17:38Z"
+     "sha": "5d2fad0c",
+     "id": 52598476198,
+     "created": "2026-12-29T19:38:53Z"
     }
    ],
    "state": "реран отправлен"
@@ -147,5 +247,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (чужая живая волна — не трогаем); singulyar×1 (чужая живая волна — не трогаем); karta×1 (реран отправлен); polimat-hub×1 (реран отправлен); hologram×1 (реран отправлен); meta-layer-kit×1 (реран отправлен); domovenok×1 (долг); inv-automat×1 (реран отправлен); mirror-vault×3 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: karta×1 (чужая живая волна — не трогаем); inv-automat×1 (чужая живая волна — не трогаем); .github×1 (реран отправлен); singulyar×1 (реран отправлен); polimat-hub×4 (долг); index×2 (реран отправлен); hologram×1 (реран отправлен); repo-doctrine×1 (реран отправлен); polymath-os×2 (долг); github-runbook×1 (реран отправлен); domovenok×1 (долг); assembly-protocol×1 (реран отправлен); mirror-vault×3 (долг); genesis-v05×1 (реран отправлен)"
 }
