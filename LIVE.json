@@ -1,27 +1,27 @@
 {
  "schema": 1,
- "generated": "2026-12-30T19:57:14.846269+03:00",
- "run_id": "52796500067",
+ "generated": "2026-12-31T01:45:13.516776+03:00",
+ "run_id": "52855311348",
  "counts": {
   "repos_total": 95,
   "active": 95,
   "archived": 0,
   "public": 95,
   "private": 0,
-  "issues_open": 172,
-  "issues_closed": 523,
-  "prs_open": 207
+  "issues_open": 173,
+  "issues_closed": 524,
+  "prs_open": 173
  },
  "red": [
   {
-   "repo": "polymat-hive",
+   "repo": "karta",
    "reds": [
     {
-     "workflow": "github_actions in /. - Update #1837841225",
+     "workflow": "СТОРОЖ (взаимный пульс)",
      "conclusion": "failure",
-     "sha": "b5c81c2e",
-     "id": 52763801275,
-     "created": "2026-12-30T13:51:55Z"
+     "sha": "f7a64872",
+     "id": 52850211856,
+     "created": "2026-12-30T22:10:07Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -30,80 +30,34 @@
    "repo": "polimat-hub",
    "reds": [
     {
-     "workflow": ".github/workflows/master118-agent-worker.yml",
+     "workflow": "master118-agent-worker",
      "conclusion": "failure",
-     "sha": "e3e09b12",
-     "id": 52769245741,
-     "created": "2026-12-30T14:23:27Z"
+     "sha": "e2454ca7",
+     "id": 52838735860,
+     "created": "2026-12-30T20:58:59Z"
     },
     {
-     "workflow": ".github/workflows/master118-independent-verifier.yml",
+     "workflow": "СВЯЗЬ-СТРАЖ — страж связи производитель→приложение→runtime",
      "conclusion": "failure",
-     "sha": "e3e09b12",
-     "id": 52769243630,
-     "created": "2026-12-30T14:23:27Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "karta",
-   "reds": [
-    {
-     "workflow": "СТОРОЖ (взаимный пульс)",
-     "conclusion": "failure",
-     "sha": "abac3cdf",
-     "id": 52788827730,
-     "created": "2026-12-30T16:12:12Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "index",
-   "reds": [
-    {
-     "workflow": "metrics — живой реестр аккаунта",
-     "conclusion": "failure",
-     "sha": "bb0f09c4",
-     "id": 52785121466,
-     "created": "2026-12-30T15:51:46Z"
+     "sha": "11b49628",
+     "id": 52827673742,
+     "created": "2026-12-30T19:52:26Z"
     }
    ],
    "state": "реран отправлен"
   },
   {
-   "repo": "khozyain-mirror",
+   "repo": "rtynbirf.github.io",
    "reds": [
     {
-     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
+     "workflow": "Deploy корневого сайта",
      "conclusion": "failure",
-     "sha": "07936d90",
-     "id": 52755388684,
-     "created": "2026-12-30T13:01:45Z"
-    },
-    {
-     "workflow": "ХОЗЯИН · ночной обход дома",
-     "conclusion": "failure",
-     "sha": "6e3cca62",
-     "id": 52773066634,
-     "created": "2026-12-30T14:45:03Z"
+     "sha": "ca3e7281",
+     "id": 52827460075,
+     "created": "2026-12-30T19:51:11Z"
     }
    ],
    "state": "реран отправлен"
-  },
-  {
-   "repo": "domovenok",
-   "reds": [
-    {
-     "workflow": "npm_and_yarn in /. - Update #1834105036",
-     "conclusion": "failure",
-     "sha": "715e3454",
-     "id": 52559376902,
-     "created": "2026-12-29T16:04:30Z"
-    }
-   ],
-   "state": "долг"
   },
   {
    "repo": "singulyar",
@@ -112,21 +66,8 @@
      "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
      "sha": "a479d9ef",
-     "id": 52775082858,
-     "created": "2026-12-30T14:56:28Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "nous",
-   "reds": [
-    {
-     "workflow": "ci",
-     "conclusion": "failure",
-     "sha": "cd2287f3",
-     "id": 52769222615,
-     "created": "2026-12-30T14:23:20Z"
+     "id": 52814697177,
+     "created": "2026-12-30T18:36:59Z"
     }
    ],
    "state": "реран отправлен"
@@ -137,9 +78,9 @@
     {
      "workflow": ".github/workflows/account-inventory.yml",
      "conclusion": "failure",
-     "sha": "e4ab4ff2",
-     "id": 52769197228,
-     "created": "2026-12-30T14:23:11Z"
+     "sha": "e895a7fd",
+     "id": 52827355895,
+     "created": "2026-12-30T19:50:35Z"
     },
     {
      "workflow": "Account Snapshot — Cloudflare R2 (morning)",
@@ -151,12 +92,32 @@
     {
      "workflow": "Account Snapshot — Tigris (evening)",
      "conclusion": "failure",
-     "sha": "08aefad9",
-     "id": 52621229384,
-     "created": "2026-12-29T21:49:57Z"
+     "sha": "e895a7fd",
+     "id": 52842537260,
+     "created": "2026-12-30T21:21:53Z"
     }
    ],
    "state": "долг"
+  },
+  {
+   "repo": "index",
+   "reds": [
+    {
+     "workflow": "metrics — живой реестр аккаунта",
+     "conclusion": "failure",
+     "sha": "0d9719b0",
+     "id": 52847466519,
+     "created": "2026-12-30T21:52:38Z"
+    },
+    {
+     "workflow": "notify-sweeper — КА уведомлений (инбокс держится на нуле)",
+     "conclusion": "failure",
+     "sha": "d4c99add",
+     "id": 52826491200,
+     "created": "2026-12-30T19:45:27Z"
+    }
+   ],
+   "state": "реран отправлен"
   },
   {
    "repo": "inv-automat",
@@ -174,5 +135,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: polymat-hive×1 (чужая живая волна — не трогаем); polimat-hub×2 (чужая живая волна — не трогаем); karta×1 (чужая живая волна — не трогаем); index×1 (реран отправлен); khozyain-mirror×2 (реран отправлен); domovenok×1 (долг); singulyar×1 (реран отправлен); nous×1 (реран отправлен); mirror-vault×3 (долг); inv-automat×1 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: karta×1 (чужая живая волна — не трогаем); polimat-hub×2 (реран отправлен); rtynbirf.github.io×1 (реран отправлен); singulyar×1 (реран отправлен); mirror-vault×3 (долг); index×2 (реран отправлен); inv-automat×1 (реран отправлен)"
 }
