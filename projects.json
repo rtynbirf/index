@@ -7,9 +7,9 @@
   {
    "id": ".github",
    "repository": "rtynbirf/.github",
-   "ref": "ed648ee02eac",
+   "ref": "1ee75a23c283",
    "status": "ACTIVE",
-   "size_kb": 7392,
+   "size_kb": 7447,
    "description": "инженерный хаб аккаунта rtynbirf: законы, протоколы, раунды"
   },
   {
@@ -159,9 +159,9 @@
   {
    "id": "factum",
    "repository": "rtynbirf/factum",
-   "ref": "fbaa3ae6a9e3",
+   "ref": "529d1ddae926",
    "status": "ACTIVE",
-   "size_kb": 2917,
+   "size_kb": 2612,
    "description": "ФАКТУМ (FACTUM) — сердце улья: ФСМ-автомат делает факты (fact = bytes). Emergent core v1.0: SKI/BCI/chem + сердцебиение каждые 6 ч."
   },
   {
@@ -239,17 +239,17 @@
   {
    "id": "index",
    "repository": "rtynbirf/index",
-   "ref": "23ecc4549f2c",
+   "ref": "f7cfa2f7f328",
    "status": "ACTIVE",
-   "size_kb": 73988,
+   "size_kb": 74019,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса"
   },
   {
    "id": "inv-automat",
    "repository": "rtynbirf/inv-automat",
-   "ref": "3b228f06f3d9",
+   "ref": "4befa6c4501f",
    "status": "ACTIVE",
-   "size_kb": 5683,
+   "size_kb": 5715,
    "description": "КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой GitHub API → claims-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор"
   },
   {
@@ -271,9 +271,9 @@
   {
    "id": "karta",
    "repository": "rtynbirf/karta",
-   "ref": "6f3c922a7e7f",
+   "ref": "89ff2b6b5b4a",
    "status": "ACTIVE",
-   "size_kb": 4053,
+   "size_kb": 4091,
    "description": "КАРТА ВСЕЛЕННОЙ rtynbirf: генерируется из живых данных API, ни одного выдуманного числа. СВЕРКА = CRITIC: расхождение карты с территорией ловится, а не прячется. Ритуалы: СВЕРКА / ВЫЖИВАНИЕ / НОЧЬ-БЕЗ-СЕТИ."
   },
   {
@@ -391,9 +391,9 @@
   {
    "id": "noosetka",
    "repository": "rtynbirf/noosetka",
-   "ref": "bf0bd0197e3a",
+   "ref": "3633af09dece",
    "status": "ACTIVE",
-   "size_kb": 2658,
+   "size_kb": 2672,
    "description": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render"
   },
   {
@@ -423,9 +423,9 @@
   {
    "id": "polimat-hub",
    "repository": "rtynbirf/polimat-hub",
-   "ref": "dfcd721fcae9",
+   "ref": "45ab0c87a78b",
    "status": "ACTIVE",
-   "size_kb": 110144,
+   "size_kb": 110154,
    "description": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты."
   },
   {
@@ -575,9 +575,9 @@
   {
    "id": "rtynbirf",
    "repository": "rtynbirf/rtynbirf",
-   "ref": "5dbca66f0566",
+   "ref": "1c84e274fc67",
    "status": "ACTIVE",
-   "size_kb": 41138,
+   "size_kb": 41167,
    "description": "ЧЕЛОВЕК=АККАУНТ=PID1 · ПОЛИМАТ=МУЛЬТИАГЕНТ · живая кузня: рой агентов, офлайн-вселенная, ни одного стороннего виджета"
   },
   {
@@ -633,7 +633,7 @@
    "repository": "rtynbirf/singulyar",
    "ref": "0f3c0a29666b",
    "status": "ACTIVE",
-   "size_kb": 1033902,
+   "size_kb": 1033903,
    "description": "СИНГУЛЯР — офлайн-вселенная караоке RUVSON: 68 песен · 197 языков (цель 200) · ОРКЕСТРАТОР ·15 · хаб + 52 двери · PWA (офлайн, без слежки)"
   },
   {
@@ -735,10 +735,10 @@
   {
    "id": "witness-protocol",
    "repository": "rtynbirf/witness-protocol",
-   "ref": "71231af15027",
+   "ref": "41a58a36c35d",
    "status": "ACTIVE",
    "description": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА + конечный автомат жизненного цикла изменений: witness/1, SHA-256 ledger, FSM policy, stdlib-only",
-   "size_kb": 546
+   "size_kb": 559
   }
  ]
 }
