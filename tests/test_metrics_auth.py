@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
 """Credential fallback tests for the hourly account metrics publisher."""
+import sys
 import unittest
 import urllib.error
+from pathlib import Path
 from unittest.mock import patch
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import metrics
 
 
