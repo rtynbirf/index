@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "owner": "rtynbirf",
- "measured": "2026-12-31 16:36 UTC",
+ "measured": "2026-12-31 18:29 UTC",
  "total_repos": 95,
  "live": 95,
  "archived": 0,
- "total_kb": 2244453,
+ "total_kb": 2244717,
  "todo": [
   {
    "kind": "детелинг",
@@ -13,7 +13,7 @@
   },
   {
    "kind": "клининг",
-   "what": "FAT>1МБ: singulyar 1010МБ, genesis-v05 332МБ, polimat-hub 107МБ, index 72МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 40МБ, ruvson 21МБ, domovoy 19МБ, H-PE11-PHOENIX 17МБ, ekspozicii 16МБ, polimat-task174 15МБ, polymath-gen 14МБ, ekonomika 14МБ, red-thread-debt-audit 14МБ, revo 13МБ, lean-canon 12МБ, rtynbirf.github.io 12МБ, markitdown 12МБ, polymath-os 10МБ, uace-pml 9МБ, polymath-atlas 8МБ, uace 8МБ, neutral-browser 8МБ, .github 7МБ, commons 7МБ, polymath-tools-atlas 7МБ, release-vault 7МБ, language-through-the-ages 7МБ, domovoy-tweaker 7МБ, cell-swarm 7МБ, ruvson-lyrics 7МБ, cell65-host 7МБ, repo-doctrine 6МБ, ruvson-rse2 6МБ, karaoke-dream 6МБ, runtime-protocol 6МБ, inv-automat 6МБ, global-video-platforms-registry 6МБ, polymath-atlas-v107 6МБ, web-evolution-1991-2026 6МБ, os-forge 6МБ, cell-rs 6МБ, github-runbook 6МБ, nous 6МБ, github-doctrine 5МБ, polymath-multiagent 5МБ, rent-mechanism-q43 5МБ, singulyar-llm 5МБ, task-graph-propagator 5МБ, agryp 4МБ, windows-chronicle 4МБ, universal-agent 4МБ, invariant-manifest 4МБ, lex-domus 4МБ, edinyy-svod 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, domovenok 4МБ, hologram 4МБ, kb 4МБ, khozyain-mirror 4МБ, karta 4МБ, khozyain 4МБ, global-practice-atlas 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, assembly-protocol 3МБ, rumu 3МБ, combain-v2 3МБ, free-man 3МБ, lex-naturae 3МБ, door-zero 3МБ, yazyk-skvoz-epohi 3МБ, factum 3МБ, domovoy-ritual 3МБ, meta 3МБ, polymat-hive 3МБ, dogovor 3МБ, fond-host 3МБ, singulyar-a0-audit 3МБ, linguistic-code 3МБ, noosetka 3МБ, repo-seed 2МБ, uace-polymat 2МБ, relomat 2МБ, code 2МБ, nemoy-svidetel 2МБ, phoenix-engine 2МБ, meta-layer-kit 2МБ, disciplina-myshleniya 1МБ, protochelovek 1МБ"
+   "what": "FAT>1МБ: singulyar 1010МБ, genesis-v05 332МБ, polimat-hub 107МБ, index 72МБ, voice-atlas-llm 69МБ, polymath-core 54МБ, rtynbirf 40МБ, ruvson 21МБ, domovoy 19МБ, H-PE11-PHOENIX 17МБ, ekspozicii 16МБ, polimat-task174 15МБ, polymath-gen 14МБ, ekonomika 14МБ, red-thread-debt-audit 14МБ, revo 13МБ, lean-canon 12МБ, rtynbirf.github.io 12МБ, markitdown 12МБ, polymath-os 10МБ, uace-pml 9МБ, polymath-atlas 8МБ, uace 8МБ, neutral-browser 8МБ, .github 7МБ, commons 7МБ, polymath-tools-atlas 7МБ, release-vault 7МБ, language-through-the-ages 7МБ, domovoy-tweaker 7МБ, ruvson-lyrics 7МБ, cell-swarm 7МБ, cell65-host 7МБ, repo-doctrine 6МБ, ruvson-rse2 6МБ, karaoke-dream 6МБ, runtime-protocol 6МБ, inv-automat 6МБ, global-video-platforms-registry 6МБ, polymath-atlas-v107 6МБ, web-evolution-1991-2026 6МБ, github-runbook 6МБ, os-forge 6МБ, cell-rs 6МБ, nous 6МБ, github-doctrine 5МБ, polymath-multiagent 5МБ, rent-mechanism-q43 5МБ, singulyar-llm 5МБ, task-graph-propagator 5МБ, agryp 4МБ, windows-chronicle 4МБ, universal-agent 4МБ, invariant-manifest 4МБ, lex-domus 4МБ, edinyy-svod 4МБ, POLYMATH-ATLAS-GESTALT-CANON 4МБ, domovenok 4МБ, hologram 4МБ, kb 4МБ, khozyain-mirror 4МБ, karta 4МБ, khozyain 4МБ, global-practice-atlas 3МБ, lfs-core 3МБ, polymath-stckg-core 3МБ, assembly-protocol 3МБ, rumu 3МБ, combain-v2 3МБ, free-man 3МБ, lex-naturae 3МБ, door-zero 3МБ, yazyk-skvoz-epohi 3МБ, factum 3МБ, domovoy-ritual 3МБ, meta 3МБ, polymat-hive 3МБ, dogovor 3МБ, fond-host 3МБ, singulyar-a0-audit 3МБ, linguistic-code 3МБ, noosetka 3МБ, repo-seed 2МБ, uace-polymat 2МБ, relomat 2МБ, code 2МБ, nemoy-svidetel 2МБ, phoenix-engine 2МБ, meta-layer-kit 2МБ, disciplina-myshleniya 1МБ, protochelovek 1МБ"
   }
  ],
  "repos": [
@@ -34,7 +34,7 @@
   },
   {
    "name": "genesis-v05",
-   "size_kb": 339499,
+   "size_kb": 339534,
    "archived": false,
    "fork": false,
    "description": "GENESIS v0.5: Operator Genesis + неподвижная точка x*=T(x*) — метаоператор M, Ψ-эмерджентность, Reconcile, свидетель W; 31 тест; CI eженедельно",
@@ -71,7 +71,7 @@
   },
   {
    "name": "index",
-   "size_kb": 74206,
+   "size_kb": 74235,
    "archived": false,
    "fork": false,
    "description": "SSOT-хаб: реестр проектов, проверенные SHA, конституция веса",
@@ -489,6 +489,22 @@
    "pushed_at": "2026-12-31"
   },
   {
+   "name": "ruvson-lyrics",
+   "size_kb": 7054,
+   "archived": false,
+   "fork": false,
+   "description": "RUVSON — фонд 71: 68 чистовиков + 3 ASR-транскрипции (честно); ФОНД-АВТОМАТ 71x6 в CI; корпус+пломбы sha256; экспозиция 71 страница; звук-сверка 1/71",
+   "topics": [
+    "archive",
+    "javascript",
+    "lyrics",
+    "music",
+    "pid1",
+    "songwriting"
+   ],
+   "pushed_at": "2026-12-31"
+  },
+  {
    "name": "cell-swarm",
    "size_kb": 7053,
    "archived": false,
@@ -502,22 +518,6 @@
     "python",
     "self-healing",
     "swarm"
-   ],
-   "pushed_at": "2026-12-31"
-  },
-  {
-   "name": "ruvson-lyrics",
-   "size_kb": 7042,
-   "archived": false,
-   "fork": false,
-   "description": "RUVSON — фонд 71: 68 чистовиков + 3 ASR-транскрипции (честно); ФОНД-АВТОМАТ 71x6 в CI; корпус+пломбы sha256; экспозиция 71 страница; звук-сверка 1/71",
-   "topics": [
-    "archive",
-    "javascript",
-    "lyrics",
-    "music",
-    "pid1",
-    "songwriting"
    ],
    "pushed_at": "2026-12-31"
   },
@@ -604,7 +604,7 @@
   },
   {
    "name": "inv-automat",
-   "size_kb": 6075,
+   "size_kb": 6194,
    "archived": false,
    "fork": false,
    "description": "КОНЕЧНЫЙ АВТОМАТ инвентаризации: живой GitHub API → claims-сверка → append-only ledger → Pages-отчёт. клетка генома роя; свидетель — не автор",
@@ -665,6 +665,23 @@
    "pushed_at": "2026-12-31"
   },
   {
+   "name": "github-runbook",
+   "size_kb": 5842,
+   "archived": false,
+   "fork": false,
+   "description": "Ранбук: настройка GitHub-репозитория человеком для человека — все флаги Settings, ветки и защита (Free vs Pro), безопасность, проверенная API-шпаргалка, журнал верификации",
+   "topics": [
+    "best-practices",
+    "branch-protection",
+    "devops",
+    "github",
+    "pid1",
+    "python",
+    "runbook"
+   ],
+   "pushed_at": "2026-12-31"
+  },
+  {
    "name": "os-forge",
    "size_kb": 5813,
    "archived": false,
@@ -693,23 +710,6 @@
     "rust",
     "sha256",
     "swarm-cell"
-   ],
-   "pushed_at": "2026-12-31"
-  },
-  {
-   "name": "github-runbook",
-   "size_kb": 5774,
-   "archived": false,
-   "fork": false,
-   "description": "Ранбук: настройка GitHub-репозитория человеком для человека — все флаги Settings, ветки и защита (Free vs Pro), безопасность, проверенная API-шпаргалка, журнал верификации",
-   "topics": [
-    "best-practices",
-    "branch-protection",
-    "devops",
-    "github",
-    "pid1",
-    "python",
-    "runbook"
    ],
    "pushed_at": "2026-12-31"
   },
@@ -1483,7 +1483,7 @@
   },
   {
    "name": "protochelovek",
-   "size_kb": 1273,
+   "size_kb": 1274,
    "archived": false,
    "fork": false,
    "description": "Проточеловек — корпус, синтез, аудит",
