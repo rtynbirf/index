@@ -13,11 +13,11 @@ ACTIVE_TOKEN_INDEX = 0
 API = "https://api.github.com"
 
 def api(method, path, body=None, retries=3):
-    global ACTIVE_TOKEN_INDEX
     """Живой вызов API. Транзиенты (429/403-вторичный/5xx/сеть) — ретраи с
     бэкоффом; каждый отказ печатается со своим HTTP-кодом (ПРАВДА-2:
     молчаливая смерть крона от одиночного транзиента = ложный красный).
     401/404/422 — не транзиенты, отдаём сразу."""
+    global ACTIVE_TOKEN_INDEX
     last_st, last_err = None, None
     for attempt in range(retries):
         token = TOKEN_CANDIDATES[ACTIVE_TOKEN_INDEX] if ACTIVE_TOKEN_INDEX < len(TOKEN_CANDIDATES) else ""
