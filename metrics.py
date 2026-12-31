@@ -6,18 +6,27 @@ STATUS.md (человекочитаемый реестр) + metrics.json (маш
 import base64, json, os, sys, time, urllib.request, urllib.error
 
 OWNER = "rtynbirf"
-TOKEN = os.environ.get("METRICS_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
+# Урок 2026-12-31 (index#17): мёртвый METRICS_TOKEN (HTTP 401, прогон 52947127796)
+# валил ежечасный орган молча с 2026-12-29 — STATUS.md протух, СТОРОЖ (karta) честно
+# краснел. Канон порядка: PAT первым, Actions GITHUB_TOKEN — ГРОМКИЙ фолбэк.
+# Полнота фолбэка доказана 2026-12-31: GET /user/repos?affiliation=owner = 95 тел,
+# приватных 0 = публичный листинг /users/rtynbirf/repos, значит GITHUB_TOKEN видит
+# все тела — ложной полноты STATUS нет (диспозиция index#17 исполнена).
+SOURCES = [(n, os.environ[n]) for n in ("METRICS_TOKEN", "GITHUB_TOKEN") if os.environ.get(n)]
+_src = {"i": 0}
 API = "https://api.github.com"
 
 def api(method, path, body=None, retries=3):
     """Живой вызов API. Транзиенты (429/403-вторичный/5xx/сеть) — ретраи с
     бэкоффом; каждый отказ печатается со своим HTTP-кодом (ПРАВДА-2:
     молчаливая смерть крона от одиночного транзиента = ложный красный).
-    401/404/422 — не транзиенты, отдаём сразу."""
+    401/404/422 — не транзиенты, отдаём сразу; 401 при живом следующем
+    источнике — громкий фолбэк на него (index#17), не тихий отказ."""
     last_st, last_err = None, None
     for attempt in range(retries):
+        name, tok = SOURCES[_src["i"]]
         req = urllib.request.Request(API + path, method=method, headers={
-            "Authorization": f"token {TOKEN}", "Accept": "application/vnd.github+json",
+            "Authorization": f"token {tok}", "Accept": "application/vnd.github+json",
             "User-Agent": "rtynbirf-metrics-bot"},
             data=json.dumps(body).encode() if body is not None else None)
         try:
@@ -27,6 +36,12 @@ def api(method, path, body=None, retries=3):
         except urllib.error.HTTPError as e:
             last_st, last_err = e.code, None
             print(f"API {method} {path} -> HTTP {e.code} (попытка {attempt + 1}/{retries})", file=sys.stderr)
+            if e.code == 401 and _src["i"] + 1 < len(SOURCES):
+                _src["i"] += 1
+                print(f"источник {name} отклонён (401) — ГРОМКИЙ фолбэк на "
+                      f"{SOURCES[_src['i']][0]} (index#17; полнота доказана: приватных тел нет)",
+                      file=sys.stderr)
+                continue
             if e.code in (401, 404, 422):
                 return e.code, None
         except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
