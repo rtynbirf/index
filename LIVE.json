@@ -1,83 +1,70 @@
 {
  "schema": 1,
- "generated": "2026-12-31T15:06:47.266181+03:00",
- "run_id": "52961267007",
+ "generated": "2026-12-31T23:08:51.965553+03:00",
+ "run_id": "53030491288",
  "counts": {
   "repos_total": 95,
   "active": 95,
   "archived": 0,
   "public": 95,
   "private": 0,
-  "issues_open": 167,
-  "issues_closed": 538,
-  "prs_open": 176
+  "issues_open": 191,
+  "issues_closed": 555,
+  "prs_open": 196
  },
  "red": [
   {
-   "repo": "karta",
+   "repo": "index",
    "reds": [
     {
-     "workflow": "СТОРОЖ (взаимный пульс)",
+     "workflow": "notify-sweeper — КА уведомлений (инбокс держится на нуле)",
      "conclusion": "failure",
-     "sha": "afd78e3a",
-     "id": 52953116768,
-     "created": "2026-12-31T11:04:41Z"
+     "sha": "6b90a44b",
+     "id": 53029608524,
+     "created": "2026-12-31T20:00:08Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "repo-doctrine",
+   "repo": "polimat-hub",
    "reds": [
     {
-     "workflow": "pin-drift-watch",
+     "workflow": "pentad",
      "conclusion": "failure",
-     "sha": "1b7bea09",
-     "id": 52948684599,
-     "created": "2026-12-31T10:32:24Z"
+     "sha": "0138cf17",
+     "id": 52991526518,
+     "created": "2026-12-31T15:33:50Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
+   "state": "реран отправлен"
   },
   {
    "repo": "polymath-os",
    "reds": [
     {
-     "workflow": "npm_and_yarn in /. for @isaacs/nonrecursive-glob-match - Update #1841317831",
+     "workflow": "npm_and_yarn in /. for @isaacs/nonrecursive-glob-match - Update #1841968162",
      "conclusion": "failure",
-     "sha": "83340560",
-     "id": 52946570672,
-     "created": "2026-12-31T10:17:12Z"
+     "sha": "8f44d33a",
+     "id": 52977671882,
+     "created": "2026-12-31T14:00:21Z"
     },
     {
-     "workflow": "npm_and_yarn in /. for js-yaml - Update #1841317830",
+     "workflow": "npm_and_yarn in /. for js-yaml - Update #1841968152",
      "conclusion": "failure",
-     "sha": "83340560",
-     "id": 52946570474,
-     "created": "2026-12-31T10:17:12Z"
+     "sha": "8f44d33a",
+     "id": 52977671820,
+     "created": "2026-12-31T14:00:21Z"
     },
     {
-     "workflow": "npm_and_yarn in /. for ws - Update #1841317859",
+     "workflow": "npm_and_yarn in /. for ws - Update #1841968176",
      "conclusion": "failure",
-     "sha": "83340560",
-     "id": 52946571288,
-     "created": "2026-12-31T10:17:12Z"
+     "sha": "8f44d33a",
+     "id": 52977671869,
+     "created": "2026-12-31T14:00:21Z"
     }
    ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
-   "repo": "singulyar",
-   "reds": [
-    {
-     "workflow": "Оракулы дома зелёные (sovereign check)",
-     "conclusion": "failure",
-     "sha": "53ed8c1b",
-     "id": 52940660194,
-     "created": "2026-12-31T09:34:54Z"
-    }
-   ],
-   "state": "реран отправлен"
+   "state": "долг"
   },
   {
    "repo": "mirror-vault",
@@ -107,21 +94,34 @@
    "state": "долг"
   },
   {
-   "repo": "index",
+   "repo": "khozyain-mirror",
    "reds": [
     {
-     "workflow": "metrics — живой реестр аккаунта",
+     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
      "conclusion": "failure",
-     "sha": "342f8ecb",
-     "id": 52947127796,
-     "created": "2026-12-31T10:21:12Z"
+     "sha": "e27d851c",
+     "id": 52972335098,
+     "created": "2026-12-31T13:22:46Z"
     },
     {
-     "workflow": "notify-sweeper — КА уведомлений (инбокс держится на нуле)",
+     "workflow": "ХОЗЯИН · ночной обход дома",
      "conclusion": "failure",
-     "sha": "1c16fdc1",
-     "id": 52919510215,
-     "created": "2026-12-31T06:56:17Z"
+     "sha": "f3bb5055",
+     "id": 52985986679,
+     "created": "2026-12-31T14:56:57Z"
+    }
+   ],
+   "state": "реран отправлен"
+  },
+  {
+   "repo": "khozyain",
+   "reds": [
+    {
+     "workflow": "ХОЗЯИН · ночной обход дома",
+     "conclusion": "failure",
+     "sha": "c886304a",
+     "id": 52985939538,
+     "created": "2026-12-31T14:56:36Z"
     }
    ],
    "state": "реран отправлен"
@@ -129,5 +129,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: karta×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); polymath-os×3 (чужая живая волна — не трогаем); singulyar×1 (реран отправлен); mirror-vault×3 (долг); index×2 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: index×1 (чужая живая волна — не трогаем); polimat-hub×1 (реран отправлен); polymath-os×3 (долг); mirror-vault×3 (долг); khozyain-mirror×2 (реран отправлен); khozyain×1 (реран отправлен)"
 }
