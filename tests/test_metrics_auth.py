@@ -45,12 +45,14 @@ class MetricsCredentialTests(unittest.TestCase):
 
     def test_403_does_not_downgrade_credentials(self):
         forbidden = urllib.error.HTTPError("https://api.github.com", 403, "Forbidden", {}, None)
-        with patch("metrics.urllib.request.urlopen", side_effect=forbidden) as urlopen:
+        with patch("metrics.time.sleep"), patch("metrics.urllib.request.urlopen", side_effect=forbidden) as urlopen:
             status, payload = metrics.api("GET", "/users/rtynbirf/repos")
         self.assertEqual(status, 403)
         self.assertIsNone(payload)
         self.assertEqual(metrics.ACTIVE_TOKEN_INDEX, 0)
-        self.assertEqual(urlopen.call_count, 1)
+        self.assertEqual(urlopen.call_count, 3, "existing 403 retry policy is preserved")
+        auth = [call.args[0].get_header("Authorization") for call in urlopen.call_args_list]
+        self.assertEqual(auth, ["token expired-pat"] * 3, "403 must not downgrade credentials")
 
     def test_both_credentials_401_returns_failure_without_reusing_token(self):
         unauthorized = urllib.error.HTTPError("https://api.github.com", 401, "Unauthorized", {}, None)
