@@ -13,6 +13,7 @@ ACTIVE_TOKEN_INDEX = 0
 API = "https://api.github.com"
 
 def api(method, path, body=None, retries=3):
+    global ACTIVE_TOKEN_INDEX
     """Живой вызов API. Транзиенты (429/403-вторичный/5xx/сеть) — ретраи с
     бэкоффом; каждый отказ печатается со своим HTTP-кодом (ПРАВДА-2:
     молчаливая смерть крона от одиночного транзиента = ложный красный).
