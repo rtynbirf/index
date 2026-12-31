@@ -54,17 +54,6 @@ def api(method, path, body=None, retries=3):
 
 
 def main():
-    # index#17: METRICS_TOKEN 401 — честная (не молчаливая) деградация на GITHUB_TOKEN.
-    # Доказательство охвата: у владельца 95 репо, приватных 0 (замер 2026-12-31) —
-    # /users/rtynbirf/repos отдаёт полный список владельца любому валидному токену.
-    global TOKEN
-    if os.environ.get("METRICS_TOKEN"):
-        st, _ = api("GET", f"/users/{OWNER}")
-        if st == 401 and os.environ.get("GITHUB_TOKEN"):
-            print("METRICS_TOKEN отклонён (HTTP 401) — деградация на GITHUB_TOKEN "
-                  "(95/95 репо публичные, приватных 0; доказательство в index#17)")
-            TOKEN = os.environ["GITHUB_TOKEN"]
-
     repos, page = [], 1
     while True:
         st, chunk = api("GET", f"/users/{OWNER}/repos?per_page=100&page={page}")
