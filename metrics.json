@@ -1,11 +1,11 @@
 {
  "schema": 1,
  "owner": "rtynbirf",
- "measured": "2026-12-31 14:21 UTC",
+ "measured": "2026-12-31 14:22 UTC",
  "total_repos": 95,
  "live": 95,
  "archived": 0,
- "total_kb": 2242055,
+ "total_kb": 2242051,
  "todo": [
   {
    "kind": "детелинг",
@@ -572,7 +572,7 @@
   },
   {
    "name": "karaoke-dream",
-   "size_kb": 6544,
+   "size_kb": 6545,
    "archived": false,
    "fork": false,
    "description": "Браузерное караоке мечты: неон, гид-вокал, оценка голоса в реальном времени и Зелёный коридор — тональность подстраивается под певца. Vanilla JS + WebAudio, zero-dependency.",
@@ -1064,7 +1064,7 @@
   },
   {
    "name": "assembly-protocol",
-   "size_kb": 3147,
+   "size_kb": 3140,
    "archived": false,
    "fork": false,
    "description": "Верификация через исполнение: протокол сборки v7. Двое независимых исполнителей, шесть вердиктов, ЗАПЛАТ-6. Место второго исполнителя свободно.",
@@ -1277,7 +1277,7 @@
   },
   {
    "name": "fond-host",
-   "size_kb": 2631,
+   "size_kb": 2633,
    "archived": false,
    "fork": false,
    "description": "CORS-хост минус-фонда дома (Н-10 · ADR-0007): Pages отдаёт ACAO:* для лестницы WebAudio плееров",
