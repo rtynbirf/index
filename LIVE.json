@@ -1,15 +1,15 @@
 {
  "schema": 1,
- "generated": "2026-12-31T06:34:38.265992+03:00",
- "run_id": "52894571679",
+ "generated": "2026-12-31T15:06:47.266181+03:00",
+ "run_id": "52961267007",
  "counts": {
   "repos_total": 95,
   "active": 95,
   "archived": 0,
   "public": 95,
   "private": 0,
-  "issues_open": 173,
-  "issues_closed": 525,
+  "issues_open": 167,
+  "issues_closed": 538,
   "prs_open": 176
  },
  "red": [
@@ -19,35 +19,49 @@
     {
      "workflow": "СТОРОЖ (взаимный пульс)",
      "conclusion": "failure",
-     "sha": "28ccdcf7",
-     "id": 52888888742,
-     "created": "2026-12-31T02:47:10Z"
+     "sha": "afd78e3a",
+     "id": 52953116768,
+     "created": "2026-12-31T11:04:41Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "polimat-hub",
+   "repo": "repo-doctrine",
    "reds": [
     {
-     "workflow": "master118-agent-worker",
+     "workflow": "pin-drift-watch",
      "conclusion": "failure",
-     "sha": "e2454ca7",
-     "id": 52838735860,
-     "created": "2026-12-30T20:58:59Z"
+     "sha": "1b7bea09",
+     "id": 52948684599,
+     "created": "2026-12-31T10:32:24Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
   },
   {
-   "repo": "index",
+   "repo": "polymath-os",
    "reds": [
     {
-     "workflow": "metrics — живой реестр аккаунта",
+     "workflow": "npm_and_yarn in /. for @isaacs/nonrecursive-glob-match - Update #1841317831",
      "conclusion": "failure",
-     "sha": "4d1cffc1",
-     "id": 52884943053,
-     "created": "2026-12-31T02:16:05Z"
+     "sha": "83340560",
+     "id": 52946570672,
+     "created": "2026-12-31T10:17:12Z"
+    },
+    {
+     "workflow": "npm_and_yarn in /. for js-yaml - Update #1841317830",
+     "conclusion": "failure",
+     "sha": "83340560",
+     "id": 52946570474,
+     "created": "2026-12-31T10:17:12Z"
+    },
+    {
+     "workflow": "npm_and_yarn in /. for ws - Update #1841317859",
+     "conclusion": "failure",
+     "sha": "83340560",
+     "id": 52946571288,
+     "created": "2026-12-31T10:17:12Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -58,9 +72,9 @@
     {
      "workflow": "Оракулы дома зелёные (sovereign check)",
      "conclusion": "failure",
-     "sha": "e5879069",
-     "id": 52867076606,
-     "created": "2026-12-31T00:03:09Z"
+     "sha": "53ed8c1b",
+     "id": 52940660194,
+     "created": "2026-12-31T09:34:54Z"
     }
    ],
    "state": "реран отправлен"
@@ -71,16 +85,16 @@
     {
      "workflow": ".github/workflows/account-inventory.yml",
      "conclusion": "failure",
-     "sha": "8792c837",
-     "id": 52872249577,
-     "created": "2026-12-31T00:39:49Z"
+     "sha": "ab463d96",
+     "id": 52922640556,
+     "created": "2026-12-31T07:20:33Z"
     },
     {
      "workflow": "Account Snapshot — Cloudflare R2 (morning)",
      "conclusion": "failure",
-     "sha": "fbf4dd34",
-     "id": 52733664721,
-     "created": "2026-12-30T10:45:26Z"
+     "sha": "ab463d96",
+     "id": 52951853283,
+     "created": "2026-12-31T10:55:30Z"
     },
     {
      "workflow": "Account Snapshot — Tigris (evening)",
@@ -91,9 +105,29 @@
     }
    ],
    "state": "долг"
+  },
+  {
+   "repo": "index",
+   "reds": [
+    {
+     "workflow": "metrics — живой реестр аккаунта",
+     "conclusion": "failure",
+     "sha": "342f8ecb",
+     "id": 52947127796,
+     "created": "2026-12-31T10:21:12Z"
+    },
+    {
+     "workflow": "notify-sweeper — КА уведомлений (инбокс держится на нуле)",
+     "conclusion": "failure",
+     "sha": "1c16fdc1",
+     "id": 52919510215,
+     "created": "2026-12-31T06:56:17Z"
+    }
+   ],
+   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: karta×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); index×1 (чужая живая волна — не трогаем); singulyar×1 (реран отправлен); mirror-vault×3 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: karta×1 (чужая живая волна — не трогаем); repo-doctrine×1 (чужая живая волна — не трогаем); polymath-os×3 (чужая живая волна — не трогаем); singulyar×1 (реран отправлен); mirror-vault×3 (долг); index×2 (реран отправлен)"
 }
