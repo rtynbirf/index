@@ -6,7 +6,10 @@ STATUS.md (человекочитаемый реестр) + metrics.json (маш
 import base64, json, os, sys, time, urllib.request, urllib.error
 
 OWNER = "rtynbirf"
-TOKEN = os.environ.get("METRICS_TOKEN") or os.environ.get("GITHUB_TOKEN") or ""
+TOKEN_CANDIDATES = [token for token in (
+    os.environ.get("METRICS_TOKEN"), os.environ.get("GITHUB_TOKEN")
+) if token]
+ACTIVE_TOKEN_INDEX = 0
 API = "https://api.github.com"
 
 def api(method, path, body=None, retries=3):
@@ -16,9 +19,11 @@ def api(method, path, body=None, retries=3):
     401/404/422 — не транзиенты, отдаём сразу."""
     last_st, last_err = None, None
     for attempt in range(retries):
-        req = urllib.request.Request(API + path, method=method, headers={
-            "Authorization": f"token {TOKEN}", "Accept": "application/vnd.github+json",
-            "User-Agent": "rtynbirf-metrics-bot"},
+        token = TOKEN_CANDIDATES[ACTIVE_TOKEN_INDEX] if ACTIVE_TOKEN_INDEX < len(TOKEN_CANDIDATES) else ""
+        headers = {"Accept": "application/vnd.github+json", "User-Agent": "rtynbirf-metrics-bot"}
+        if token:
+            headers["Authorization"] = f"token {token}"
+        req = urllib.request.Request(API + path, method=method, headers=headers,
             data=json.dumps(body).encode() if body is not None else None)
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
@@ -27,6 +32,10 @@ def api(method, path, body=None, retries=3):
         except urllib.error.HTTPError as e:
             last_st, last_err = e.code, None
             print(f"API {method} {path} -> HTTP {e.code} (попытка {attempt + 1}/{retries})", file=sys.stderr)
+            if e.code == 401 and ACTIVE_TOKEN_INDEX + 1 < len(TOKEN_CANDIDATES):
+                ACTIVE_TOKEN_INDEX += 1
+                print("API credential rejected (401); switching to the next configured credential", file=sys.stderr)
+                continue
             if e.code in (401, 404, 422):
                 return e.code, None
         except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
