@@ -13,7 +13,7 @@ import re
 import sys
 from pathlib import Path
 
-SHA_RE = re.compile(r"^[0-9a-f]{40}$")
+SHA_RE = re.compile(r"^(?:[0-9a-f]{40}|[0-9a-f]{64})$")
 REQUIRED_SCOPE_STATUS = "DISCOVERED_SCOPE_COMPLETE"
 
 
