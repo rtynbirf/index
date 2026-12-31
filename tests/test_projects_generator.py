@@ -44,6 +44,13 @@ class ProjectsGeneratorTests(unittest.TestCase):
         self.assertEqual(genesis["id"], "genesis-engine-project/genesis")
         self.assertEqual(genesis["ref"], "b" * 40)
 
+    def test_sha256_object_id_is_preserved(self):
+        sha256 = "d" * 64
+        manifest = build_manifest(snapshot([
+            row("genesis-engine-project/genesis", sha256),
+        ]))
+        self.assertEqual(manifest["projects"][0]["ref"], sha256)
+
     def test_archived_state_is_preserved(self):
         manifest = build_manifest(snapshot([
             row("rtynbirf/archive", "c" * 40, archived=True),
