@@ -2,7 +2,7 @@
 """metrics.py — АВТОМАТ живых цифр аккаунта rtynbirf (живёт в репо index).
 Каждый час GitHub Actions вызывает его: меряет все репо через API и коммитит
 STATUS.md (человекочитаемый реестр) + metrics.json (машинный SSOT).
-Токен: env METRICS_TOKEN (PAT, видит всё) или GITHUB_TOKEN (Actions). stdlib only."""
+Токен: сначала METRICS_TOKEN (PAT); при HTTP 401 — GITHUB_TOKEN (Actions). 403 не вызывает downgrade. stdlib only."""
 import base64, json, os, sys, time, urllib.request, urllib.error
 
 OWNER = "rtynbirf"
