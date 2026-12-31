@@ -9,6 +9,12 @@ on:
       - "projects.json"
       - ".github/workflows/projects-ssot.yml"
   workflow_dispatch: {}
+  push:
+    branches: [feat/projects-ssot-from-inventory-2026-12-31]
+    paths:
+      - "tools/generate_projects.py"
+      - "tests/test_projects_*.py"
+      - ".github/workflows/projects-ssot.yml"
 
 permissions:
   contents: read
