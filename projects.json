@@ -293,6 +293,14 @@
    "description": "ХОЗЯИН ДОМА — аккаунт-уровневый автомат состояния: зелёные main, живые триггеры, ноль открытых состояний и ноль уведомлений. Слой 3 дома поверх repo-doctrine и domovoy-ritual"
   },
   {
+   "id": "khozyain-mirror",
+   "repository": "rtynbirf/khozyain-mirror",
+   "ref": "0f08c6d4ebcd",
+   "status": "ACTIVE",
+   "size_kb": 3697,
+   "description": "Зеркало khozyain (SSOT свидетеля роя) — снятие A-001: Dead Vendor Test. Процедура переперенаправления — в sync/RE_POINT_PROCEDURE.md."
+  },
+  {
    "id": "language-through-the-ages",
    "repository": "rtynbirf/language-through-the-ages",
    "ref": "0d54fbfce209",
@@ -421,6 +429,14 @@
    "description": "PHOENIX ENGINE · живой атлас Полимат-Универсума: обнаружение, связи, время, свидетельства. GitHub Pages + Atlas Action (снапшоты с provenance, append-only история). REVE=РЕВО"
   },
   {
+   "id": "pid-integrity",
+   "repository": "rtynbirf/pid-integrity",
+   "ref": "5ea708fb2a6c",
+   "status": "ACTIVE",
+   "size_kb": 364,
+   "description": "Закон Сохранения Целостности (PID — Process-Invariant Dynamics): канон ЗСЦ дословно + исполнимая верификация (Нётер flat/U(1) = ДЕРЖИТСЯ, Маделунг 4/4, CBF-демо) + ревизия второго исполнителя · тело дома rtynbirf"
+  },
+  {
    "id": "polimat-hub",
    "repository": "rtynbirf/polimat-hub",
    "ref": "a2ef09007b06",
@@ -515,6 +531,14 @@
    "status": "ACTIVE",
    "size_kb": 7315,
    "description": "ПОЛИМАТ · TOOLS-ATLAS — каталог 665 AI-инструментов по контракту ГОЛОГРАММА v1 (6 слоёв, 3 статуса, закон цепочек). 147 local vs 151 cloud. 3 конфигурации железа. 12 софт-компонентов. Пломбы SHA256. Проверяй строкой, не смыслом."
+  },
+  {
+   "id": "protochelovek",
+   "repository": "rtynbirf/protochelovek",
+   "ref": "71cdf7dae9a3",
+   "status": "ACTIVE",
+   "size_kb": 1272,
+   "description": "Проточеловек — корпус, синтез, аудит"
   },
   {
    "id": "red-thread-debt-audit",
@@ -725,20 +749,20 @@
    "description": "Полная хроника Microsoft Windows 1985-2026: все версии, боли пользователей, продвижение, рейтинг двух полюсов"
   },
   {
-   "id": "yazyk-skvoz-epohi",
-   "repository": "rtynbirf/yazyk-skvoz-epohi",
-   "ref": "43daba8bd91f",
-   "status": "ACTIVE",
-   "size_kb": 2873,
-   "description": "Язык сквозь эпохи · Дом-Автомат v21 — семиэпохальное эссе, построенное как детерминированный конечный автомат (DFA). Seven epochs × seven cyrillic fonts × three story layers, shipped as a finite automaton."
-  },
-  {
    "id": "witness-protocol",
    "repository": "rtynbirf/witness-protocol",
    "ref": "14dec1bc8ee7",
    "status": "ACTIVE",
    "description": "ПРОТОКОЛ СВИДЕТЕЛЬСТВА + конечный автомат жизненного цикла изменений: witness/1, SHA-256 ledger, FSM policy, stdlib-only",
    "size_kb": 296
+  },
+  {
+   "id": "yazyk-skvoz-epohi",
+   "repository": "rtynbirf/yazyk-skvoz-epohi",
+   "ref": "43daba8bd91f",
+   "status": "ACTIVE",
+   "size_kb": 2873,
+   "description": "Язык сквозь эпохи · Дом-Автомат v21 — семиэпохальное эссе, построенное как детерминированный конечный автомат (DFA). Seven epochs × seven cyrillic fonts × three story layers, shipped as a finite automaton."
   }
  ]
 }
