@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2027-01-01T04:35:06.461222+03:00",
- "run_id": "53069805331",
+ "generated": "2027-01-01T12:36:15.841716+03:00",
+ "run_id": "53119967872",
  "counts": {
   "repos_total": 95,
   "active": 95,
@@ -10,18 +10,31 @@
   "private": 0,
   "issues_open": 191,
   "issues_closed": 555,
-  "prs_open": 196
+  "prs_open": 202
  },
  "red": [
+  {
+   "repo": "index",
+   "reds": [
+    {
+     "workflow": "notify-sweeper — КА уведомлений (инбокс держится на нуле)",
+     "conclusion": "failure",
+     "sha": "297be5be",
+     "id": 53106021721,
+     "created": "2027-01-01T07:19:20Z"
+    }
+   ],
+   "state": "чужая живая волна — не трогаем"
+  },
   {
    "repo": "polimat-hub",
    "reds": [
     {
      "workflow": "pentad",
      "conclusion": "failure",
-     "sha": "823163f0",
-     "id": 53043752608,
-     "created": "2026-12-31T21:49:12Z"
+     "sha": "7412b3f2",
+     "id": 53075391838,
+     "created": "2027-01-01T02:23:19Z"
     }
    ],
    "state": "чужая живая волна — не трогаем"
@@ -56,5 +69,5 @@
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: polimat-hub×1 (чужая живая волна — не трогаем); mirror-vault×3 (долг)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: index×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); mirror-vault×3 (долг)"
 }
