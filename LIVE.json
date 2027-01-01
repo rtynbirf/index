@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "generated": "2026-12-31T23:08:51.965553+03:00",
- "run_id": "53030491288",
+ "generated": "2027-01-01T04:35:06.461222+03:00",
+ "run_id": "53069805331",
  "counts": {
   "repos_total": 95,
   "active": 95,
@@ -14,57 +14,17 @@
  },
  "red": [
   {
-   "repo": "index",
-   "reds": [
-    {
-     "workflow": "notify-sweeper — КА уведомлений (инбокс держится на нуле)",
-     "conclusion": "failure",
-     "sha": "6b90a44b",
-     "id": 53029608524,
-     "created": "2026-12-31T20:00:08Z"
-    }
-   ],
-   "state": "чужая живая волна — не трогаем"
-  },
-  {
    "repo": "polimat-hub",
    "reds": [
     {
      "workflow": "pentad",
      "conclusion": "failure",
-     "sha": "0138cf17",
-     "id": 52991526518,
-     "created": "2026-12-31T15:33:50Z"
+     "sha": "823163f0",
+     "id": 53043752608,
+     "created": "2026-12-31T21:49:12Z"
     }
    ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "polymath-os",
-   "reds": [
-    {
-     "workflow": "npm_and_yarn in /. for @isaacs/nonrecursive-glob-match - Update #1841968162",
-     "conclusion": "failure",
-     "sha": "8f44d33a",
-     "id": 52977671882,
-     "created": "2026-12-31T14:00:21Z"
-    },
-    {
-     "workflow": "npm_and_yarn in /. for js-yaml - Update #1841968152",
-     "conclusion": "failure",
-     "sha": "8f44d33a",
-     "id": 52977671820,
-     "created": "2026-12-31T14:00:21Z"
-    },
-    {
-     "workflow": "npm_and_yarn in /. for ws - Update #1841968176",
-     "conclusion": "failure",
-     "sha": "8f44d33a",
-     "id": 52977671869,
-     "created": "2026-12-31T14:00:21Z"
-    }
-   ],
-   "state": "долг"
+   "state": "чужая живая волна — не трогаем"
   },
   {
    "repo": "mirror-vault",
@@ -86,48 +46,15 @@
     {
      "workflow": "Account Snapshot — Tigris (evening)",
      "conclusion": "failure",
-     "sha": "e895a7fd",
-     "id": 52842537260,
-     "created": "2026-12-30T21:21:53Z"
+     "sha": "ae87ffe3",
+     "id": 53040581879,
+     "created": "2026-12-31T21:23:41Z"
     }
    ],
    "state": "долг"
-  },
-  {
-   "repo": "khozyain-mirror",
-   "reds": [
-    {
-     "workflow": "canon-lint · СТРАЖ ФОРМЫ (правила 46/40/48)",
-     "conclusion": "failure",
-     "sha": "e27d851c",
-     "id": 52972335098,
-     "created": "2026-12-31T13:22:46Z"
-    },
-    {
-     "workflow": "ХОЗЯИН · ночной обход дома",
-     "conclusion": "failure",
-     "sha": "f3bb5055",
-     "id": 52985986679,
-     "created": "2026-12-31T14:56:57Z"
-    }
-   ],
-   "state": "реран отправлен"
-  },
-  {
-   "repo": "khozyain",
-   "reds": [
-    {
-     "workflow": "ХОЗЯИН · ночной обход дома",
-     "conclusion": "failure",
-     "sha": "c886304a",
-     "id": 52985939538,
-     "created": "2026-12-31T14:56:36Z"
-    }
-   ],
-   "state": "реран отправлен"
   }
  ],
  "membrane_holes": [],
  "gutted_empty": [],
- "verdict": "ДОМ ЖИВ, ДОЛГИ: index×1 (чужая живая волна — не трогаем); polimat-hub×1 (реран отправлен); polymath-os×3 (долг); mirror-vault×3 (долг); khozyain-mirror×2 (реран отправлен); khozyain×1 (реран отправлен)"
+ "verdict": "ДОМ ЖИВ, ДОЛГИ: polimat-hub×1 (чужая живая волна — не трогаем); mirror-vault×3 (долг)"
 }
