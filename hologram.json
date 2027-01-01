@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "index",
@@ -394,10 +394,34 @@
  ],
  "flesh": [
   {
+   "name": "cell-rs",
+   "desc": "Первая Rust-клетка роя: ядро контура сверки — Tolerance/reconcile/Phase, sha256, байт-цепь. Кровь одна во всех телах.",
+   "lang": "Python",
+   "cluster": "SWARM"
+  },
+  {
    "name": "ekspozicii",
    "desc": "КНИГА ЭКСПОЗИЦИЙ",
    "lang": "HTML",
    "cluster": ""
+  },
+  {
+   "name": "github-runbook",
+   "desc": "Ранбук: настройка GitHub-репозитория человеком для человека — все флаги Settings, ветки и защита (Free vs Pro), безопасность, проверенная API-шпаргалка, журнал верификации",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "linguistic-code",
+   "desc": "Самодостаточный философский артефакт о языке, теле и опыте. δ requires body.",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "rumu",
+   "desc": "⚡ СИНГУЛЯР РУМУ — Sovereign BL/GL Streaming. P2P+autopilot, NO corporate. 249 тайтлов. Держатель имени; код — веткой rumu в singulyar. (Восстановлен Полиматом из пломбы polimat-vault 2026-11-08)",
+   "lang": "Python",
+   "cluster": "SINGULAR"
   },
   {
    "name": "witness-protocol",
