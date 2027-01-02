@@ -1,24 +1,29 @@
-# ⚡ LIVE · цифры = территории · пересчёт 02.01.2027 08:55 МСК · run 53256730777
+# ⚡ LIVE · цифры = территории · пересчёт 02.01.2027 16:25 МСК · run 53303442015
 
 | Метрика | Значение |
 |---|---|
-| Репозиториев всего | **95** |
-| Активных / архивных | **67 / 28** |
-| Публичных / приватных | **95 / 0** |
-| Открытых issues / закрыто за историю | **169 / 610** |
-| Открытых PR | **210** |
-| Красные последние прогоны (default-ветки активных) | **7** |
-| Мембрана активных (непустые деревья) | **67/67** |
+| Репозиториев всего | **96** |
+| Активных / архивных | **68 / 28** |
+| Публичных / приватных | **96 / 0** |
+| Открытых issues / закрыто за историю | **170 / 610** |
+| Открытых PR | **212** |
+| Красные последние прогоны (default-ветки активных) | **12** |
+| Мембрана активных (непустые деревья) | **68/68** |
 
-**Вердикт:** ДОМ ЖИВ, ДОЛГИ: repo-doctrine×1 (реран отправлен); protochelovek×1 (реран отправлен); polimat-hub×1 (реран отправлен); mirror-vault×2 (реран отправлен); index×2 (реран отправлен)
+**Вердикт:** ДОМ ЖИВ, ДОЛГИ: assembly-protocol×1 (чужая живая волна — не трогаем); karta×1 (чужая живая волна — не трогаем); inv-automat×1 (чужая живая волна — не трогаем); mirror-vault×3 (чужая живая волна — не трогаем); repo-doctrine×2 (чужая живая волна — не трогаем); index×1 (чужая живая волна — не трогаем); polimat-hub×1 (чужая живая волна — не трогаем); protochelovek×1 (чужая живая волна — не трогаем); nous×1 (чужая живая волна — не трогаем)
 
 ## Красные (честные долги)
-- `repo-doctrine` · wave6-t17-manifest-freshness = failure (7a63e518) — реран отправлен
-- `protochelovek` · Corpus integrity and processing tests = failure (e1e48bc6) — реран отправлен
-- `polimat-hub` · pentad = failure (c2a4399a) — реран отправлен
-- `mirror-vault` · Account Snapshot — Cloudflare R2 (morning) = failure (d60320a2) — реран отправлен
-- `mirror-vault` · Account Snapshot — Tigris (evening) = failure (6275a9d7) — реран отправлен
-- `index` · swh-save = failure (142adc66) — реран отправлен
-- `index` · СМОУК-СТРАЖ = failure (04ce8fa1) — реран отправлен
+- `assembly-protocol` · pasichnik = failure (594b5c71) — чужая живая волна — не трогаем
+- `karta` · СТОРОЖ (взаимный пульс) = failure (9609cbf8) — чужая живая волна — не трогаем
+- `inv-automat` · СМОУК-СТРАЖ = failure (95a928a4) — чужая живая волна — не трогаем
+- `mirror-vault` · Account Snapshot — Cloudflare R2 (morning) = failure (bc01b733) — чужая живая волна — не трогаем
+- `mirror-vault` · Account Snapshot — Tigris (evening) = failure (6275a9d7) — чужая живая волна — не трогаем
+- `mirror-vault` · коммуникатор (месячная пересборка капсулы) = failure (d2fecccd) — чужая живая волна — не трогаем
+- `repo-doctrine` · pin-drift-watch = failure (bdedd94a) — чужая живая волна — не трогаем
+- `repo-doctrine` · wave6-t17-manifest-freshness = failure (48d48bc8) — чужая живая волна — не трогаем
+- `index` · СМОУК-СТРАЖ = failure (a553c9cd) — чужая живая волна — не трогаем
+- `polimat-hub` · pentad = failure (834b1638) — чужая живая волна — не трогаем
+- `protochelovek` · Corpus integrity and processing tests = failure (3180eaa6) — чужая живая волна — не трогаем
+- `nous` · ci = failure (cde7a336) — чужая живая волна — не трогаем
 
 _Генерация: `house-live` (крон 30 мин, stdlib). Файл переписывается целиком — история в `dosezor/live-ledger.jsonl` (.github)._
